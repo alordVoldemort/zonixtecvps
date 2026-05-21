@@ -1,0 +1,185 @@
+/* ================================
+   FOOTER STYLES (FINAL FIXED)
+================================ */
+
+/* Footer Wrapper */
+.footer {
+  padding: 60px 0 20px;
+}
+
+/* Main Container */
+.footer-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 40px;
+  margin-bottom: 40px;
+}
+
+/* Column Titles */
+.footer-col h3 {
+  font-family: "Orbitron", sans-serif;
+  color: var(--secondary);
+  margin-bottom: 20px;
+  font-size: 1.3rem;
+}
+
+.Set {
+  color: white !important;
+}
+
+/* Paragraph */
+.footer-col p {
+  color: var(--gray);
+  margin-bottom: 20px;
+}
+
+/* Links List */
+.footer-links {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.footer-links a {
+  color: #888;
+  text-decoration: none;
+  transition: color 0.3s ease;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.footer-links a:hover {
+  color: var(--secondary);
+}
+
+.footer-links a i {
+  font-size: 0.8rem;
+}
+
+/* Newsletter */
+#newsletter-group {
+  display: flex;
+  margin-top: 20px;
+}
+
+#newsletter-email {
+  flex: 1;
+  padding: 12px 15px;
+  border: none;
+  border-radius: 30px 0 0 30px;
+  background: rgba(255, 255, 255, 0.1);
+  color: var(--light);
+  outline: none;
+}
+
+#newsletter-btn {
+  background: var(--primary);
+  color: var(--light);
+  border: none;
+  padding: 0 20px;
+  border-radius: 0 30px 30px 0;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+#newsletter-btn:hover {
+  background: var(--primary-dark);
+}
+
+/* Footer Bottom */
+.footer-bottom {
+  text-align: center;
+  padding-top: 20px;
+  border-top: 1px solid rgba(255, 255, 255, 0.05);
+  color: var(--gray);
+}
+
+/* Dropdown for Mobile */
+.footer-dropdown-content {
+  display: none;
+  margin-left: 15px;
+}
+
+.footer-dropdown.open .footer-dropdown-content {
+  display: block;
+}
+
+.footer-dropdown-header {
+  display: flex;
+  color: #888;
+  justify-content: space-between;
+  cursor: pointer;
+  margin: 5px 0;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-tap-highlight-color: transparent;
+  touch-action: manipulation;
+  padding: 8px 0;
+}
+
+.footer-dropdown-header:hover {
+  color: var(--secondary);
+}
+
+.footer-dropdown-header:active {
+  color: var(--secondary);
+}
+
+/* ================================
+   RESPONSIVE BREAKPOINTS (FIXED)
+================================ */
+
+/* Mobile (0 – 599px): 1 column */
+@media (max-width: 599px) {
+  .footer-container {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .footer-dropdown-header {
+    padding: 12px 0;
+    min-height: 44px;
+    align-items: center;
+  }
+
+  .footer-dropdown-header i {
+    font-size: 16px;
+    transition: transform 0.3s ease;
+  }
+
+  .footer-dropdown.open .footer-dropdown-header i {
+    transform: rotate(180deg);
+  }
+}
+
+/* Small Tablets (600 – 767px): 2 columns */
+@media (min-width: 600px) and (max-width: 767px) {
+  .footer-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Tablets (768 – 1023px): 4 columns (iPad Air fixed) */
+@media (min-width: 768px) and (max-width: 1023px) {
+  .footer-container {
+    grid-template-columns: repeat(4, 1fr) !important;
+    gap: 30px;
+  }
+}
+
+/* iPad Pro width (1024 – 1199px): 4 columns */
+@media (min-width: 1024px) and (max-width: 1199px) {
+  .footer-container {
+    grid-template-columns: repeat(4, 1fr) !important;
+    gap: 35px;
+  }
+}
+
+/* Desktop (1200px+): 4 columns wide spacing */
+@media (min-width: 1200px) {
+  .footer-container {
+    grid-template-columns: repeat(4, 1fr);
+    gap: 40px;
+  }
+}

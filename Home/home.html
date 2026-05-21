@@ -1,0 +1,1422 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flatpickr/dist/flatpickr.min.css" />
+  <script src="https://cdn.jsdelivr.net/npm/flatpickr"></script>
+
+  <!-- Favicon -->
+  <link rel="icon" href="/zonixtec-icon.png?v=5" type="image/png" />
+
+  <!-- Responsive Fixes CSS -->
+  <link rel="stylesheet" href="../CSS/30min-model.css" />
+
+  <!-- Navbar CSS -->
+  <link rel="stylesheet" href="../CSS/navbar.css" />
+  <link rel="stylesheet" href="../CSS/mobile-menu.css" />
+  <link rel="stylesheet" href="../CSS/footer.css" />
+  <link rel="stylesheet" href="../CSS/allDropdown.css" />
+  <link rel="stylesheet" href="./home.css" />
+  <link rel="stylesheet" href="../CSS/chatbot.css" />
+  <link rel="stylesheet" href="../CSS/qualifier.css" />
+
+  <!-- SEO Meta Tags -->
+  <title>Zonixtec - Transform Ideas Into Powerful Digital Solutions</title>
+  <meta name="description"
+    content="From AI and Cloud to Software Development and Design, Zonixtec helps startups and businesses innovate, scale, and succeed." />
+  <meta name="keywords"
+    content="software development, AI solutions, cloud computing, custom software, web development, mobile app development, digital transformation, Zonixtec" />
+  <meta name="author" content="Zonixtec" />
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://www.zonixtec.com/" />
+  <meta property="og:title" content="Zonixtec - Transform Ideas Into Powerful Digital Solutions" />
+  <meta property="og:description"
+    content="From AI and Cloud to Software Development and Design, Zonixtec helps startups and businesses innovate, scale, and succeed." />
+  <meta property="og:image" content="https://www.zonixtec.com/images/og-image.jpg" />
+
+  <!-- Twitter -->
+  <meta property="twitter:card" content="summary_large_image" />
+  <meta property="twitter:url" content="https://www.zonixtec.com/" />
+  <meta property="twitter:title" content="Zonixtec - Transform Ideas Into Powerful Digital Solutions" />
+  <meta property="twitter:description"
+    content="From AI and Cloud to Software Development and Design, Zonixtec helps startups and businesses innovate, scale, and succeed." />
+  <meta property="twitter:image" content="https://www.zonixtec.com/images/twitter-image.jpg" />
+
+  <!-- Canonical URL -->
+  <link rel="canonical" href="https://www.zonixtec.com/" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Orbitron:wght@400;500;600;700&display=swap"
+    rel="stylesheet" />
+
+  <!-- Hide slider navigation buttons on mobile -->
+  <style>
+    @media (max-width: 768px) {
+
+      .slider-nav,
+      .prev-btn,
+      .next-btn,
+      button.prev-btn,
+      button.next-btn {
+        display: none !important;
+        visibility: hidden !important;
+        opacity: 0 !important;
+        pointer-events: none !important;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <!-- Hidden SEO keywords -->
+  <div class="seo-keywords">
+    software development services, custom software solutions, AI development
+    company, cloud computing services, digital transformation agency, web
+    application development, mobile app development, UI/UX design services, IT
+    consulting, technology solutions provider, software outsourcing,
+    enterprise software development, AI implementation, machine learning
+    solutions, cloud migration services, DevOps services, blockchain
+    development, IoT solutions, data analytics services, custom CRM
+    development, ERP solutions, e-commerce development, healthcare software,
+    fintech solutions, logistics software, education technology, manufacturing
+    software, retail solutions, Zonixtec services, Zonixtec technologies
+  </div>
+
+  <!-- Header -->
+  <header id="header">
+    <div class="container">
+      <nav>
+        <a href="home.html" class="logo">
+          <img src="../Assets/Logo.svg" alt="Zonixtec Logo" style="height: 40px; width: auto" />
+        </a>
+
+        <div class="nav-links">
+          <!-- ABOUT DROPDOWN TRIGGER -->
+          <a href="#" class="about-toggle">About Us</a>
+          <!-- ABOUT DROPDOWN PANEL -->
+          <div class="about-dropdown">
+            <div>
+              <h2>About Us</h2>
+            </div>
+
+            <div class="about-container">
+              <div class="about-links">
+                <div>
+                  <a href="../About/aboutus.html">About Zonixtec</a>
+                  <a href="../WhyZonixtec/WhyZonixtec.html">Why Zonixtec?</a>
+                  <a href="../OurHistory/OurHistory.html">Our Journey</a>
+                </div>
+                <div>
+                  <a href="../CEODesk/CEODesk.html">From CEO's Desk</a>
+                  <a href="../Leadership/Leadership.html">Leadership</a>
+                  <a href="../CaseStudies/CaseStudies.html">Case Study</a>
+                </div>
+              </div>
+
+              <span class="about-close">&times;</span>
+
+              <div class="about-image">
+                <img src="../Assets/ai-nuclear-energy-background-future-innovation-disruptive-technology 3.png"
+                  alt="" />
+              </div>
+            </div>
+          </div>
+
+          <div class="nav-services-dropdown">
+            <a href="../Services/Services.html" class="nav-services-toggle">Services <i
+                class="fas fa-chevron-down"></i></a>
+            <div class="nav-services-content">
+              <div class="nav-services-scroll">
+                <a href="../WebDesignDevelopment/WebDesignDevelopment.html">Web Design & Development</a>
+                <a href="../WebAppDevelopment/WebAppDevelopment.html">Web App Development</a>
+                <a href="../CustomSoftware/CustomSoftware.html">Custom Software Development</a>
+                <a href="../CRMSolutions/CRMSolutions.html">Custom CRM Solutions</a>
+                <a href="../ERPSolutions/ERPSolutions.html">Custom ERP Solutions</a>
+                <a href="../BillingInvoice/BillingInvoice.html">Billing-Invoice Solutions</a>
+                <a href="../AIStrategy/AIStrategy.html">AI Strategy & Consulting</a>
+                <a href="../DigitalMarketing/DigitalMarketing.html">Digital Marketing Services</a>
+                <a href="../MobileDevelopment/MobileDevelopment.html">Mobile App Development</a>
+                <a href="../UIUX/ui.html">UI/UX Design Services</a>
+
+                <a href="../CloudSolutions/CloudSolutions.html">Cloud Solutions</a>
+                <a href="../HRMSSolutions/HRMSSolutions.html">HRMS Solutions</a>
+              </div>
+            </div>
+          </div>
+
+          <a href="../Career/Career.html">Career</a>
+          <a href="../Contact/contact.html">Contact</a>
+          <a href="javascript:void(0);" class="cta-buttons" onclick="openBookingModal()">
+            <i class="fas fa-phone-alt"></i> Book A 30 Min Call
+          </a>
+        </div>
+
+        <!-- BOOKING MODAL For Each Page -->
+        <button class="mobile-menu-btn" aria-label="Toggle mobile menu">
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section with Slider -->
+    <section class="hero" id="home">
+        <!-- Background Videos for different slides -->
+       <video class="hero-bg-video active" id="video1" autoplay muted loop playsinline webkit-playsinline preload="auto" type="video/mp4">
+    <source src="../Assets/home.mp4" type="video/mp4">
+</video>
+
+<video class="hero-bg-video" id="video2" muted loop playsinline webkit-playsinline preload="auto" type="video/mp4">
+    <source src="../Assets/home2.mp4" type="video/mp4">
+</video>
+
+<video class="hero-bg-video" id="video3" muted loop playsinline webkit-playsinline preload="auto" type="video/mp4">
+    <source src="../Assets/zk.mp4" type="video/mp4">
+</video>
+
+<video class="hero-bg-video" id="video4" muted loop playsinline webkit-playsinline preload="auto" type="video/mp4">
+    <source src="../Assets/Aboutus.mp4" type="video/mp4">
+</video>
+
+        <div class="hero-overlay"></div>
+
+        <!-- Slider Container -->
+        <div class="hero-slider">
+            <!-- Slide 1 -->
+            <div class="slide active">
+                <div class="container">
+                    <div class="hero-content">
+                        <div class="hero-text">
+                            <h1>Transform Ideas into Powerful Digital Solutions</h1>
+                            <p>From CRM and ERP solutions to Billing Software, Mobile Applications, and Website
+                                Development,
+                                Zonixtec helps startups and businesses innovate, scale, and succeed.</p>
+                            <div class="hero-buttons">
+                                <a href="../Services/Services.html" class="secondary-button">Explore our Services</a>
+                                <a href="../Contact/contact.html" class="secondary-button">Let's Build Together</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 2 -->
+            <div class="slide">
+                <div class="container">
+                    <div class="hero-content">
+                        <div class="hero-text">
+                            <h1>AI-Powered Solutions for Modern Businesses</h1>
+                            <p>Leverage cutting-edge Artificial Intelligence and Machine Learning technologies to
+                                automate processes,
+                                enhance decision-making, and drive unprecedented growth in your business.</p>
+                            <div class="hero-buttons">
+                                <a href="../AIServices/AIServices.html" class="secondary-button">Discover AI
+                                    Solutions</a>
+                                <a href="../Contact/contact.html" class="secondary-button">Get AI Consultation</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 3 -->
+            <div class="slide">
+                <div class="container">
+                    <div class="hero-content">
+                        <div class="hero-text">
+                            <h1>Smart Billing Software for Modern Businesses</h1>
+                            <p>Simplify invoicing, manage payments, and track your business finances all in one place.
+                                Our cloud-based billing system helps you automate operations, save time, and get paid
+                                faster.</p>
+                            <div class="hero-buttons">
+                                <a href="../BillingInvoice/BillingInvoice.html" class="secondary-button">Explore Billing
+                                    Services</a>
+                                <a href="../Contact/contact.html" class="secondary-button">Start  Journey</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 4 -->
+            <div class="slide">
+                <div class="container">
+                    <div class="hero-content">
+                        <div class="hero-text">
+                            <h1>Custom Software Built for Your Success</h1>
+                            <p>Get tailor-made software solutions that perfectly fit your business needs. From CRM
+                                systems
+                                to mobile apps, we build technology that drives real results and measurable growth.</p>
+                            <div class="hero-buttons">
+                                <a href="../CustomSoftware/CustomSoftware.html" class="secondary-button">View Our
+                                    Work</a>
+                                <a href="../Contact/contact.html" class="secondary-button">Request Quote</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slider Navigation -->
+        <div class="slider-nav">
+            <button class="prev-btn" onclick="changeSlide(-1)">
+                <i class="fas fa-chevron-left"></i>
+            </button>
+            <button class="next-btn" onclick="changeSlide(1)">
+                <i class="fas fa-chevron-right"></i>
+            </button>
+        </div>
+    </section>
+
+    <!-- About Us Section with Scroll Animation -->
+    <section class="about section-padding" id="about">
+        <video class="about-bg-video" autoplay muted loop playsinline>
+          <source src="../Assets/Aboutus.mp4" type="video/mp4">
+          Your browser does not support the video tag.
+        </video>
+        <div class="about-overlay"></div>
+        <div class="container">
+            <h1 class="section-title">About <span class="">Zonixtec</span></h1>
+            <div class="about-container">
+                <div class="about-content">
+                    <h2>Your Success Is Our <span>Mission</span></h2>
+                    <p>At Zonixtec, we are more than a tech company—we are your <strong>digital innovation
+                            partner</strong>. Our mission is simple: to build solutions that <strong>solve real
+                            problems</strong>, <strong>deliver measurable results</strong>, and <strong>drive
+                            growth</strong>.</p>
+                    <p>With expertise in <strong>CRM, ERP, Billing Software, Website Development, and Mobile
+                            Applications</strong>, we design and
+                        develop platforms that make businesses <strong>smarter, faster, and future-ready</strong>.</p>
+                </div>
+            </div>
+        </div>
+    </section>  
+
+  <!--open booking 30 min call modal -->
+
+  <div id="bookingModal" class="booking-modal">
+    <div class="booking-modal-content">
+      <!-- CLOSE BUTTON -->
+      <span class="booking-modal-close" onclick="closeBookingModal()">&times;</span>
+
+      <!-- STEP PROGRESS -->
+      <div class="booking-progress-indicator">
+        <div class="booking-progress-step booking-active" id="progress1" data-step="1"></div>
+        <div class="booking-progress-line" id="line1"></div>
+        <div class="booking-progress-step" id="progress2" data-step="2"></div>
+        <div class="booking-progress-line" id="line2"></div>
+        <div class="booking-progress-step" id="progress3" data-step="3"></div>
+        <div class="booking-progress-line" id="line3"></div>
+        <div class="booking-progress-step" id="progress4" data-step="4"></div>
+      </div>
+
+      <!-- STEP 1 -->
+      <div class="booking-modal-step booking-active" id="step1">
+        <div class="booking-step-header">
+          <div class="booking-step-number">1</div>
+          <h2 class="booking-step-title">
+            Zonixtec — 30-Minute Discovery Call
+          </h2>
+        </div>
+
+        <div class="booking-discovery-subtitle">
+          Duration: 30 Minutes | Mode: Web Conference
+        </div>
+
+        <div class="booking-session-overview">
+          <h4 class="booking-session-title">
+            In this quick session, we'll cover:
+          </h4>
+          <div class="booking-session-items-grid">
+            <div class="booking-session-item">
+              <i class="fas fa-check-circle"></i>
+              <span>Introduction & Requirement Understanding</span>
+            </div>
+            <div class="booking-session-item">
+              <i class="fas fa-check-circle"></i>
+              <span>Relevant Use Case Demo</span>
+            </div>
+            <div class="booking-session-item">
+              <i class="fas fa-check-circle"></i>
+              <span>Technology Solutions & Offerings</span>
+            </div>
+            <div class="booking-session-item">
+              <i class="fas fa-check-circle"></i>
+              <span>Project Roadmap & Next Steps</span>
+            </div>
+          </div>
+          <div class="booking-discovery-goal">
+            <strong>Goal:</strong>
+            <p>
+              Understand your needs and explore how Zonixtec can deliver the
+              right tech solutions for your project.
+            </p>
+          </div>
+        </div>
+        <div class="booking-step-navigation">
+          <div></div>
+          <button class="booking-btn-primary" onclick="nextStep(1)">
+            Next: Select Date <i class="fas fa-arrow-right"></i>
+          </button>
+        </div>
+      </div>
+
+      <!-- STEP 2 -->
+      <div class="booking-modal-step" id="step2">
+        <div class="booking-step-header">
+          <div class="booking-step-number">2</div>
+          <h2 class="booking-step-title">Select Your Preferred Date</h2>
+        </div>
+
+        <input type="text" id="dateInput" class="booking-calendar-input" placeholder="Pick a date" readonly />
+
+        <div class="booking-step-navigation">
+          <button class="booking-btn-secondary" onclick="previousStep(2)">
+            <i class="fas fa-arrow-left"></i> Back
+          </button>
+          <button class="booking-btn-primary" id="dateNextBtn" onclick="nextStep(2)" disabled>
+            Next: Select Time <i class="fas fa-arrow-right"></i>
+          </button>
+        </div>
+      </div>
+
+      <!-- STEP 3 -->
+      <div class="booking-modal-step" id="step3">
+        <div class="booking-step-header">
+          <div class="booking-step-number">3</div>
+          <h2 class="booking-step-title">Choose Your Time Slot</h2>
+        </div>
+
+        <div class="booking-time-slots">
+          <div class="booking-time-slot" data-time="10:30">10:30 AM</div>
+          <div class="booking-time-slot" data-time="11:00">11:00 AM</div>
+          <div class="booking-time-slot" data-time="11:30">11:30 AM</div>
+          <div class="booking-time-slot" data-time="12:00">12:00 PM</div>
+          <div class="booking-time-slot" data-time="12:30">12:30 PM</div>
+          <div class="booking-time-slot" data-time="13:00">1:00 PM</div>
+          <div class="booking-time-slot" data-time="13:30">1:30 PM</div>
+          <div class="booking-time-slot" data-time="14:00">2:00 PM</div>
+          <div class="booking-time-slot" data-time="14:30">2:30 PM</div>
+          <div class="booking-time-slot" data-time="15:00">3:00 PM</div>
+          <div class="booking-time-slot" data-time="15:30">3:30 PM</div>
+          <div class="booking-time-slot" data-time="16:00">4:00 PM</div>
+          <div class="booking-time-slot" data-time="16:30">4:30 PM</div>
+          <div class="booking-time-slot" data-time="17:00">5:00 PM</div>
+        </div>
+        <div class="booking-step-navigation">
+          <button class="booking-btn-secondary" onclick="previousStep(3)">
+            <i class="fas fa-arrow-left"></i> Back
+          </button>
+          <button class="booking-btn-primary" id="timeNextBtn" onclick="nextStep(3)" disabled>
+            Next: Your Info <i class="fas fa-arrow-right"></i>
+          </button>
+        </div>
+      </div>
+
+      <!-- STEP 4 -->
+      <div class="booking-modal-step" id="step4">
+        <div class="booking-step-header">
+          <div class="booking-step-number">4</div>
+          <h2 class="booking-step-title">Your Information</h2>
+        </div>
+
+        <form class="booking-modal-form" id="bookingFormPage">
+          <div class="form-group-row">
+            <label for="bookingName">Full Name</label>
+            <input type="text" id="bookingName" placeholder="Enter your full name" required />
+          </div>
+          <span class="error-text" id="nameError"></span>
+
+          <div class="form-group-row">
+            <label for="bookingEmail">Email</label>
+            <input type="email" id="bookingEmail" placeholder="Enter your email" required />
+          </div>
+          <span class="error-text" id="emailError"></span>
+
+          <div class="form-group-row">
+            <label for="bookingPhone">Phone</label>
+            <input type="tel" id="bookingPhone" placeholder="Enter your phone number" required />
+          </div>
+          <span class="error-text" id="phoneError"></span>
+
+          <div class="form-group-row">
+            <label for="bookingCompany">Company</label>
+            <input type="text" id="bookingCompany" placeholder="Company (optional)" />
+          </div>
+
+          <div class="form-group-row">
+            <label for="bookingMessage">Message</label>
+            <textarea id="bookingMessage" placeholder="Describe what services you need..."></textarea>
+          </div>
+          <span class="error-text" id="messageError"></span>
+
+          <div class="booking-step-navigation">
+            <button type="button" class="booking-btn-secondary" onclick="previousStep(4)">
+              <i class="fas fa-arrow-left"></i> Back
+            </button>
+
+            <button type="submit" class="booking-btn-primary">
+              <i class="fas fa-calendar-check"></i> Book My Free Consultation
+            </button>
+          </div>
+        </form>
+      </div>
+
+      <!-- SUCCESS -->
+      <div id="bookingSuccessPage" class="booking-success-message">
+        <i class="fas fa-check-circle"></i>
+        <h3>Your Call is Booked!</h3>
+        <p>Our team will contact you shortly. Thank you!</p>
+      </div>
+    </div>
+  </div>
+  <!-- Services Section -->
+  <section class="services-section section-padding" id="services">
+    <div class="container">
+      <div class="services-header">
+        <h2>Next-Gen Services Tailored for Your Business</h2>
+        <p>
+          We provide a complete range of
+          <strong>technology services</strong> to help companies unlock new
+          opportunities.
+        </p>
+      </div>
+
+      <div class="services-grid">
+        <!-- Custom Software Development -->
+        <div class="service-card">
+          <div class="service-icon">
+            <i class="fas fa-code"></i>
+          </div>
+          <h3>Custom Software Development</h3>
+          <p>
+            Tailor-made software built to fit your unique business needs. Our
+            custom software development helps you improve efficiency and scale
+            with ease.
+          </p>
+          <a href="../CustomSoftware/CustomSoftware.html" class="service-link">Learn More <i
+              class="fas fa-arrow-right"></i></a>
+        </div>
+
+        <!-- Mobile App Development -->
+        <div class="service-card">
+          <div class="service-icon">
+            <i class="fas fa-mobile-alt"></i>
+          </div>
+          <h3>Mobile App Development</h3>
+          <p>
+            We design and develop secure, high-performing mobile apps for
+            Android and iOS. Our mobile app development services boost
+            customer engagement and growth.
+          </p>
+          <a href="../MobileDevelopment/MobileDevelopment.html" class="service-link">Learn More <i
+              class="fas fa-arrow-right"></i></a>
+        </div>
+
+        <!-- AI & Machine Learning -->
+        <div class="service-card">
+          <div class="service-icon">
+            <i class="fas fa-database"></i>
+          </div>
+          <h3>CRM Solutions</h3>
+          <p>
+            Powerful CRM systems designed to streamline customer management,
+            boost sales efficiency, and enhance business relationships.
+            Simplify your workflow with smart automation and insights.
+          </p>
+          <a href="../CRMSolutions/CRMSolutions.html" class="service-link">Learn More <i
+              class="fas fa-arrow-right"></i></a>
+        </div>
+
+        <!-- Billing Software -->
+        <div class="service-card">
+          <div class="service-icon">
+            <i class="fas fa-file-invoice"></i>
+          </div>
+          <h3>Billing Software</h3>
+          <p>
+            Custom billing software designed to simplify invoicing, track
+            payments, and manage financial records efficiently. Automate your
+            billing process with accuracy and ease.
+          </p>
+          <a href="../BillingInvoice/BillingInvoice.html" class="service-link">Learn More <i
+              class="fas fa-arrow-right"></i></a>
+        </div>
+
+        <!-- UX/UI Design -->
+        <div class="service-card">
+          <div class="service-icon">
+            <i class="fas fa-palette"></i>
+          </div>
+          <h3>UI/UX Design</h3>
+          <p>
+            User-friendly, modern, and responsive designs that enhance
+            customer experience. Our UI/UX design services make apps and
+            websites simple yet powerful.
+          </p>
+          <a href="../UIUX/ui.html" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+        </div>
+
+        <!-- AI Strategy & Consulting -->
+        <div class="service-card">
+          <div class="service-icon">
+            <i class="fas fa-chart-line"></i>
+          </div>
+          <h3>AI Strategy & Consulting</h3>
+          <p>
+            Expert guidance to adopt AI in your business. Our AI strategy and
+            consulting services help you innovate, reduce costs, and stay
+            future-ready.
+          </p>
+          <a href="../AIStrategy/AIStrategy.html" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+
+      <div class="services-cta">
+        <a href="../Services/Services.html" class="secondary-button">Explore All Services</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stats Section -->
+
+  <!-- Industries Section -->
+  <section class="industries section-padding" id="industries">
+    <div class="container">
+      <div class="section-header">
+        <h2>Industries We Serve</h2>
+        <p>
+          We deliver custom IT solutions across industries, solving unique
+          challenges with technology.
+        </p>
+      </div>
+      <div class="industries-container">
+        <div class="industry-card">
+          <div class="industry-icon">
+            <i class="fas fa-heartbeat"></i>
+          </div>
+          <h3>Healthcare Software</h3>
+          <p>
+            Smart solutions for hospitals and clinics to improve patient care
+            and medical operations.
+          </p>
+        </div>
+        <div class="industry-card">
+          <div class="industry-icon">
+            <i class="fas fa-university"></i>
+          </div>
+          <h3>Fintech Solutions</h3>
+          <p>
+            Secure, compliant, and innovative software for banks, insurance,
+            and fintech companies.
+          </p>
+        </div>
+        <div class="industry-card">
+          <div class="industry-icon">
+            <i class="fas fa-shopping-cart"></i>
+          </div>
+          <h3>Retail & E-commerce</h3>
+          <p>
+            Omnichannel platforms that improve customer experience and
+            streamline sales.
+          </p>
+        </div>
+        <div class="industry-card">
+          <div class="industry-icon">
+            <i class="fas fa-graduation-cap"></i>
+          </div>
+          <h3>EdTech Solutions</h3>
+          <p>
+            Learning platforms that make education interactive, engaging, and
+            effective.
+          </p>
+        </div>
+        <div class="industry-card">
+          <div class="industry-icon">
+            <i class="fas fa-industry"></i>
+          </div>
+          <h3>Manufacturing Technology</h3>
+          <p>
+            Industry 4.0 solutions to optimize production, automation, and
+            supply chains.
+          </p>
+        </div>
+        <div class="industry-card">
+          <div class="industry-icon">
+            <i class="fas fa-truck"></i>
+          </div>
+          <h3>Logistics Software</h3>
+          <p>
+            Smart logistics applications that reduce costs and improve
+            delivery efficiency.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials Section -->
+
+  <section class="testimonials-section section-padding" id="testimonials">
+    <div class="container">
+      <div class="section-header">
+        <h2>Client Testimonials</h2>
+        <p>Discover what our clients say about working with Zonixtec.</p>
+      </div>
+
+      <div class="testimonials-container">
+        <div class="testimonials-wrapper" id="testimonialsWrapper">
+          <!-- Card 1 -->
+          <div class="testimonial-card">
+            <div class="testimonial-inner">
+              <div class="quote-icon"><i class="fas fa-quote-right"></i></div>
+              <h3 class="client-name">Shri. Krishnal Maharaj</h3>
+              <p class="client-position">Founder, Kaleshwari Temple</p>
+              <p class="testimonial-quote">
+                Zonixtec helped us increase website traffic by 150% and online
+                donations by 40% using a clean and responsive website.
+              </p>
+              <div class="rating">
+                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                  class="fas fa-star"></i><i class="fas fa-star"></i>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="testimonial-card">
+            <div class="testimonial-inner">
+              <div class="quote-icon"><i class="fas fa-quote-right"></i></div>
+              <h3 class="client-name">Dhanashree Mhaske</h3>
+              <p class="client-position">Financial Expert</p>
+              <p class="testimonial-quote">
+                Their automation tools saved me 20+ hours every week and
+                increased trading efficiency by 35% with smooth workflow
+                integration.
+              </p>
+              <div class="rating">
+                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                  class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="testimonial-card">
+            <div class="testimonial-inner">
+              <div class="quote-icon"><i class="fas fa-quote-right"></i></div>
+              <h3 class="client-name">Uma Borade</h3>
+              <p class="client-position">Jewellery Business</p>
+              <p class="testimonial-quote">
+                Zonixtec reduced our billing errors by 70% and made our
+                operations 3× faster with their efficient inventory and
+                billing system.
+              </p>
+              <div class="rating">
+                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                  class="fas fa-star"></i><i class="fas fa-star"></i>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 4 -->
+          <div class="testimonial-card">
+            <div class="testimonial-inner">
+              <div class="quote-icon"><i class="fas fa-quote-right"></i></div>
+              <h3 class="client-name">EasyEAuction</h3>
+              <p class="client-position">Auction Platform</p>
+              <p class="testimonial-quote">
+                Their auction system automated 80% of our processes and saved
+                30+ working hours weekly with smooth real-time bidding.
+              </p>
+              <div class="rating">
+                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                  class="fas fa-star"></i><i class="fas fa-star"></i>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 5 -->
+          <div class="testimonial-card">
+            <div class="testimonial-inner">
+              <div class="quote-icon"><i class="fas fa-quote-right"></i></div>
+              <h3 class="client-name">Morya Cars</h3>
+              <p class="client-position">Car CRM User</p>
+              <p class="testimonial-quote">
+                With Zonixtec CRM, our sales efficiency improved by 45% and
+                saved more than ₹1 lakh in operational costs.
+              </p>
+              <div class="rating">
+                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                  class="fas fa-star"></i><i class="fas fa-star"></i>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 6 -->
+          <div class="testimonial-card">
+            <div class="testimonial-inner">
+              <div class="quote-icon"><i class="fas fa-quote-right"></i></div>
+              <h3 class="client-name">Cobbler Services</h3>
+              <p class="client-position">CRM Business</p>
+              <p class="testimonial-quote">
+                Customer follow-ups improved by 50% and manual work reduced by
+                40% thanks to their automated CRM platform.
+              </p>
+              <div class="rating">
+                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                  class="fas fa-star"></i><i class="fas fa-star"></i>
+              </div>
+            </div>
+          </div>
+
+          <!-- Duplicate Cards for Infinite Loop -->
+          <!-- Card 1 Duplicate -->
+          <div class="testimonial-card">
+            <div class="testimonial-inner">
+              <div class="quote-icon"><i class="fas fa-quote-right"></i></div>
+              <h3 class="client-name">Shri. Krishnal Maharaj</h3>
+              <p class="client-position">Founder, Kaleshwari Temple</p>
+              <p class="testimonial-quote">
+                Zonixtec helped us increase website traffic by 150% and online
+                donations by 40% using a clean and responsive website.
+              </p>
+              <div class="rating">
+                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                  class="fas fa-star"></i><i class="fas fa-star"></i>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 2 Duplicate -->
+          <div class="testimonial-card">
+            <div class="testimonial-inner">
+              <div class="quote-icon"><i class="fas fa-quote-right"></i></div>
+              <h3 class="client-name">Dhanashree Mhaske</h3>
+              <p class="client-position">Financial Expert</p>
+              <p class="testimonial-quote">
+                Their automation tools saved me 20+ hours every week and
+                increased trading efficiency by 35% with smooth workflow
+                integration.
+              </p>
+              <div class="rating">
+                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                  class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 3 Duplicate -->
+          <div class="testimonial-card">
+            <div class="testimonial-inner">
+              <div class="quote-icon"><i class="fas fa-quote-right"></i></div>
+              <h3 class="client-name">Uma Borade</h3>
+              <p class="client-position">Jewellery Business</p>
+              <p class="testimonial-quote">
+                Zonixtec reduced our billing errors by 70% and made our
+                operations 3× faster with their efficient inventory and
+                billing system.
+              </p>
+              <div class="rating">
+                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                  class="fas fa-star"></i><i class="fas fa-star"></i>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 4 Duplicate -->
+          <div class="testimonial-card">
+            <div class="testimonial-inner">
+              <div class="quote-icon"><i class="fas fa-quote-right"></i></div>
+              <h3 class="client-name">EasyEAuction</h3>
+              <p class="client-position">Auction Platform</p>
+              <p class="testimonial-quote">
+                Their auction system automated 80% of our processes and saved
+                30+ working hours weekly with smooth real-time bidding.
+              </p>
+              <div class="rating">
+                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                  class="fas fa-star"></i><i class="fas fa-star"></i>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 5 Duplicate -->
+          <div class="testimonial-card">
+            <div class="testimonial-inner">
+              <div class="quote-icon"><i class="fas fa-quote-right"></i></div>
+              <h3 class="client-name">Morya Cars</h3>
+              <p class="client-position">Car CRM User</p>
+              <p class="testimonial-quote">
+                With Zonixtec CRM, our sales efficiency improved by 45% and
+                saved more than ₹1 lakh in operational costs.
+              </p>
+              <div class="rating">
+                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                  class="fas fa-star"></i><i class="fas fa-star"></i>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 6 Duplicate -->
+          <div class="testimonial-card">
+            <div class="testimonial-inner">
+              <div class="quote-icon"><i class="fas fa-quote-right"></i></div>
+              <h3 class="client-name">Cobbler Services</h3>
+              <p class="client-position">CRM Business</p>
+              <p class="testimonial-quote">
+                Customer follow-ups improved by 50% and manual work reduced by
+                40% thanks to their automated CRM platform.
+              </p>
+              <div class="rating">
+                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                  class="fas fa-star"></i><i class="fas fa-star"></i>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Mobile-only instruction -->
+      <div class="testimonials-mobile-hint">
+        <p><i class="fas fa-hand-pointer"></i> Tap any card to pause</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <!-- Contact Section -->
+  <section class="contact section-padding" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <h2>Get In Touch</h2>
+        <p>
+          Ready to start your next project? Connect with our team to discuss
+          your requirements and find the right solution.
+        </p>
+      </div>
+      <div class="contact-container">
+        <div class="contact-info">
+          <div>
+            <h3>Contact Information</h3>
+            <p>
+              Have questions about our software development services or want
+              to discuss a potential project? Reach out to us through any of
+              the channels below.
+            </p>
+          </div>
+          <div class="contact-details">
+            <div class="contact-item">
+              <div class="contact-icon">
+                <i class="fas fa-map-marker-alt"></i>
+              </div>
+              <div class="contact-text">
+                <h4>Our Location</h4>
+                <a href="https://www.google.com/maps?q=Zonixtec+IT+Services+PVT+LTD+2nd+Floor,+Vasukamal+Express,+Rohan+Sehar+Ln,+Pan+Card+Club+Rd,+behind+Beverly+Hills+Society,+Samarth+Colony,+Baner"
+                  target="_blank" rel="noopener">
+                  Zonixtec IT Services Pvt Ltd 2nd Floor, Vasukamal Express,
+                  Rohan Sehar Ln, Pan Card Club Rd, behind Beverly Hills
+                  Society, Samarth Colony, Baner 411069, Pune, Maharashtra,
+                  India
+                </a>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon">
+                <i class="fas fa-phone"></i>
+              </div>
+              <div class="contact-text">
+                <h4>Call Us</h4>
+                <a href="tel:+919209670926">+91 9209670926</a>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon">
+                <i class="fas fa-envelope"></i>
+              </div>
+              <div class="contact-text">
+                <h4>Email Us</h4>
+                <a href="mailto:support@office.zonixtec.com">support@office.zonixtec.com</a>
+              </div>
+            </div>
+          </div>
+          <div class="social-links">
+            <a href="https://www.linkedin.com/company/zonixtec-it-services-private-limited/" aria-label="LinkedIn"><i
+                class="fab fa-linkedin-in"></i></a>
+            <a href="https://www.instagram.com/zonixtec_it_services_pune?igsh=MWhpaXJ1aHU1OGJ4Zg==" aria-label="Instagram"><i
+                class="fab fa-instagram"></i></a>
+          </div>
+        </div>
+        <div class="contact-form">
+          <form id="contactForm">
+            <div class="form-group">
+              <label for="name">Your Name <span class="required-asterisk">*</span></label>
+              <input type="text" id="name" name="name" class="form-control" required inputmode="text"
+                autocomplete="name" maxlength="100" />
+            </div>
+            <div class="form-group">
+              <label for="email">Your Email <span class="required-asterisk">*</span></label>
+              <input type="email" id="email" name="email" class="form-control" required
+                pattern="^[a-zA-Z0-9._-]+@[a-zA-Z0-9.-]+\.(com|org|net|edu|gov|in|co|uk|us|info|biz|io|tech|dev)$"
+                title="Please enter a valid email address with a recognized domain (e.g., name@example.com)" autocomplete="email"
+                inputmode="email" maxlength="100" />
+              <small class="validation-hint">Enter a valid email address</small>
+            </div>
+            <div class="form-group">
+              <label for="phone">Phone Number <span class="required-asterisk">*</span></label>
+              <input type="tel" id="phone" name="phone" class="form-control" required
+                pattern="[0-9]{10}" title="Please enter a 10-digit phone number"
+                inputmode="tel" maxlength="10" placeholder="Enter 10-digit phone number" />
+              <small class="validation-hint">Enter a 10-digit phone number</small>
+            </div>
+            <div class="form-group">
+              <label for="subject">Subject <span class="required-asterisk">*</span></label>
+              <input type="text" id="subject" name="subject" class="form-control" required minlength="5" maxlength="200"
+                title="Please enter at least 5 characters" />
+              <small class="validation-hint">Minimum 5 characters required</small>
+            </div>
+            <div class="form-group">
+              <label for="message">Your Message <span class="required-asterisk">*</span></label>
+              <textarea id="message" name="message" class="form-control" required minlength="10" maxlength="1000"
+                title="Please enter at least 10 characters"></textarea>
+              <small class="validation-hint">Minimum 10 characters required</small>
+            </div>
+            <button type="submit" class="submit-btn">Send Message</button>
+          </form>
+          <div id="form-message" style="
+                display: none;
+                margin-top: 15px;
+                padding: 10px;
+                border-radius: 5px;
+              "></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-container">
+        <!-- Solutions Section with Dropdowns -->
+        <div class="footer-col">
+          <h3>Solutions</h3>
+          <div class="footer-links">
+            <!-- AI Services Dropdown -->
+            <div class="footer-dropdown">
+              <div class="footer-dropdown-header">
+                <a href="../AIServices/AIServices.html"><i class="fas fa-chevron-right"></i> AI Services</a>
+                <span class="dropdown-toggle"><i class="fas fa-chevron-down"></i></span>
+              </div>
+              <div class="footer-dropdown-content">
+                <a href="../AIStrategy/AIStrategy.html"><i class="fas fa-chevron-right"></i> AI Strategy &
+                  Consulting</a>
+                <a href="../MachineLearning/MachineLearning.html"><i class="fas fa-chevron-right"></i> Machine
+                  Learning</a>
+                <a href="../NLP/NLP.html"><i class="fas fa-chevron-right"></i> Natural Language
+                  Processing</a>
+                <a href="../ComputerVision/ComputerVision.html"><i class="fas fa-chevron-right"></i> Computer Vision</a>
+                <a href="../PredictiveAnalytics/PredictiveAnalytics.html"><i class="fas fa-chevron-right"></i>
+                  Predictive
+                  Analytics</a>
+                <a href="../ProcessAutomation/ProcessAutomation.html"><i class="fas fa-chevron-right"></i> Process
+                  Automation</a>
+              </div>
+            </div>
+
+            <!-- Core Development Dropdown -->
+            <div class="footer-dropdown">
+              <div class="footer-dropdown-header">
+                <span><i class="fas fa-chevron-right"></i> Core Development</span>
+                <span class="dropdown-toggle"><i class="fas fa-chevron-down"></i></span>
+              </div>
+              <div class="footer-dropdown-content">
+                <a href="../CustomSoftware/CustomSoftware.html"><i class="fas fa-chevron-right"></i> Custom Software
+                  Development</a>
+                <a href="../MobileDevelopment/MobileDevelopment.html"><i class="fas fa-chevron-right"></i> Mobile App
+                  Development</a>
+                <a href="../CloudSolutions/CloudSolutions.html"><i class="fas fa-chevron-right"></i> Cloud Solutions</a>
+              </div>
+            </div>
+
+            <!-- Design & Experience Dropdown -->
+            <div class="footer-dropdown">
+              <div class="footer-dropdown-header">
+                <span><i class="fas fa-chevron-right"></i> Design &
+                  Experience</span>
+                <span class="dropdown-toggle"><i class="fas fa-chevron-down"></i></span>
+              </div>
+              <div class="footer-dropdown-content">
+                <a href="../UIUX/ui.html">UI/UX Design Services</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Insights Section -->
+        <div class="footer-col">
+          <h3>Insights</h3>
+          <div class="footer-links">
+            <a href="../CaseStudies/CaseStudies.html"><i class="fas fa-chevron-right"></i> Case Studies</a>
+            <a href="../Blogs/Blogs.html"><i class="fas fa-chevron-right"></i> Blogs</a>
+            <a href="../CEODesk/CEODesk.html"><i class="fas fa-chevron-right"></i> From CEO's Desk</a>
+            <a href="../FAQs/FAQs.html"><i class="fas fa-chevron-right"></i> FAQs</a>
+            <a href="../Guides/Guides.html"><i class="fas fa-chevron-right"></i> Guides</a>
+            <a href="../HowTos/HowTos.html"><i class="fas fa-chevron-right"></i> How-tos</a>
+          </div>
+        </div>
+
+        <!-- Company Section -->
+        <div class="footer-col">
+          <h3>Company</h3>
+          <div class="footer-links">
+            <a href="../About/aboutus.html"><i class="fas fa-chevron-right"></i> About Us</a>
+            <a href="../About/aboutus.html#story"><i class="fas fa-chevron-right"></i> Our Story</a>
+            <a href="../About/aboutus.html#mission"><i class="fas fa-chevron-right"></i> Mission & Vision</a>
+            <a href="../About/aboutus.html#journey"><i class="fas fa-chevron-right"></i> Our Journey</a>
+            <a href="../About/aboutus.html#values"><i class="fas fa-chevron-right"></i> Core Values</a>
+            <a href="../Leadership/Leadership.html"><i class="fas fa-chevron-right"></i> Leadership</a>
+            <a href="../Gallery/Gallery.html"><i class="fas fa-chevron-right"></i> Culture &amp; Events</a>
+          </div>
+        </div>
+
+        <!-- Quick Links Section -->
+        <div class="footer-col">
+          <h3>Quick Links</h3>
+          <div class="footer-links">
+            <a href="../Home/home.html"><i class="fas fa-chevron-right"></i> Home</a>
+            <a href="../Testimonials/Testimonials.html"><i class="fas fa-chevron-right"></i> Testimonials</a>
+            <a href="../Career/Career.html"><i class="fas fa-chevron-right"></i> Careers</a>
+            <a href="../Contact/contact.html"><i class="fas fa-chevron-right"></i> Contact Us</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>
+          &copy; 2024-2026 Zonixtec IT Services Pvt Ltd. All Rights Reserved.
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Booking Modal -->
+  <!-- Placeholder where booking modal will load -->
+  <div id="bookingModalContainer"></div>
+
+  <!-- ===== BUSINESS QUALIFIER WIDGET ===== -->
+  <div class="qualifier-container">
+
+    <!-- Floating Action Button -->
+    <div class="qualifier-fab-wrapper">
+      <button class="qualifier-toggle" id="qualifierToggle"
+              onclick="toggleQualifier()"
+              title="Find Your Perfect Solution">
+        <i class="fas fa-lightbulb"></i>
+      </button>
+      <span class="qualifier-fab-tag">Find Solution</span>
+    </div>
+
+    <!-- Qualifier Panel -->
+    <div class="qualifier-panel" id="qualifierPanel">
+
+      <!-- Header -->
+      <div class="qualifier-header">
+        <div class="qualifier-header-left">
+          <div class="qualifier-header-icon">
+            <i class="fas fa-lightbulb"></i>
+          </div>
+          <div class="qualifier-header-text">
+            <h3>Find Your Perfect Solution</h3>
+            <p>4 quick questions &bull; 2 minutes</p>
+          </div>
+        </div>
+        <button class="qualifier-close-btn" onclick="closeQualifier()" aria-label="Close">&#x2715;</button>
+      </div>
+
+      <!-- Progress Bar -->
+      <div class="qualifier-progress-wrap">
+        <div class="qualifier-progress-fill" id="qualProgressFill"></div>
+      </div>
+
+      <!-- Step Info -->
+      <div class="qualifier-step-info">
+        <span>Question <span id="qualStepCurrent">1</span> of 5</span>
+        <span class="step-title-label" id="qualStepTitleLabel">Your Business</span>
+      </div>
+
+      <!-- Scrollable Body -->
+      <div class="qualifier-body">
+
+        <!-- ── Step 1: Business Type ── -->
+        <div class="qualifier-step active" id="qualStep1">
+          <h4>What type of business do you run?</h4>
+          <p class="qual-sub">This helps us tailor our recommendation just for you.</p>
+          <div class="qual-options">
+            <div class="qual-option" data-value="startup"
+                 onclick="qualSelectOption(this,'businessType',1)">
+              <div class="qual-opt-icon"><i class="fas fa-rocket"></i></div>
+              <div class="qual-opt-label">Startup</div>
+            </div>
+            <div class="qual-option" data-value="sme"
+                 onclick="qualSelectOption(this,'businessType',1)">
+              <div class="qual-opt-icon"><i class="fas fa-building"></i></div>
+              <div class="qual-opt-label">Small / Medium Business</div>
+            </div>
+            <div class="qual-option" data-value="enterprise"
+                 onclick="qualSelectOption(this,'businessType',1)">
+              <div class="qual-opt-icon"><i class="fas fa-city"></i></div>
+              <div class="qual-opt-label">Large Enterprise</div>
+            </div>
+            <div class="qual-option" data-value="freelancer"
+                 onclick="qualSelectOption(this,'businessType',1)">
+              <div class="qual-opt-icon"><i class="fas fa-user-tie"></i></div>
+              <div class="qual-opt-label">Freelancer / Individual</div>
+            </div>
+          </div>
+          <div class="qual-nav">
+            <button class="qual-next-btn" id="qualNext1" disabled
+                    onclick="qualGoNext(1)">Continue &#x2192;</button>
+          </div>
+        </div>
+
+        <!-- ── Step 2: Main Challenge ── -->
+        <div class="qualifier-step" id="qualStep2">
+          <h4>What&rsquo;s your biggest challenge right now?</h4>
+          <p class="qual-sub">Select the area where you need the most help.</p>
+          <div class="qual-options">
+            <div class="qual-option" data-value="crm"
+                 onclick="qualSelectOption(this,'challenge',2)">
+              <div class="qual-opt-icon"><i class="fas fa-handshake"></i></div>
+              <div class="qual-opt-label">Managing Customers &amp; Sales</div>
+            </div>
+            <div class="qual-option" data-value="hrms"
+                 onclick="qualSelectOption(this,'challenge',2)">
+              <div class="qual-opt-icon"><i class="fas fa-users-cog"></i></div>
+              <div class="qual-opt-label">Managing HR &amp; Payroll</div>
+            </div>
+            <div class="qual-option" data-value="website"
+                 onclick="qualSelectOption(this,'challenge',2)">
+              <div class="qual-opt-icon"><i class="fas fa-globe"></i></div>
+              <div class="qual-opt-label">Need a Professional Website</div>
+            </div>
+            <div class="qual-option" data-value="mobile"
+                 onclick="qualSelectOption(this,'challenge',2)">
+              <div class="qual-opt-icon"><i class="fas fa-mobile-alt"></i></div>
+              <div class="qual-opt-label">Need a Mobile App</div>
+            </div>
+            <div class="qual-option" data-value="erp"
+                 onclick="qualSelectOption(this,'challenge',2)">
+              <div class="qual-opt-icon"><i class="fas fa-chart-bar"></i></div>
+              <div class="qual-opt-label">ERP / Billing System</div>
+            </div>
+            <div class="qual-option" data-value="ai"
+                 onclick="qualSelectOption(this,'challenge',2)">
+              <div class="qual-opt-icon"><i class="fas fa-brain"></i></div>
+              <div class="qual-opt-label">AI or Digital Marketing</div>
+            </div>
+          </div>
+          <div class="qual-nav">
+            <button class="qual-back-btn" onclick="qualGoBack(2)">&#x2190; Back</button>
+            <button class="qual-next-btn" id="qualNext2" disabled
+                    onclick="qualGoNext(2)">Continue &#x2192;</button>
+          </div>
+        </div>
+
+        <!-- ── Step 3: Team Size ── -->
+        <div class="qualifier-step" id="qualStep3">
+          <h4>How big is your team?</h4>
+          <p class="qual-sub">Helps us recommend the right scale of solution.</p>
+          <div class="qual-options">
+            <div class="qual-option" data-value="solo"
+                 onclick="qualSelectOption(this,'teamSize',3)">
+              <div class="qual-opt-icon"><i class="fas fa-user"></i></div>
+              <div class="qual-opt-label">Just Me (1)</div>
+            </div>
+            <div class="qual-option" data-value="small"
+                 onclick="qualSelectOption(this,'teamSize',3)">
+              <div class="qual-opt-icon"><i class="fas fa-user-friends"></i></div>
+              <div class="qual-opt-label">2 &ndash; 10 People</div>
+            </div>
+            <div class="qual-option" data-value="medium"
+                 onclick="qualSelectOption(this,'teamSize',3)">
+              <div class="qual-opt-icon"><i class="fas fa-users"></i></div>
+              <div class="qual-opt-label">11 &ndash; 50 People</div>
+            </div>
+            <div class="qual-option" data-value="large"
+                 onclick="qualSelectOption(this,'teamSize',3)">
+              <div class="qual-opt-icon"><i class="fas fa-sitemap"></i></div>
+              <div class="qual-opt-label">51+ People</div>
+            </div>
+          </div>
+          <div class="qual-nav">
+            <button class="qual-back-btn" onclick="qualGoBack(3)">&#x2190; Back</button>
+            <button class="qual-next-btn" id="qualNext3" disabled
+                    onclick="qualGoNext(3)">Continue &#x2192;</button>
+          </div>
+        </div>
+
+        <!-- ── Step 4: Timeline ── -->
+        <div class="qualifier-step" id="qualStep4">
+          <h4>When do you need the solution?</h4>
+          <p class="qual-sub">We&rsquo;ll plan and prioritise accordingly.</p>
+          <div class="qual-options">
+            <div class="qual-option" data-value="asap"
+                 onclick="qualSelectOption(this,'timeline',4)">
+              <div class="qual-opt-icon"><i class="fas fa-bolt"></i></div>
+              <div class="qual-opt-label">ASAP (within 1 month)</div>
+            </div>
+            <div class="qual-option" data-value="1to3"
+                 onclick="qualSelectOption(this,'timeline',4)">
+              <div class="qual-opt-icon"><i class="fas fa-calendar-alt"></i></div>
+              <div class="qual-opt-label">1 &ndash; 3 Months</div>
+            </div>
+            <div class="qual-option" data-value="3to6"
+                 onclick="qualSelectOption(this,'timeline',4)">
+              <div class="qual-opt-icon"><i class="fas fa-calendar-check"></i></div>
+              <div class="qual-opt-label">3 &ndash; 6 Months</div>
+            </div>
+            <div class="qual-option" data-value="planning"
+                 onclick="qualSelectOption(this,'timeline',4)">
+              <div class="qual-opt-icon"><i class="fas fa-clipboard-list"></i></div>
+              <div class="qual-opt-label">Still Planning</div>
+            </div>
+          </div>
+          <div class="qual-nav">
+            <button class="qual-back-btn" onclick="qualGoBack(4)">&#x2190; Back</button>
+            <button class="qual-next-btn" id="qualNext4" disabled
+                    onclick="qualGoNext(4)">Get My Solution &#x2192;</button>
+          </div>
+        </div>
+
+        <!-- ── Step 5: Contact Info ── -->
+        <div class="qualifier-step" id="qualStep5">
+          <h4>Almost there! Where should we send your recommendation?</h4>
+          <p class="qual-sub">We&rsquo;ll send you a personalised solution report.</p>
+          <div class="qual-form-group">
+            <label for="qualName">Full Name *</label>
+            <input type="text" id="qualName" autocomplete="name"
+                   placeholder="e.g. Rahul Sharma" />
+          </div>
+          <div class="qual-form-group">
+            <label for="qualEmail">Work Email *</label>
+            <input type="email" id="qualEmail" autocomplete="email"
+                   placeholder="e.g. rahul@company.com" />
+          </div>
+          <div class="qual-form-group">
+            <label for="qualPhone">Phone / WhatsApp</label>
+            <input type="tel" id="qualPhone" autocomplete="tel"
+                   placeholder="e.g. +91 98765 43210" />
+          </div>
+          <p class="qual-privacy-note"><i class="fas fa-lock"></i> Your info is safe with us. We never spam.</p>
+          <div class="qual-nav">
+            <button class="qual-back-btn" onclick="qualGoBack(5)">&#x2190; Back</button>
+            <button class="qual-next-btn" id="qualSubmit" disabled
+                    onclick="qualSubmit()">View My Solution <i class="fas fa-arrow-right"></i></button>
+          </div>
+        </div>
+
+        <!-- ── Submitting / Loading ── -->
+        <div class="qualifier-step" id="qualStepSubmitting">
+          <div class="qual-submitting">
+            <i class="fas fa-circle-notch qual-spin-icon"></i>
+            <p>Analysing your business needs&hellip;</p>
+          </div>
+        </div>
+
+        <!-- ── Result ── -->
+        <div class="qualifier-step" id="qualStepResult">
+          <div class="qual-result-badge">
+            <i class="fas fa-check-circle"></i>
+            Your Recommended Solution
+          </div>
+          <div class="qual-result-card">
+            <span class="qual-result-icon" id="qualResultIcon"><i class="fas fa-star"></i></span>
+            <div class="qual-result-title" id="qualResultTitle">Solution</div>
+            <div class="qual-result-desc"  id="qualResultDesc">Description</div>
+            <div class="qual-result-tags"  id="qualResultTags"></div>
+          </div>
+          <div class="qual-result-actions">
+            <button class="qual-cta-primary" id="qualBookCall">
+              <i class="fas fa-phone" style="transform: scaleX(1);"></i> Book a Free 30-Min Call
+            </button>
+            <a class="qual-cta-secondary" id="qualLearnMore" href="#" target="_blank">
+              Explore This Solution &#x2192;
+            </a>
+          </div>
+          <p class="qual-result-footer-note">
+            Our expert will reach out within 24 hours.
+          </p>
+        </div>
+
+      </div><!-- /qualifier-body -->
+    </div><!-- /qualifier-panel -->
+  </div>
+  <!-- ===== END BUSINESS QUALIFIER WIDGET ===== -->
+
+  <!-- About Section Auto-Scroll Animation -->
+  <script src="https://cdn.jsdelivr.net/npm/flatpickr"></script>
+  <script src="./home.js"></script>
+  <script src="../script/30min-booking.js"></script>
+
+  <!-- Chatbot -->
+  <script src="../script/chatbot.js"></script>
+  <!-- Business Qualifier Widget -->
+  <script src="../script/qualifier.js"></script>
+  <script src="../script/navbar.js"></script>
+  <script src="../script/footer.js"></script>
+  <script src="../script/allabout.js"></script>
+
+  <!-- Success Popup Modal -->
+  <div id="successModal" class="success-modal" style="display: none;">
+    <div class="success-modal-content">
+      <div class="success-icon">
+        <i class="fas fa-check-circle"></i>
+      </div>
+      <h2>Thank You!</h2>
+      <p>Your message has been received successfully.</p>
+      <p class="success-subtext">We'll get back to you Soon</p>
+      <button class="success-btn" onclick="closeSuccessModal()">Close</button>
+    </div>
+  </div>
+
+  <!-- Remove slider navigation buttons on mobile -->
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      if (window.innerWidth <= 768) {
+        document
+          .querySelectorAll(".slider-nav, .prev-btn, .next-btn")
+          .forEach(function (element) {
+            if (element && element.parentNode) {
+              element.parentNode.removeChild(element);
+            }
+          });
+      }
+    });
+    
+    // Close success modal function
+    function closeSuccessModal() {
+      document.getElementById('successModal').style.display = 'none';
+    }
+    
+    // Close modal when clicking outside
+    document.addEventListener('click', function(e) {
+      const modal = document.getElementById('successModal');
+      if (e.target === modal) {
+        closeSuccessModal();
+      }
+    });
+  </script>
+</body>
+
+</html>

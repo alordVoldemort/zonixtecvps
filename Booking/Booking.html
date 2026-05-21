@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Book Your Free 30-Minute Consultation | Zonixtec</title>
+    <link
+      rel="icon"
+      href="../Assets/fibicon.png"
+      sizes="32x32"
+      type="image/png"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="../CSS/allDropdown.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Orbitron:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <!-- Flatpickr CSS for calendar -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/flatpickr/dist/flatpickr.min.css"
+    />
+
+    <!-- Navbar CSS -->
+    <link rel="stylesheet" href="../CSS/navbar.css" />
+    <link rel="stylesheet" href="../CSS/footer.css" />
+    <link rel="stylesheet" href="../CSS/booking-modal.css" />
+    <link rel="stylesheet" href="../CSS/bookingservice.css" />
+  </head>
+
+  <body>
+    <!-- Header -->
+    <!-- Header -->
+    <header id="header">
+      <div class="container">
+        <nav>
+          <a href="../Home/home.html" class="logo">
+            <img
+              src="../Assets/Logo.svg"
+              alt="Zonixtec Logo"
+              style="height: 40px; width: auto"
+            />
+          </a>
+          <div class="nav-links">
+            <!-- ABOUT DROPDOWN TRIGGER -->
+            <a href="#" class="about-toggle">About Us</a>
+            <!-- ABOUT DROPDOWN PANEL -->
+            <div class="about-dropdown">
+              <div>
+                <h2>About Us</h2>
+              </div>
+
+              <div class="about-container">
+                <div class="about-links">
+                  <div>
+                    <a href="../About/aboutus.html">About Zonixtec</a>
+                    <a href="../WhyZonixtec/WhyZonixtec.html">Why Zonixtec?</a>
+                    <a href="../OurHistory/OurHistory.html">Our Journey</a>
+                  </div>
+                  <div>
+                    <a href="../CEODesk/CEODesk.html">From CEO's Desk</a>
+                    <a href="../Leadership/Leadership.html">Leadership</a>
+                    <a href="../CaseStudies/CaseStudies.html">Case Study</a>
+                  </div>
+                </div>
+
+                <span class="about-close"><i class="fas fa-times"></i></span>
+
+                <div class="about-image">
+                  <img
+                    src="../Assets/ai-nuclear-energy-background-future-innovation-disruptive-technology 3.png"
+                    alt=""
+                  />
+                </div>
+              </div>
+            </div>
+
+            <div class="nav-services-dropdown">
+              <a href="../Services/Services.html" class="nav-services-toggle"
+                >Services <i class="fas fa-chevron-down"></i
+              ></a>
+              <div class="nav-services-content">
+                <div class="nav-services-scroll">
+                  <a href="../WebDesignDevelopment/WebDesignDevelopment.html"
+                    >Web Design & Development</a
+                  >
+                  <a href="../WebAppDevelopment/WebAppDevelopment.html"
+                    >Web App Development</a
+                  >
+                  <a href="../CustomSoftware/CustomSoftware.html"
+                    >Custom Software Development</a
+                  >
+                  <a href="../CRMSolutions/CRMSolutions.html"
+                    >Custom CRM Solutions</a
+                  >
+                  <a href="../ERPSolutions/ERPSolutions.html"
+                    >Custom ERP Solutions</a
+                  >
+                  <a href="../BillingInvoice/BillingInvoice.html"
+                    >Billing-Invoice Solutions</a
+                  >
+                  <a href="../AIStrategy/AIStrategy.html"
+                    >AI Strategy & Consulting</a
+                  >
+                  <a href="../DigitalMarketing/DigitalMarketing.html"
+                    >Digital Marketing Services</a
+                  >
+                  <a href="../MobileDevelopment/MobileDevelopment.html"
+                    >Mobile App Development</a
+                  >
+                  <a href="../UIUX/ui.html">UI/UX Design Services</a>
+
+                  <a href="../CloudSolutions/CloudSolutions.html"
+                    >Cloud Solutions</a
+                  >
+                  <a href="../HRMSSolutions/HRMSSolutions.html"
+                    >HRMS Solutions</a
+                  >
+                </div>
+              </div>
+            </div>
+
+            <a href="../Career/Career.html">Career</a>
+            <a href="../Contact/contact.html">Contact</a>
+            <a
+              href="javascript:void(0);"
+              class="cta-buttons"
+              onclick="openBookingModal()"
+            >
+              <i class="fas fa-phone-alt"></i> Book A 30 Min Call
+            </a>
+          </div>
+
+          <!-- BOOKING MODAL For Each Page -->
+
+          <button class="mobile-menu-btn" aria-label="Toggle mobile menu">
+            <span class="hamburger-line"></span>
+            <span class="hamburger-line"></span>
+            <span class="hamburger-line"></span>
+          </button>
+        </nav>
+      </div>
+    </header>
+
+    <div class="mobile-menu-overlay" id="mobileOverlay"></div>
+
+    <!-- Booking Hero -->
+    <section class="booking-hero">
+      <div class="container">
+        <h1 id="pageTitle">Book Your Free 30-Minute Consultation</h1>
+        <p>
+          Let's discuss how we can help transform your business with our expert
+          solutions
+        </p>
+        <div class="service-highlight" id="serviceHighlight">
+          <!-- This will be populated by JavaScript based on the service parameter -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Booking Form -->
+    <section class="booking-container">
+      <div class="booking-main-container">
+        <!-- Progress Indicator -->
+        <div class="progress-indicator">
+          <div class="progress-step active" id="progress1" data-step="1"></div>
+          <div class="progress-line" id="line1"></div>
+          <div class="progress-step" id="progress2" data-step="2"></div>
+          <div class="progress-line" id="line2"></div>
+          <div class="progress-step" id="progress3" data-step="3"></div>
+          <div class="progress-line" id="line3"></div>
+          <div class="progress-step" id="progress4" data-step="4"></div>
+        </div>
+
+        <!-- Step 1: Discovery Call Information -->
+        <div class="booking-step discovery-info-section active" id="step1">
+          <div class="step-header">
+            <div class="step-number">1</div>
+            <h2 class="step-title">Zonixtec — 30-Minute Discovery Call</h2>
+          </div>
+
+          <div class="discovery-subtitle">
+            Duration: 30 Minutes | Mode: Web Conference
+          </div>
+
+          <div class="session-overview-compact">
+            <h4 class="session-title">In this quick session, we'll cover:</h4>
+            <div class="session-items-grid">
+              <div class="session-item">
+                <i class="fas fa-check-circle"></i>
+                <span>Introduction & Requirement Understanding</span>
+              </div>
+              <div class="session-item">
+                <i class="fas fa-check-circle"></i>
+                <span>Relevant Use Case Demo</span>
+              </div>
+              <div class="session-item">
+                <i class="fas fa-check-circle"></i>
+                <span>Technology Solutions & Offerings</span>
+              </div>
+              <div class="session-item">
+                <i class="fas fa-check-circle"></i>
+                <span>Project Roadmap & Next Steps</span>
+              </div>
+              <!-- <div class="session-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Q&A Session</span>
+                        </div> -->
+            </div>
+
+            <div class="discovery-goal">
+              <strong>Goal:</strong>
+              <p>
+                Understand your needs and explore how Zonixtec can deliver the
+                right tech solutions for your project.
+              </p>
+            </div>
+          </div>
+
+          <div class="step-navigation">
+            <div></div>
+            <button class="nav-btn next-btn" onclick="nextStep(1)">
+              Next: Select Date <i class="fas fa-arrow-right"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- Step 2: Date Selection -->
+        <div class="booking-step calendar-section" id="step2">
+          <div class="step-header">
+            <div class="step-number">2</div>
+            <h2 class="step-title">Select Your Preferred Date</h2>
+          </div>
+
+          <div class="calendar-container">
+            <input
+              type="text"
+              id="dateInput"
+              class="calendar-input"
+              placeholder="Click to select date"
+              readonly
+            />
+          </div>
+
+          <div class="step-navigation">
+            <button class="nav-btn" onclick="previousStep(2)">
+              <i class="fas fa-arrow-left"></i> Back
+            </button>
+            <button
+              class="nav-btn next-btn"
+              id="dateNextBtn"
+              onclick="nextStep(2)"
+              disabled
+            >
+              Next: Select Time <i class="fas fa-arrow-right"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- Step 3: Time Selection -->
+        <div class="booking-step time-section" id="step3">
+          <div class="step-header">
+            <div class="step-number">3</div>
+            <h2 class="step-title">Choose Your Time Slot</h2>
+          </div>
+
+          <div class="time-slots-container">
+            <div class="time-slots" id="timeSlots">
+              <div class="time-slot" data-time="10:30">10:30 AM</div>
+              <div class="time-slot" data-time="11:00">11:00 AM</div>
+              <div class="time-slot" data-time="11:30">11:30 AM</div>
+              <div class="time-slot" data-time="12:00">12:00 PM</div>
+              <div class="time-slot" data-time="12:30">12:30 PM</div>
+              <div class="time-slot" data-time="13:00">1:00 PM</div>
+              <div class="time-slot" data-time="13:30">1:30 PM</div>
+              <div class="time-slot" data-time="14:00">2:00 PM</div>
+              <div class="time-slot" data-time="14:30">2:30 PM</div>
+              <div class="time-slot" data-time="15:00">3:00 PM</div>
+              <div class="time-slot" data-time="15:30">3:30 PM</div>
+              <div class="time-slot" data-time="16:00">4:00 PM</div>
+              <div class="time-slot" data-time="16:30">4:30 PM</div>
+              <div class="time-slot" data-time="17:00">5:00 PM</div>
+            </div>
+          </div>
+
+          <div class="step-navigation">
+            <button class="nav-btn" onclick="previousStep(3)">
+              <i class="fas fa-arrow-left"></i> Back
+            </button>
+            <button
+              class="nav-btn next-btn"
+              id="timeNextBtn"
+              onclick="nextStep(3)"
+              disabled
+            >
+              Next: Your Info <i class="fas fa-arrow-right"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- Step 4: Contact Information -->
+        <div class="booking-step contact-form-section" id="step4">
+          <div class="step-header">
+            <div class="step-number">4</div>
+            <h2 class="step-title">Your Information</h2>
+          </div>
+
+          <form class="booking-form-page" id="bookingFormPage">
+            <div class="form-fields">
+              <div class="form-row">
+                <div class="form-group-page">
+                  <label>Full Name <span>*</span></label>
+                  <input
+                    type="text"
+                    id="bookingName"
+                    placeholder="Enter your full name"
+                    required
+                  />
+                </div>
+                <div class="form-group-page">
+                  <label>Email Address <span>*</span></label>
+                  <input
+                    type="email"
+                    id="bookingEmail"
+                    placeholder="your@email.com"
+                    required
+                  />
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group-page">
+                  <label>Phone Number <span>*</span></label>
+                  <input
+                    type="tel"
+                    id="bookingPhone"
+                    placeholder="+91 999999999"
+                    required
+                  />
+                </div>
+                <div class="form-group-page">
+                  <label>Company Name</label>
+                  <input
+                    type="text"
+                    id="bookingCompany"
+                    placeholder="Your company (optional)"
+                  />
+                </div>
+              </div>
+
+              <div class="form-group-page full-width">
+                <label>Message / Additional Details</label>
+                <textarea
+                  id="bookingMessage"
+                  placeholder="Tell us about your project, specific requirements, or any questions you have..."
+                ></textarea>
+              </div>
+            </div>
+
+            <div class="step-navigation">
+              <button type="button" class="nav-btn" onclick="previousStep(4)">
+                <i class="fas fa-arrow-left"></i> Back
+              </button>
+              <button type="submit" class="nav-btn next-btn submit-btn-page">
+                <i class="fas fa-calendar-check"></i>
+                Book Free Consultation
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Success Message -->
+    <div class="success-message-page" id="bookingSuccessPage">
+      <i class="fas fa-check-circle"></i>
+      <strong>Your Call is Booked!</strong>
+      <p>
+        Our team will connect with you as soon as possible. Thank you for
+        choosing Zonixtec!
+      </p>
+    </div>
+
+    <!-- Flatpickr JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/flatpickr"></script>
+
+    <!-- Chatbot -->
+    <link rel="stylesheet" href="../CSS/chatbot.css" />
+    <script src="../script/chatbot.js"></script>
+
+    <script src="../script/bookingservice.js"></script>
+
+    <script src="../script/navbar.js"></script>
+    <script src="../script/allabout.js"></script>
+    <script src="../script/footer.js"></script>
+  </body>
+</html>

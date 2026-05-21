@@ -1,0 +1,873 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Artificial Intelligence & Machine Learning Development | Zonixtec</title>
+    <meta name="description"
+        content="Unlock business potential with Zonixtec's AI & ML solutions. From automation to predictive analytics, we help you streamline operations, enhance customer engagement, and accelerate growth.">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="icon" href="../Assets/fibicon.png" sizes="32x32" type="image/png">
+    <link rel="stylesheet" href="../CSS/allDropdown.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    
+    <!-- Flatpickr for Date Picker -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flatpickr/dist/flatpickr.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/flatpickr"></script>
+
+
+    <!-- Navbar CSS -->
+    <link rel="stylesheet" href="../CSS/navbar.css">
+    
+    <link rel="stylesheet" href="./MachineLearning.css">
+    <link rel="stylesheet" href="../CSS/footer.css">
+    <link rel="stylesheet" href="../CSS/orbital-tech-stack.css">
+    <link rel="stylesheet" href="../CSS/booking-modal.css">
+    <link rel="stylesheet" href="../CSS/mobile-menu.css">
+    
+    <link rel="stylesheet" href="../CSS/allDropdown.css">
+    <link rel="stylesheet" href="../CSS/30min-model.css">
+
+</head>
+
+<body>
+    <!-- Header -->
+    <header id="header">
+        <div class="container">
+            <nav>
+                <a href="../Home/home.html" class="logo">
+                    <img src="../Assets/Logo.svg" alt="Zonixtec Logo" style="height: 40px; width: auto;">
+                </a>
+                <div class="nav-links">
+
+                    <!-- ABOUT DROPDOWN TRIGGER -->
+                    <a href="#" class="about-toggle">About Us</a>
+                    <!-- ABOUT DROPDOWN PANEL -->
+                    <div class="about-dropdown">
+                        <div>
+                            <h2>About Us</h2>
+                        </div>
+
+                        <div class="about-container">
+
+                            <div class="about-links">
+                                <div>
+                                    <a href="../About/aboutus.html">About Zonixtec</a>
+                                    <a href="../WhyZonixtec/WhyZonixtec.html">Why Zonixtec?</a>
+                                    <a href="../OurHistory/OurHistory.html">Our Journey</a>
+                                </div>
+                                <div>
+                                    <a href="../CEODesk/CEODesk.html">From CEO's Desk</a>
+                                    <a href="../Leadership/Leadership.html">Leadership</a>
+                                    <a href="../CaseStudies/CaseStudies.html">Case Study</a>
+                                </div>
+                            </div>
+
+                            <span class="about-close">&times;</span>
+
+                            <div class="about-image">
+                                <img src="../Assets/ai-nuclear-energy-background-future-innovation-disruptive-technology 3.png"
+                                    alt="">
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="nav-services-dropdown">
+                        <a href="../Services/Services.html" class="nav-services-toggle">Services <i
+                                class="fas fa-chevron-down"></i></a>
+                        <div class="nav-services-content">
+                            <div class="nav-services-scroll">
+                                <a href="../WebDesignDevelopment/WebDesignDevelopment.html">Web Design & Development</a>
+                                <a href="../WebAppDevelopment/WebAppDevelopment.html">Web App Development</a>
+                                <a href="../CustomSoftware/CustomSoftware.html">Custom Software Development</a>
+                                <a href="../CRMSolutions/CRMSolutions.html">Custom CRM Solutions</a>
+                                <a href="../ERPSolutions/ERPSolutions.html">Custom ERP Solutions</a>
+                                <a href="../BillingInvoice/BillingInvoice.html">Billing-Invoice Solutions</a>
+                                <a href="../AIStrategy/AIStrategy.html">AI Strategy & Consulting</a>
+                                <a href="../DigitalMarketing/DigitalMarketing.html">Digital Marketing Services</a>
+                                <a href="../MobileDevelopment/MobileDevelopment.html">Mobile App Development</a>
+                                <a href="../UIUX/ui.html">UI/UX Design Services</a>
+
+                                <a href="../CloudSolutions/CloudSolutions.html">Cloud Solutions</a>
+                                <a href="../HRMSSolutions/HRMSSolutions.html">HRMS Solutions</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <a href="../Career/Career.html">Career</a>
+                    <a href="../Contact/contact.html">Contact</a>
+                    <a href="javascript:void(0);" class="cta-buttons" onclick="openBookingModal()">
+                        <i class="fas fa-phone-alt"></i> Book A 30 Min Call
+                    </a>
+
+                </div>
+
+                <!-- BOOKING MODAL For Each Page -->
+
+                <button class="mobile-menu-btn" aria-label="Toggle mobile menu">
+                    <span class="hamburger-line"></span>
+                    <span class="hamburger-line"></span>
+                    <span class="hamburger-line"></span>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="ai-section">
+            <div class="ai-pattern"></div>
+            <div class="container">
+                <div class="ai-hero">
+                    <h1 class="hero-title">Artificial Intelligence & Machine Learning</h1>
+                    <h2 class="hero-subtitle">Unlock Business Potential with Intelligent Solutions</h2>
+                    <p class="hero-description">Artificial Intelligence (AI) and Machine Learning (ML) are no longer
+                        future technologies—they are transforming businesses today. From predictive decision-making to
+                        smart automation, AI/ML helps organizations stay competitive, agile, and customer-centric. <br>
+                        At Zonixtec, we design AI & ML solutions that deliver measurable impact tailored to your business
+                        goals.</p>
+                    <a href="../Booking/Booking.html" class="cta-button">Start Your AI Journey Today</a>
+                </div>
+
+                <!-- Service Types Section -->
+                <div class="service-types">
+                    <h2 class="section-title">Our AI & ML Solutions</h2>
+                    <div class="service-types-grid">
+                        <div class="service-type-card">
+                            <div class="service-type-icon">
+                                <i class="fas fa-chart-line"></i>
+                            </div>
+                            <h3 class="service-type-title">Predictive Analytics</h3>
+                            <p class="service-type-text">Forecast demand, risks, and opportunities with advanced
+                                predictive modeling.</p>
+                        </div>
+
+                        <div class="service-type-card">
+                            <div class="service-type-icon">
+                                <i class="fas fa-comments"></i>
+                            </div>
+                            <h3 class="service-type-title">Natural Language Processing</h3>
+                            <p class="service-type-text">Build chatbots, sentiment analysis, and language translation
+                                tools.</p>
+                        </div>
+
+                        <div class="service-type-card">
+                            <div class="service-type-icon">
+                                <i class="fas fa-eye"></i>
+                            </div>
+                            <h3 class="service-type-title">Computer Vision</h3>
+                            <p class="service-type-text">Enable image recognition, object detection, and quality
+                                inspection.</p>
+                        </div>
+
+                        <div class="service-type-card">
+                            <div class="service-type-icon">
+                                <i class="fas fa-user-cog"></i>
+                            </div>
+                            <h3 class="service-type-title">Recommendation Engines</h3>
+                            <p class="service-type-text">Deliver personalized customer experiences with intelligent
+                                recommendations.</p>
+                        </div>
+
+                        <div class="service-type-card">
+                            <div class="service-type-icon">
+                                <i class="fas fa-robot"></i>
+                            </div>
+                            <h3 class="service-type-title">Robotic Process Automation</h3>
+                            <p class="service-type-text">Automate repetitive business workflows with intelligent
+                                automation.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Features Section -->
+                <div class="features-section">
+                    <h2 class="section-title">Key Features of AI & ML Solutions</h2>
+                    <div class="features-grid">
+                        <div class="feature-card">
+                            <div class="feature-icon">
+                                <i class="fas fa-cogs"></i>
+                            </div>
+                            <h3 class="feature-title">Intelligent Automation</h3>
+                            <p class="feature-text">Automate workflows with smart AI systems that learn and adapt over
+                                time.</p>
+                        </div>
+
+                        <div class="feature-card">
+                            <div class="feature-icon">
+                                <i class="fas fa-bolt"></i>
+                            </div>
+                            <h3 class="feature-title">Real-time Insights</h3>
+                            <p class="feature-text">Process data and deliver actionable insights in real-time for faster
+                                decision-making.</p>
+                        </div>
+
+                        <div class="feature-card">
+                            <div class="feature-icon">
+                                <i class="fas fa-expand-arrows-alt"></i>
+                            </div>
+                            <h3 class="feature-title">Scalable Algorithms</h3>
+                            <p class="feature-text">Future-ready algorithms that scale with your business growth and
+                                data volume.</p>
+                        </div>
+
+                        <div class="feature-card">
+                            <div class="feature-icon">
+                                <i class="fas fa-user-friends"></i>
+                            </div>
+                            <h3 class="feature-title">Personalized Experiences</h3>
+                            <p class="feature-text">Deliver tailored recommendations and predictions for enhanced
+                                customer engagement.</p>
+                        </div>
+
+                        <div class="feature-card">
+                            <div class="feature-icon">
+                                <i class="fas fa-brain"></i>
+                            </div>
+                            <h3 class="feature-title">Predictive Modeling</h3>
+                            <p class="feature-text">Enhanced decision-making with advanced predictive modeling
+                                techniques.</p>
+                        </div>
+
+                        <div class="feature-card">
+                            <div class="feature-icon">
+                                <i class="fas fa-shield-alt"></i>
+                            </div>
+                            <h3 class="feature-title">Secure Solutions</h3>
+                            <p class="feature-text">Secure and adaptive solutions built on modern AI frameworks with
+                                enterprise-grade security.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Challenges Section -->
+                <!-- Challenges Section -->
+                <div class="challenges-section">
+                    <div class="challenges-container">
+                        <h2 class="challenges-title">Challenges Without AI & ML</h2>
+                        <div class="challenges-list">
+                            <div class="challenge-item">
+                                <div class="challenge-icon">
+                                    <i class="fas fa-exclamation-circle"></i>
+                                </div>
+                                <p class="challenge-text">Missed opportunities due to manual decision-making</p>
+                            </div>
+                            <div class="challenge-item">
+                                <div class="challenge-icon">
+                                    <i class="fas fa-exclamation-circle"></i>
+                                </div>
+                                <p class="challenge-text">Inability to analyze big data effectively</p>
+                            </div>
+                            <div class="challenge-item">
+                                <div class="challenge-icon">
+                                    <i class="fas fa-exclamation-circle"></i>
+                                </div>
+                                <p class="challenge-text">Poor customer experience without personalization</p>
+                            </div>
+                            <div class="challenge-item">
+                                <div class="challenge-icon">
+                                    <i class="fas fa-exclamation-circle"></i>
+                                </div>
+                                <p class="challenge-text">Higher operational costs from repetitive manual tasks</p>
+                            </div>
+                            <div class="challenge-item">
+                                <div class="challenge-icon">
+                                    <i class="fas fa-exclamation-circle"></i>
+                                </div>
+                                <p class="challenge-text">Delays in innovation and competitiveness</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- What We Bring Section -->
+                <div class="what-we-bring">
+                    <div class="what-we-bring-container">
+                        <h2 class="what-we-bring-title">What We Bring for You</h2>
+                        <div class="what-we-bring-list">
+                            <div class="what-we-bring-item">
+                                <div class="what-we-bring-icon">
+                                    <i class="fas fa-check-circle"></i>
+                                </div>
+                                <p class="what-we-bring-text">Domain expertise across multiple industries</p>
+                            </div>
+                            <div class="what-we-bring-item">
+                                <div class="what-we-bring-icon">
+                                    <i class="fas fa-check-circle"></i>
+                                </div>
+                                <p class="what-we-bring-text">Data-driven strategies for measurable outcomes</p>
+                            </div>
+                            <div class="what-we-bring-item">
+                                <div class="what-we-bring-icon">
+                                    <i class="fas fa-check-circle"></i>
+                                </div>
+                                <p class="what-we-bring-text">Advanced AI models that solve real-world problems</p>
+                            </div>
+                            <div class="what-we-bring-item">
+                                <div class="what-we-bring-icon">
+                                    <i class="fas fa-check-circle"></i>
+                                </div>
+                                <p class="what-we-bring-text">Business outcomes like efficiency and revenue growth</p>
+                            </div>
+                            <div class="what-we-bring-item">
+                                <div class="what-we-bring-icon">
+                                    <i class="fas fa-check-circle"></i>
+                                </div>
+                                <p class="what-we-bring-text">Enhanced customer satisfaction and loyalty</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Process Section -->
+                <div class="process-container">
+                    <h2 class="process-title">Our Development Process</h2>
+                    <div class="process-steps">
+                        <div class="process-step">
+                            <div class="step-number">1</div>
+                            <h3 class="step-title">Requirement Analysis</h3>
+                          
+                        </div>
+
+                        <div class="process-step">
+                            <div class="step-number">2</div>
+                            <h3 class="step-title">Data Collection & Preparation</h3>
+                        </div>
+
+                        <div class="process-step">
+                            <div class="step-number">3</div>
+                            <h3 class="step-title">Model Development</h3>
+                        </div>
+
+                        <div class="process-step">
+                            <div class="step-number">4</div>
+                            <h3 class="step-title">Integration & Deployment</h3>
+                           
+                        </div>
+
+                        <div class="process-step">
+                            <div class="step-number">5</div>
+                            <h3 class="step-title">Testing & Optimization</h3>
+                            
+                        </div>
+
+                        <div class="process-step">
+                            <div class="step-number">6</div>
+                            <h3 class="step-title">Ongoing Support</h3>
+                         
+                        </div>
+                    </div>
+                </div>
+
+
+                  <!-- Technology Stack -->
+                <section class="section-padding tech-stack-section">
+    <div class="container">
+        <h2 class="section-title">Our Technology <span>Stack</span></h2>
+
+        <div class="orbital-container">
+            <div class="center-text">
+                <h3>Our Technology Stack</h3>
+            </div>
+
+            <!-- Outer Orbit - AI/ML Frameworks -->
+            <div class="orbit outer-orbit">
+
+                <div class="tech-icon">
+                    <i class="fab fa-python"></i>
+                    <span class="tech-label">Python</span>
+                </div>
+
+                <div class="tech-icon">
+                    <i class="fas fa-code"></i>
+                    <span class="tech-label">R</span>
+                </div>
+
+                <div class="tech-icon">
+                    <i class="fab fa-java"></i>
+                    <span class="tech-label">Java</span>
+                </div>
+
+                <div class="tech-icon">
+                    <i class="fas fa-project-diagram"></i>
+                    <span class="tech-label">TensorFlow</span>
+                </div>
+
+                <div class="tech-icon">
+                    <i class="fas fa-fire"></i>
+                    <span class="tech-label">PyTorch</span>
+                </div>
+
+                <div class="tech-icon">
+                    <i class="fas fa-layer-group"></i>
+                    <span class="tech-label">Keras</span>
+                </div>
+
+            </div>
+
+            <!-- Middle Orbit - Backend & Databases -->
+            <div class="orbit middle-orbit">
+                <div class="tech-icon">
+                    <i class="fas fa-cogs"></i>
+                    <span class="tech-label">Scikit-learn</span>
+                </div>
+
+                <div class="tech-icon">
+                    <i class="fab fa-node-js"></i>
+                    <span class="tech-label">Node.js</span>
+                </div>
+
+                <div class="tech-icon">
+                    <i class="fas fa-database"></i>
+                    <span class="tech-label">PostgreSQL</span>
+                </div>
+
+                <div class="tech-icon">
+                    <i class="fas fa-database"></i>
+                    <span class="tech-label">MongoDB</span>
+                </div>
+
+            </div>
+
+            <!-- Inner Orbit - Cloud AI Providers -->
+            <div class="orbit inner-orbit">
+
+                <div class="tech-icon">
+                    <i class="fab fa-aws"></i>
+                    <span class="tech-label">AWS AI/ML</span>
+                </div>
+
+                <div class="tech-icon">
+                    <i class="fab fa-microsoft"></i>
+                    <span class="tech-label">Azure ML</span>
+                </div>
+
+                <div class="tech-icon">
+                    <i class="fab fa-google"></i>
+                    <span class="tech-label">Google AI</span>
+                </div>
+
+                <div class="tech-icon">
+                    <i class="fas fa-brain"></i>
+                    <span class="tech-label">Machine Learning</span>
+                </div>
+
+            </div>
+        </div>
+    </div>
+</section>
+
+
+                <!-- Impact Section -->
+                <div class="impact-section">
+                    <div class="impact-container">
+                        <h2 class="impact-title">Impact of AI & ML on Your Business</h2>
+                        <div class="impact-list">
+                            <div class="impact-item">
+                                <div class="impact-icon">
+                                    <i class="fas fa-rocket"></i>
+                                </div>
+                                <p class="impact-text"><strong>40% faster</strong> decision-making with predictive
+                                    analytics</p>
+                            </div>
+                            <div class="impact-item">
+                                <div class="impact-icon">
+                                    <i class="fas fa-chart-line"></i>
+                                </div>
+                                <p class="impact-text"><strong>30% reduction</strong> in operational costs via
+                                    automation</p>
+                            </div>
+                            <div class="impact-item">
+                                <div class="impact-icon">
+                                    <i class="fas fa-users"></i>
+                                </div>
+                                <p class="impact-text"><strong>Enhanced customer loyalty</strong> with personalized
+                                    recommendations</p>
+                            </div>
+                            <div class="impact-item">
+                                <div class="impact-icon">
+                                    <i class="fas fa-award"></i>
+                                </div>
+                                <p class="impact-text"><strong>Improved product quality</strong> through computer vision
+                                    & predictive maintenance</p>
+                            </div>
+                            <div class="impact-item">
+                                <div class="impact-icon">
+                                    <i class="fas fa-trophy"></i>
+                                </div>
+                                <p class="impact-text"><strong>Competitive edge</strong> by embracing future-ready
+                                    technology</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+                <!-- FAQ Section -->
+                <div class="faq-section">
+                    <h2 class="faq-title">AI & ML Frequently Asked Questions</h2>
+                    <div class="faq-container">
+                        <div class="faq-item">
+                            <div class="faq-question">
+                                What industries benefit the most from AI & ML?
+                                <span class="fas fa-chevron-down faq-toggle"></span>
+                            </div>
+                            <p class="faq-answer">AI & ML are used across industries like finance, healthcare, retail,
+                                manufacturing, and logistics to automate processes, forecast trends, and improve
+                                customer experience.</p>
+                        </div>
+
+                        <div class="faq-item">
+                            <div class="faq-question">
+                                How long does it take to build an AI/ML solution?
+                                <span class="fas fa-chevron-down faq-toggle"></span>
+                            </div>
+                            <p class="faq-answer">The timeline depends on the project's complexity, typically ranging
+                                from 6 weeks to 6 months.</p>
+                        </div>
+
+                        <div class="faq-item">
+                            <div class="faq-question">
+                                Do I need large amounts of data to start?
+                                <span class="fas fa-chevron-down faq-toggle"></span>
+                            </div>
+                            <p class="faq-answer">Not always. We can work with existing datasets and scale as your
+                                business grows.</p>
+                        </div>
+
+                        <div class="faq-item">
+                            <div class="faq-question">
+                                Can AI integrate with my existing systems?
+                                <span class="fas fa-chevron-down faq-toggle"></span>
+                            </div>
+                            <p class="faq-answer">Yes, our AI solutions are custom-built for seamless integration with
+                                your ERP, CRM, or other software systems.</p>
+                        </div>
+
+                        <div class="faq-item">
+                            <div class="faq-question">
+                                Is AI secure for business data?
+                                <span class="fas fa-chevron-down faq-toggle"></span>
+                            </div>
+                            <p class="faq-answer">Absolutely. We follow enterprise-grade data security protocols to
+                                ensure your sensitive information remains safe.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- CTA Section -->
+                <div class="cta-container">
+                    <h2 class="cta-title">Ready to Transform with AI?</h2>
+                    <p class="cta-description">Discover how our AI and machine learning solutions can revolutionize your
+                        business operations, enhance decision-making, and create new revenue streams. Schedule a
+                        consultation with our AI experts today.</p>
+                    <a href="../Booking/Booking.html" class="cta-button-large">Schedule AI Consultation</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+     <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-container">
+                <!-- Solutions Section with Dropdowns -->
+                <div class="footer-col">
+                    <h3>Solutions</h3>
+                    <div class="footer-links">
+                        <!-- AI Services Dropdown -->
+                        <div class="footer-dropdown">
+                            <div class="footer-dropdown-header">
+                                <a href="../AIServices/AIServices.html"><i class="fas fa-chevron-right"></i> AI
+                                    Services</a>
+                                <span class="dropdown-toggle"><i class="fas fa-chevron-down"></i></span>
+                            </div>
+                            <div class="footer-dropdown-content">
+                                <a href="../AIStrategy/AIStrategy.html"><i class="fas fa-chevron-right"></i> AI Strategy
+                                    & Consulting</a>
+                                <a href="../MachineLearning/MachineLearning.html"><i class="fas fa-chevron-right"></i>
+                                    Machine Learning</a>
+                                <a href="../NLP/NLP.html"><i class="fas fa-chevron-right"></i> Natural Language
+                                    Processing</a>
+                                <a href="../ComputerVision/ComputerVision.html"><i class="fas fa-chevron-right"></i>
+                                    Computer Vision</a>
+                                <a href="../PredictiveAnalytics/PredictiveAnalytics.html"><i
+                                        class="fas fa-chevron-right"></i> Predictive Analytics</a>
+                                <a href="../ProcessAutomation/ProcessAutomation.html"><i
+                                        class="fas fa-chevron-right"></i> Process Automation</a>
+                            </div>
+                        </div>
+
+                        <!-- Core Development Dropdown -->
+                        <div class="footer-dropdown">
+                            <div class="footer-dropdown-header">
+                                <span><i class="fas fa-chevron-right"></i> Core Development</span>
+                                <span class="dropdown-toggle"><i class="fas fa-chevron-down"></i></span>
+                            </div>
+                            <div class="footer-dropdown-content">
+                                <a href="../CustomSoftware/CustomSoftware.html"><i class="fas fa-chevron-right"></i>
+                                    Custom Software Development</a>
+                                <a href="../MobileDevelopment/MobileDevelopment.html"><i
+                                        class="fas fa-chevron-right"></i> Mobile App Development</a>
+                                <a href="../CloudSolutions/CloudSolutions.html"><i class="fas fa-chevron-right"></i>
+                                    Cloud Solutions</a>
+                            </div>
+                        </div>
+
+                        <!-- Design & Experience Dropdown -->
+                        <div class="footer-dropdown">
+                            <div class="footer-dropdown-header">
+                                <span><i class="fas fa-chevron-right"></i> Design & Experience</span>
+                                <span class="dropdown-toggle"><i class="fas fa-chevron-down"></i></span>
+                            </div>
+                            <div class="footer-dropdown-content">
+                                <a href="../UIUX/ui.html"><i class="fas fa-chevron-right"></i> UI/UX Design</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Insights Section -->
+                <div class="footer-col">
+                    <h3>Insights</h3>
+                    <div class="footer-links">
+                        <a href="../CaseStudies/CaseStudies.html"><i class="fas fa-chevron-right"></i> Case Studies</a>
+                        <a href="../Blogs/Blogs.html"><i class="fas fa-chevron-right"></i> Blogs</a>
+                        <a href="../CEODesk/CEODesk.html"><i class="fas fa-chevron-right"></i> From CEO's Desk</a>
+                        <a href="../FAQs/FAQs.html"><i class="fas fa-chevron-right"></i> FAQs</a>
+                        <a href="../Guides/Guides.html"><i class="fas fa-chevron-right"></i> Guides</a>
+                        <a href="../HowTos/HowTos.html"><i class="fas fa-chevron-right"></i> How-tos</a>
+                    </div>
+                </div>
+
+                <!-- Company Section -->
+                <div class="footer-col">
+                    <h3>Company</h3>
+                    <div class="footer-links">
+                        <a href="../About/aboutus.html"><i class="fas fa-chevron-right"></i> About Us</a>
+                        <a href="../About/aboutus.html#story"><i class="fas fa-chevron-right"></i> Our Story</a>
+                        <a href="../About/aboutus.html#mission"><i class="fas fa-chevron-right"></i> Mission &
+                            Vision</a>
+                        <a href="../About/aboutus.html#journey"><i class="fas fa-chevron-right"></i> Our Journey</a>
+                        <a href="../About/aboutus.html#values"><i class="fas fa-chevron-right"></i> Core
+                            Values</a>
+                        <a href="../Leadership/Leadership.html"><i class="fas fa-chevron-right"></i> Leadership</a>
+                    </div>
+                </div>
+
+                <!-- Quick Links Section -->
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <div class="footer-links">
+                        <a href="../Home/home.html"><i class="fas fa-chevron-right"></i> Home</a>
+                        <a href="../Testimonials/Testimonials.html"><i class="fas fa-chevron-right"></i>
+                            Testimonials</a>
+                        <a href="../Career/Career.html"><i class="fas fa-chevron-right"></i> Careers</a>
+                        <a href="../Contact/contact.html"><i class="fas fa-chevron-right"></i> Contact Us</a>
+                    </div>
+                </div>
+
+
+            </div>
+            <div class="footer-bottom">
+                <p>&copy;  2024-2026 Zonixtec IT Services Pvt Ltd. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    
+    <!-- Chatbot -->
+    <link rel="stylesheet" href="../CSS/chatbot.css">
+    <script src="../script/chatbot.js"></script>
+
+     <!-- Booking Modal -->
+    <div id="bookingModal" class="booking-modal">
+        <div class="booking-modal-content">
+
+            <!-- CLOSE BUTTON -->
+            <span class="booking-modal-close" onclick="closeBookingModal()">&times;</span>
+
+            <!-- STEP PROGRESS -->
+            <div class="booking-progress-indicator">
+                <div class="booking-progress-step booking-active" id="progress1" data-step="1"></div>
+                <div class="booking-progress-line" id="line1"></div>
+                <div class="booking-progress-step" id="progress2" data-step="2"></div>
+                <div class="booking-progress-line" id="line2"></div>
+                <div class="booking-progress-step" id="progress3" data-step="3"></div>
+                <div class="booking-progress-line" id="line3"></div>
+                <div class="booking-progress-step" id="progress4" data-step="4"></div>
+            </div>
+
+            <!-- STEP 1 -->
+            <div class="booking-modal-step booking-active" id="step1">
+                <div class="booking-step-header">
+                    <div class="booking-step-number">1</div>
+                    <h2 class="booking-step-title">Zonixtec — 30-Minute Discovery Call</h2>
+                </div>
+
+                <div class="booking-discovery-subtitle">
+                    Duration: 30 Minutes | Mode: Web Conference
+                </div>
+
+                <div class="booking-session-overview">
+                    <h4 class="booking-session-title">In this quick session, we'll cover:</h4>
+                    <div class="booking-session-items-grid">
+                        <div class="booking-session-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Introduction & Requirement Understanding</span>
+                        </div>
+                        <div class="booking-session-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Relevant Use Case Demo</span>
+                        </div>
+                        <div class="booking-session-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Technology Solutions & Offerings</span>
+                        </div>
+                        <div class="booking-session-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Project Roadmap & Next Steps</span>
+                        </div>
+                    </div>
+
+                    <div class="booking-discovery-goal">
+                        <strong>Goal:</strong>
+                        <p>Understand your needs and explore how Zonixtec can deliver the right tech solutions for your
+                            project.</p>
+                    </div>
+                </div>
+
+                <div class="booking-step-navigation">
+                    <div></div>
+                    <button class="booking-btn-primary" onclick="nextStep(1)">
+                        Next: Select Date <i class="fas fa-arrow-right"></i>
+                    </button>
+                </div>
+            </div>
+
+            <!-- STEP 2 -->
+            <div class="booking-modal-step" id="step2">
+                <div class="booking-step-header">
+                    <div class="booking-step-number">2</div>
+                    <h2 class="booking-step-title">Select Your Preferred Date</h2>
+                </div>
+
+                <input type="text" id="dateInput" class="booking-calendar-input" placeholder="Pick a date" readonly />
+
+                <div class="booking-step-navigation">
+                    <button class="booking-btn-secondary" onclick="previousStep(2)">
+                        <i class="fas fa-arrow-left"></i> Back
+                    </button>
+                    <button class="booking-btn-primary" id="dateNextBtn" onclick="nextStep(2)" disabled>
+                        Next: Select Time <i class="fas fa-arrow-right"></i>
+                    </button>
+                </div>
+            </div>
+
+            <!-- STEP 3 -->
+            <div class="booking-modal-step" id="step3">
+                <div class="booking-step-header">
+                    <div class="booking-step-number">3</div>
+                    <h2 class="booking-step-title">Choose Your Time Slot</h2>
+                </div>
+
+                <div class="booking-time-slots">
+                    <div class="booking-time-slot" data-time="10:30">10:30 AM</div>
+                    <div class="booking-time-slot" data-time="11:00">11:00 AM</div>
+                    <div class="booking-time-slot" data-time="11:30">11:30 AM</div>
+                    <div class="booking-time-slot" data-time="12:00">12:00 PM</div>
+                    <div class="booking-time-slot" data-time="12:30">12:30 PM</div>
+                    <div class="booking-time-slot" data-time="13:00">1:00 PM</div>
+                    <div class="booking-time-slot" data-time="13:30">1:30 PM</div>
+                    <div class="booking-time-slot" data-time="14:00">2:00 PM</div>
+                    <div class="booking-time-slot" data-time="14:30">2:30 PM</div>
+                    <div class="booking-time-slot" data-time="15:00">3:00 PM</div>
+                    <div class="booking-time-slot" data-time="15:30">3:30 PM</div>
+                    <div class="booking-time-slot" data-time="16:00">4:00 PM</div>
+                    <div class="booking-time-slot" data-time="16:30">4:30 PM</div>
+                    <div class="booking-time-slot" data-time="17:00">5:00 PM</div>
+                </div>
+
+                <div class="booking-step-navigation">
+                    <button class="booking-btn-secondary" onclick="previousStep(3)">
+                        <i class="fas fa-arrow-left"></i> Back
+                    </button>
+                    <button class="booking-btn-primary" id="timeNextBtn" onclick="nextStep(3)" disabled>
+                        Next: Your Info <i class="fas fa-arrow-right"></i>
+                    </button>
+                </div>
+            </div>
+
+            <!-- STEP 4 -->
+            <div class="booking-modal-step" id="step4">
+                <div class="booking-step-header">
+                    <div class="booking-step-number">4</div>
+                    <h2 class="booking-step-title">Your Information</h2>
+                </div>
+
+                <form class="booking-modal-form" id="bookingFormPage">
+
+                    <div class="form-group-row">
+                        <label for="bookingName">Full Name</label>
+                        <input type="text" id="bookingName" placeholder="Enter your full name" required />
+                    </div>
+                    <span class="error-text" id="nameError"></span>
+
+                    <div class="form-group-row">
+                        <label for="bookingEmail">Email</label>
+                        <input type="email" id="bookingEmail" placeholder="Enter your email" required />
+                    </div>
+                    <span class="error-text" id="emailError"></span>
+
+                    <div class="form-group-row">
+                        <label for="bookingPhone">Phone</label>
+                        <input type="tel" id="bookingPhone" placeholder="Enter your phone number" required />
+                    </div>
+                    <span class="error-text" id="phoneError"></span>
+
+                    <div class="form-group-row">
+                        <label for="bookingCompany">Company</label>
+                        <input type="text" id="bookingCompany" placeholder="Company (optional)" />
+                    </div>
+
+                    <div class="form-group-row">
+                        <label for="bookingMessage">Message</label>
+                        <textarea id="bookingMessage" placeholder="Describe what services you need..."></textarea>
+                    </div>
+                    <span class="error-text" id="messageError"></span>
+
+                    <div class="booking-step-navigation">
+                        <button type="button" class="booking-btn-secondary" onclick="previousStep(4)">
+                            <i class="fas fa-arrow-left"></i> Back
+                        </button>
+
+                        <button type="submit" class="booking-btn-primary">
+                            <i class="fas fa-calendar-check"></i> Book My Free Consultation
+                        </button>
+                    </div>
+
+                </form>
+            </div>
+
+        </div>
+    </div>
+    
+    </div>
+</div>
+
+
+    <!-- Booking Modal Script -->
+
+    <script src="../script/navbar.js"></script>
+    <script src="../script/allabout.js"></script>
+    <script src="../script/footer.js"></script>
+    <script src="../script/booking-modal.js"></script>
+    <script src="./MachineLearning.js"></script>
+    <script src="../script/30min-booking.js"></script>
+
+
+</body>
+
+</html>

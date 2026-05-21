@@ -1,0 +1,1138 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Zonixtec - Computer Vision Services</title>
+    <link rel="stylesheet" href="./CSS/allDropdown.css" />
+    <link
+      rel="icon"
+      href="../Assets/fibicon.png"
+      sizes="32x32"
+      type="image/png"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="CustomDrop.css" />
+    <link rel="stylesheet" href="../CSS/30min-model.css" />
+
+    <!-- Flatpickr for Date Picker -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/flatpickr/dist/flatpickr.min.css"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/flatpickr"></script>
+
+    <!-- Navbar CSS -->
+    <link rel="stylesheet" href="../CSS/navbar.css" />
+    <link rel="stylesheet" href="../CSS/booking-modal.css" />
+    <link rel="stylesheet" href="../CSS/footer.css" />
+
+    <link rel="stylesheet" href="../CSS/chatbot.css" />
+    <link rel="stylesheet" href="../CSS/footer.css" />
+    <link rel="stylesheet" href="./ComputerVision.css" />
+    <link rel="stylesheet" href="../CSS/orbital-tech-stack.css" />
+    <link rel="stylesheet" href="../CSS/allDropdown.css" />
+
+    <link rel="stylesheet" href="../CSS/mobile-menu.css" />
+  </head>
+  <body>
+    <!-- Header -->
+    <header id="header">
+      <div class="container">
+        <nav>
+          <a href="../Home/home.html" class="logo">
+            <img
+              src="../Assets/Logo.svg"
+              alt="Zonixtec Logo"
+              style="height: 40px; width: auto"
+            />
+          </a>
+          <div class="nav-links">
+            <!-- ABOUT DROPDOWN TRIGGER -->
+            <a href="#" class="about-toggle">About Us</a>
+            <!-- ABOUT DROPDOWN PANEL -->
+            <div class="about-dropdown">
+              <div>
+                <h2>About Us</h2>
+              </div>
+
+              <div class="about-container">
+                <div class="about-links">
+                  <div>
+                    <a href="../About/aboutus.html">About Zonixtec</a>
+                    <a href="../WhyZonixtec/WhyZonixtec.html">Why Zonixtec?</a>
+                    <a href="../OurHistory/OurHistory.html">Our Journey</a>
+                  </div>
+                  <div>
+                    <a href="../CEODesk/CEODesk.html">From CEO's Desk</a>
+                    <a href="../Leadership/Leadership.html">Leadership</a>
+                    <a href="../CaseStudies/CaseStudies.html">Case Study</a>
+                  </div>
+                </div>
+
+                <span class="about-close">&times;</span>
+
+                <div class="about-image">
+                  <img
+                    src="../Assets/ai-nuclear-energy-background-future-innovation-disruptive-technology 3.png"
+                    alt=""
+                  />
+                </div>
+              </div>
+            </div>
+
+            <div class="nav-services-dropdown">
+              <a href="../Services/Services.html" class="nav-services-toggle"
+                >Services <i class="fas fa-chevron-down"></i
+              ></a>
+              <div class="nav-services-content">
+                <div class="nav-services-scroll">
+                  <a href="../WebDesignDevelopment/WebDesignDevelopment.html"
+                    >Web Design & Development</a
+                  >
+                  <a href="../WebAppDevelopment/WebAppDevelopment.html"
+                    >Web App Development</a
+                  >
+                  <a href="../CustomSoftware/CustomSoftware.html"
+                    >Custom Software Development</a
+                  >
+                  <a href="../CRMSolutions/CRMSolutions.html"
+                    >Custom CRM Solutions</a
+                  >
+                  <a href="../ERPSolutions/ERPSolutions.html"
+                    >Custom ERP Solutions</a
+                  >
+                  <a href="../BillingInvoice/BillingInvoice.html"
+                    >Billing-Invoice Solutions</a
+                  >
+                  <a href="../AIStrategy/AIStrategy.html"
+                    >AI Strategy & Consulting</a
+                  >
+                  <a href="../DigitalMarketing/DigitalMarketing.html"
+                    >Digital Marketing Services</a
+                  >
+                  <a href="../MobileDevelopment/MobileDevelopment.html"
+                    >Mobile App Development</a
+                  >
+                  <a href="../UIUX/ui.html">UI/UX Design Services</a>
+
+                  <a href="../CloudSolutions/CloudSolutions.html"
+                    >Cloud Solutions</a
+                  >
+                  <a href="../HRMSSolutions/HRMSSolutions.html"
+                    >HRMS Solutions</a
+                  >
+                </div>
+              </div>
+            </div>
+
+            <a href="../Career/Career.html">Career</a>
+            <a href="../Contact/contact.html">Contact</a>
+            <a
+              href="javascript:void(0);"
+              class="cta-buttons"
+              onclick="openBookingModal()"
+            >
+              <i class="fas fa-phone-alt"></i> Book A 30 Min Call
+            </a>
+          </div>
+
+          <!-- BOOKING MODAL For Each Page -->
+
+          <button class="mobile-menu-btn" aria-label="Toggle mobile menu">
+            <span class="hamburger-line"></span>
+            <span class="hamburger-line"></span>
+            <span class="hamburger-line"></span>
+          </button>
+        </nav>
+      </div>
+    </header>
+
+    <section class="section-padding">
+      <div class="container">
+        <!-- Hero Section -->
+        <div class="cv-hero">
+          <h1>Computer Vision Services</h1>
+          <p>AI-Powered Image & Video Intelligence</p>
+          <p class="description">
+            Machines are now capable of "seeing" the world. With
+            <strong>Computer Vision</strong>, businesses can automate visual
+            recognition, track activities, and extract insights from images and
+            videos—just like humans, but faster and more accurately.
+          </p>
+          <button class="cta-button-large" onclick="openBookingModal('Computer Vision')">
+            Let's Build Smarter Vision Together
+          </button>
+        </div>
+
+        <!-- Service Overview -->
+        <div class="service-overview">
+          <div class="service-content">
+            <h2>About Our Computer Vision Service</h2>
+            <p>
+              Our <strong>Computer Vision solutions</strong> empower
+              organizations to analyze and interpret visual data at scale,
+              turning cameras and images into powerful data sources.
+            </p>
+            <p>
+              We combine cutting-edge AI technology with industry expertise to
+              deliver solutions that automate visual tasks, reduce human error,
+              and enhance decision-making. Whether it's retail analytics,
+              healthcare diagnostics, or security surveillance, we build AI
+              models tailored to your business goals.
+            </p>
+          </div>
+          <div class="service-image">
+            <!-- Computer Vision Services Image -->
+            <div
+              style="
+                width: 100%;
+                height: 300px;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+              "
+            >
+              <img
+                src="../uploads/Cloud Solutions.jpg"
+                alt="Computer Vision Visualization"
+                style="
+                  max-width: 100%;
+                  max-height: 100%;
+                  object-fit: cover;
+                  border-radius: 8px;
+                "
+              />
+            </div>
+          </div>
+        </div>
+
+        <!-- Capabilities Section -->
+        <h2 class="section-title">Our Computer Vision Capabilities</h2>
+        <div class="capabilities-section">
+          <div class="capabilities-grid">
+            <div class="capability-card">
+              <div class="capability-icon">
+                <i class="fas fa-crosshairs"></i>
+              </div>
+              <h3 class="capability-title">Object Detection</h3>
+              <p class="capability-text">
+                Identify and locate objects in real time with high accuracy
+                using advanced deep learning models.
+              </p>
+            </div>
+
+            <div class="capability-card">
+              <div class="capability-icon">
+                <i class="fas fa-user"></i>
+              </div>
+              <h3 class="capability-title">Facial Recognition</h3>
+              <p class="capability-text">
+                Authenticate users or detect faces for security and
+                personalization with strict privacy measures.
+              </p>
+            </div>
+
+            <div class="capability-card">
+              <div class="capability-icon">
+                <i class="fas fa-tags"></i>
+              </div>
+              <h3 class="capability-title">Image Classification</h3>
+              <p class="capability-text">
+                Categorize images into predefined groups for faster workflows
+                and automated processing.
+              </p>
+            </div>
+
+            <div class="capability-card">
+              <div class="capability-icon">
+                <i class="fas fa-video"></i>
+              </div>
+              <h3 class="capability-title">Video Analytics</h3>
+              <p class="capability-text">
+                Extract meaningful patterns, track movements, and detect
+                anomalies in real-time video streams.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Features Section -->
+        <h2 class="section-title">Key Features</h2>
+        <div class="features-section">
+          <div class="features-grid">
+            <div class="feature-item">
+              <div class="feature-icon">
+                <i class="fas fa-bullseye"></i>
+              </div>
+              <h3 class="feature-title">High Accuracy</h3>
+              <p class="capability-text">
+                Deep learning models with state-of-the-art accuracy for reliable
+                results.
+              </p>
+            </div>
+
+            <div class="feature-item">
+              <div class="feature-icon">
+                <i class="fas fa-bolt"></i>
+              </div>
+              <h3 class="feature-title">Real-time Processing</h3>
+              <p class="capability-text">
+                Instant insights and analysis for time-sensitive applications.
+              </p>
+            </div>
+
+            <div class="feature-item">
+              <div class="feature-icon">
+                <i class="fas fa-expand-arrows-alt"></i>
+              </div>
+              <h3 class="feature-title">Scalable Solutions</h3>
+              <p class="capability-text">
+                Adaptable to your industry needs and growing data volumes.
+              </p>
+            </div>
+
+            <div class="feature-item">
+              <div class="feature-icon">
+                <i class="fas fa-plug"></i>
+              </div>
+              <h3 class="feature-title">Seamless Integration</h3>
+              <p class="capability-text">
+                Easy integration with your existing systems and workflows.
+              </p>
+            </div>
+
+            <div class="feature-item">
+              <div class="feature-icon">
+                <i class="fas fa-shield-alt"></i>
+              </div>
+              <h3 class="feature-title">Security & Compliance</h3>
+              <p class="capability-text">
+                Ready for sensitive applications with strict security protocols.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Challenges & Solutions -->
+        <!-- Challenges & Solutions Section -->
+        <div class="challenges-section">
+          <div class="challenges-container">
+            <h2 class="challenges-title">Challenges & Solutions</h2>
+
+            <div class="challenges-solutions-grid">
+              <!-- Challenges Column -->
+              <div class="challenges-column">
+                <h3 class="column-title">Challenges Without Computer Vision</h3>
+                <div class="challenges-list">
+                  <div class="challenge-item">
+                    <div class="challenge-icon">
+                      <i class="fas fa-exclamation-circle"></i>
+                    </div>
+                    <p class="challenge-text">
+                      Manual monitoring is time-consuming and error-prone
+                    </p>
+                  </div>
+                  <div class="challenge-item">
+                    <div class="challenge-icon">
+                      <i class="fas fa-exclamation-circle"></i>
+                    </div>
+                    <p class="challenge-text">
+                      Limited ability to process large amounts of visual data
+                    </p>
+                  </div>
+                  <div class="challenge-item">
+                    <div class="challenge-icon">
+                      <i class="fas fa-exclamation-circle"></i>
+                    </div>
+                    <p class="challenge-text">
+                      Higher risks in security, quality control, and
+                      surveillance
+                    </p>
+                  </div>
+                  <div class="challenge-item">
+                    <div class="challenge-icon">
+                      <i class="fas fa-exclamation-circle"></i>
+                    </div>
+                    <p class="challenge-text">
+                      Missed opportunities in automation and personalization
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Solutions Column -->
+              <div class="solutions-column">
+                <h3 class="column-title">Our Solutions</h3>
+                <div class="solutions-list">
+                  <div class="solution-item">
+                    <div class="solution-icon">
+                      <i class="fas fa-check-circle"></i>
+                    </div>
+                    <p class="solution-text">
+                      Automate visual tasks and reduce human error
+                    </p>
+                  </div>
+                  <div class="solution-item">
+                    <div class="solution-icon">
+                      <i class="fas fa-check-circle"></i>
+                    </div>
+                    <p class="solution-text">
+                      Process massive amounts of visual data efficiently
+                    </p>
+                  </div>
+                  <div class="solution-item">
+                    <div class="solution-icon">
+                      <i class="fas fa-check-circle"></i>
+                    </div>
+                    <p class="solution-text">
+                      Enhance security and quality control with AI
+                    </p>
+                  </div>
+                  <div class="solution-item">
+                    <div class="solution-icon">
+                      <i class="fas fa-check-circle"></i>
+                    </div>
+                    <p class="solution-text">
+                      Unlock new automation and personalization opportunities
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Process Section -->
+        <!-- Process Section -->
+        <div class="process-container">
+          <h2 class="section-title">Our Development <span>Process</span></h2>
+          <div class="process-steps">
+            <div class="process-step">
+              <div class="step-number">1</div>
+              <h3 class="step-title">Requirement Analysis</h3>
+              
+            </div>
+
+            <div class="process-step">
+              <div class="step-number">2</div>
+              <h3 class="step-title">Data Preparation</h3>
+              
+            </div>
+
+            <div class="process-step">
+              <div class="step-number">3</div>
+              <h3 class="step-title">Model Development</h3>
+              
+            </div>
+
+            <div class="process-step">
+              <div class="step-number">4</div>
+              <h3 class="step-title">Testing & Validation</h3>
+             
+            </div>
+
+            <div class="process-step">
+              <div class="step-number">5</div>
+              <h3 class="step-title">Integration</h3>
+              
+            </div>
+
+            <div class="process-step">
+              <div class="step-number">6</div>
+              <h3 class="step-title">Continuous Monitoring</h3>
+              
+            </div>
+          </div>
+        </div>
+
+        <!-- Technology Stack -->
+        <section
+          class="section-padding tech-stack-section"
+          style="padding: 5px"
+        >
+          <div class="container">
+            <h2 class="section-title">Our Technology <span>Stack</span></h2>
+
+            <div class="orbital-container">
+              <div class="center-text">
+                <h3>Our Technology Stack</h3>
+              </div>
+
+              <!-- Outer Orbit - Deep Learning & Computer Vision -->
+              <div class="orbit outer-orbit">
+                <!-- Deep Learning Frameworks -->
+                <div class="tech-icon">
+                  <i class="fas fa-project-diagram"></i>
+                  <span class="tech-label">TensorFlow</span>
+                </div>
+
+                <div class="tech-icon">
+                  <i class="fas fa-fire"></i>
+                  <span class="tech-label">PyTorch</span>
+                </div>
+
+                <div class="tech-icon">
+                  <i class="fas fa-layer-group"></i>
+                  <span class="tech-label">Keras</span>
+                </div>
+
+                <div class="tech-icon">
+                  <i class="fas fa-cubes"></i>
+                  <span class="tech-label">Detectron2</span>
+                </div>
+
+                <!-- Computer Vision -->
+                <div class="tech-icon">
+                  <i class="fas fa-eye"></i>
+                  <span class="tech-label">OpenCV</span>
+                </div>
+
+                <div class="tech-icon">
+                  <i class="fas fa-crosshairs"></i>
+                  <span class="tech-label">YOLO</span>
+                </div>
+                <!-- <div class="tech-icon">
+                    <i class="fas fa-user"></i>
+                    <span class="tech-label">Dlib</span>
+                </div> -->
+                <!-- <div class="tech-icon">
+                    <i class="fas fa-images"></i>
+                    <span class="tech-label">Scikit-image</span>
+                </div> -->
+              </div>
+
+              <!-- Middle Orbit - Deployment + Programming Languages -->
+              <div class="orbit middle-orbit">
+                <!-- Deployment Platforms -->
+                <div class="tech-icon">
+                  <i class="fab fa-docker"></i>
+                  <span class="tech-label">Docker</span>
+                </div>
+
+                <div class="tech-icon">
+                  <i class="fas fa-layer-group"></i>
+                  <span class="tech-label">Kubernetes</span>
+                </div>
+
+                <div class="tech-icon">
+                  <i class="fab fa-aws"></i>
+                  <span class="tech-label">AWS SageMaker</span>
+                </div>
+
+                <div class="tech-icon">
+                  <i class="fab fa-google"></i>
+                  <span class="tech-label">Google AI Platform</span>
+                </div>
+
+                <!-- Programming Languages -->
+                <div class="tech-icon">
+                  <i class="fab fa-python"></i>
+                  <span class="tech-label">Python</span>
+                </div>
+
+                <div class="tech-icon">
+                  <i class="fas fa-code"></i>
+                  <span class="tech-label">C++</span>
+                </div>
+
+                <div class="tech-icon">
+                  <i class="fab fa-js"></i>
+                  <span class="tech-label">JavaScript</span>
+                </div>
+              </div>
+
+              <!-- Inner Orbit - Cloud AI Services -->
+              <div class="orbit inner-orbit">
+                <div class="tech-icon">
+                  <i class="fab fa-java"></i>
+                  <span class="tech-label">Java</span>
+                </div>
+
+                <div class="tech-icon">
+                  <i class="fab fa-aws"></i>
+                  <span class="tech-label">AWS Rekognition</span>
+                </div>
+
+                <div class="tech-icon">
+                  <i class="fab fa-google"></i>
+                  <span class="tech-label">Google Vision AI</span>
+                </div>
+
+                <div class="tech-icon">
+                  <i class="fab fa-microsoft"></i>
+                  <span class="tech-label">Azure Cognitive Services</span>
+                </div>
+
+                <div class="tech-icon">
+                  <i class="fas fa-brain"></i>
+                  <span class="tech-label">IBM Watson Visual</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Impact Section -->
+        <div class="impact-section">
+          <h2 class="impact-title">The Impact Computer Vision Can Make</h2>
+          <div class="impact-grid">
+            <div class="impact-item">
+              <div class="impact-icon">
+                <i class="fas fa-shield-alt"></i>
+              </div>
+              <div class="impact-text">
+                Enhance security with intelligent surveillance
+              </div>
+            </div>
+
+            <div class="impact-item">
+              <div class="impact-icon">
+                <i class="fas fa-check-circle"></i>
+              </div>
+              <div class="impact-text">
+                Reduce defects & improve quality control in manufacturing
+              </div>
+            </div>
+
+            <div class="impact-item">
+              <div class="impact-icon">
+                <i class="fas fa-users"></i>
+              </div>
+              <div class="impact-text">
+                Improve customer experiences with personalized recommendations
+              </div>
+            </div>
+
+            <div class="impact-item">
+              <div class="impact-icon">
+                <i class="fas fa-robot"></i>
+              </div>
+              <div class="impact-text">
+                Automate repetitive tasks to save time & costs
+              </div>
+            </div>
+
+            <div class="impact-item">
+              <div class="impact-icon">
+                <i class="fas fa-chart-bar"></i>
+              </div>
+              <div class="impact-text">
+                Generate insights from massive unstructured visual data
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- CTA Section -->
+        <div class="cta-container">
+          <h2 class="cta-title">
+            Ready to Transform Your Visual Data into Insights?
+          </h2>
+          <p class="cta-description">
+            Let's collaborate to build intelligent computer vision solutions
+            that automate processes, enhance security, and unlock new
+            opportunities for your business. Our AI experts are ready to bring
+            your vision to life.
+          </p>
+          <button
+            class="cta-button-large"
+            onclick="openBookingModal('Computer Vision')"
+          >
+            Start Your Computer Vision Project
+          </button>
+        </div>
+
+        <!-- FAQ Section -->
+        <div class="faq-section">
+          <h2 class="faq-title">Frequently Asked Questions</h2>
+          <div class="faq-container">
+            <div class="faq-item">
+              <div class="faq-question">
+                What industries can benefit from Computer Vision?
+                <span class="faq-toggle"
+                  ><i class="fas fa-chevron-down"></i
+                ></span>
+              </div>
+              <div class="faq-answer">
+                Retail, healthcare, manufacturing, logistics, security, and many
+                more. Computer vision has applications across virtually every
+                industry that deals with visual data.
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <div class="faq-question">
+                Do I need huge amounts of data to start with Computer Vision?
+                <span class="faq-toggle"
+                  ><i class="fas fa-chevron-down"></i
+                ></span>
+              </div>
+              <div class="faq-answer">
+                Not always—transfer learning and pre-trained models allow us to
+                work efficiently with smaller datasets. We can leverage existing
+                models and fine-tune them for your specific use case.
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <div class="faq-question">
+                Can Computer Vision be integrated into mobile apps?
+                <span class="faq-toggle"
+                  ><i class="fas fa-chevron-down"></i
+                ></span>
+              </div>
+              <div class="faq-answer">
+                Yes, we develop lightweight models suitable for mobile and edge
+                devices. Our solutions can run efficiently on smartphones and
+                other resource-constrained environments.
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <div class="faq-question">
+                How secure is facial recognition technology?
+                <span class="faq-toggle"
+                  ><i class="fas fa-chevron-down"></i
+                ></span>
+              </div>
+              <div class="faq-answer">
+                We implement strict security measures, anonymization, and
+                compliance with global standards. Data privacy and security are
+                paramount in all our computer vision solutions.
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <div class="faq-question">
+                What is the timeline for developing a Computer Vision solution?
+                <span class="faq-toggle"
+                  ><i class="fas fa-chevron-down"></i
+                ></span>
+              </div>
+              <div class="faq-answer">
+                Typically ranges from 6–12 weeks, depending on project
+                complexity and dataset size. We provide detailed timelines after
+                our initial discovery phase.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer" style="padding-top: 0">
+      <div class="container">
+        <div class="footer-container">
+          <!-- Solutions Section with Dropdowns -->
+          <div class="footer-col">
+            <h3>Solutions</h3>
+            <div class="footer-links">
+              <!-- AI Services Dropdown -->
+              <div class="footer-dropdown">
+                <div class="footer-dropdown-header">
+                  <a href="../AIServices/AIServices.html"
+                    ><i class="fas fa-chevron-right"></i> AI Services</a
+                  >
+                  <span class="dropdown-toggle"
+                    ><i class="fas fa-chevron-down"></i
+                  ></span>
+                </div>
+                <div class="footer-dropdown-content">
+                  <a href="../AIStrategy/AIStrategy.html"
+                    ><i class="fas fa-chevron-right"></i> AI Strategy &
+                    Consulting</a
+                  >
+                  <a href="../MachineLearning/MachineLearning.html"
+                    ><i class="fas fa-chevron-right"></i> Machine Learning</a
+                  >
+                  <a href="../NLP/NLP.html"
+                    ><i class="fas fa-chevron-right"></i> Natural Language
+                    Processing</a
+                  >
+                  <a href="../ComputerVision/ComputerVision.html"
+                    ><i class="fas fa-chevron-right"></i> Computer Vision</a
+                  >
+                  <a href="../PredictiveAnalytics/PredictiveAnalytics.html"
+                    ><i class="fas fa-chevron-right"></i> Predictive
+                    Analytics</a
+                  >
+                  <a href="../ProcessAutomation/ProcessAutomation.html"
+                    ><i class="fas fa-chevron-right"></i> Process Automation</a
+                  >
+                </div>
+              </div>
+
+              <!-- Core Development Dropdown -->
+              <div class="footer-dropdown">
+                <div class="footer-dropdown-header">
+                  <span
+                    ><i class="fas fa-chevron-right"></i> Core Development</span
+                  >
+                  <span class="dropdown-toggle"
+                    ><i class="fas fa-chevron-down"></i
+                  ></span>
+                </div>
+                <div class="footer-dropdown-content">
+                  <a href="../CustomSoftware/CustomSoftware.html"
+                    ><i class="fas fa-chevron-right"></i> Custom Software
+                    Development</a
+                  >
+                  <a href="../MobileDevelopment/MobileDevelopment.html"
+                    ><i class="fas fa-chevron-right"></i> Mobile App
+                    Development</a
+                  >
+                  <a href="../CloudSolutions/CloudSolutions.html"
+                    ><i class="fas fa-chevron-right"></i> Cloud Solutions</a
+                  >
+                </div>
+              </div>
+
+              <!-- Design & Experience Dropdown -->
+              <div class="footer-dropdown">
+                <div class="footer-dropdown-header">
+                  <span
+                    ><i class="fas fa-chevron-right"></i> Design &
+                    Experience</span
+                  >
+                  <span class="dropdown-toggle"
+                    ><i class="fas fa-chevron-down"></i
+                  ></span>
+                </div>
+                <div class="footer-dropdown-content">
+                  <a href="../UIUX/ui.html"
+                    ><i class="fas fa-chevron-right"></i> UI/UX Design</a
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Insights Section -->
+          <div class="footer-col">
+            <h3>Insights</h3>
+            <div class="footer-links">
+              <a href="../CaseStudies/CaseStudies.html"
+                ><i class="fas fa-chevron-right"></i> Case Studies</a
+              >
+              <a href="../Blogs/Blogs.html"
+                ><i class="fas fa-chevron-right"></i> Blogs</a
+              >
+              <a href="../CEODesk/CEODesk.html"
+                ><i class="fas fa-chevron-right"></i> From CEO's Desk</a
+              >
+              <a href="../FAQs/FAQs.html"
+                ><i class="fas fa-chevron-right"></i> FAQs</a
+              >
+              <a href="../Guides/Guides.html"
+                ><i class="fas fa-chevron-right"></i> Guides</a
+              >
+              <a href="../HowTos/HowTos.html"
+                ><i class="fas fa-chevron-right"></i> How-tos</a
+              >
+            </div>
+          </div>
+
+          <!-- Company Section -->
+          <div class="footer-col">
+            <h3>Company</h3>
+            <div class="footer-links">
+              <a href="../About/aboutus.html"
+                ><i class="fas fa-chevron-right"></i> About Us</a
+              >
+              <a href="../About/aboutus.html#story"
+                ><i class="fas fa-chevron-right"></i> Our Story</a
+              >
+              <a href="../About/aboutus.html#mission"
+                ><i class="fas fa-chevron-right"></i> Mission & Vision</a
+              >
+              <a href="../About/aboutus.html#journey"
+                ><i class="fas fa-chevron-right"></i> Our Journey</a
+              >
+              <a href="../About/aboutus.html#values"
+                ><i class="fas fa-chevron-right"></i> Core Values</a
+              >
+              <a href="../Leadership/Leadership.html"
+                ><i class="fas fa-chevron-right"></i> Leadership</a
+              >
+            </div>
+          </div>
+
+          <!-- Quick Links Section -->
+          <div class="footer-col">
+            <h3>Quick Links</h3>
+            <div class="footer-links">
+              <a href="../Home/home.html"
+                ><i class="fas fa-chevron-right"></i> Home</a
+              >
+              <a href="../Testimonials/Testimonials.html"
+                ><i class="fas fa-chevron-right"></i> Testimonials</a
+              >
+              <a href="../Career/Career.html"
+                ><i class="fas fa-chevron-right"></i> Careers</a
+              >
+              <a href="../Contact/contact.html"
+                ><i class="fas fa-chevron-right"></i> Contact Us</a
+              >
+            </div>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>
+            &copy;  2024-2026 Zonixtec IT Services Pvt Ltd. All Rights Reserved.
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="Customscroll.js"></script>
+
+    <!-- Chatbot -->
+    <link rel="stylesheet" href="../CSS/chatbot.css" />
+    <script src="../script/chatbot.js"></script>
+
+    <!-- Booking Modal -->
+    <div id="bookingModal" class="booking-modal">
+      <div class="booking-modal-content">
+        <!-- CLOSE BUTTON -->
+        <span class="booking-modal-close" onclick="closeBookingModal()"
+          >&times;</span
+        >
+
+        <!-- STEP PROGRESS -->
+        <div class="booking-progress-indicator">
+          <div
+            class="booking-progress-step booking-active"
+            id="progress1"
+            data-step="1"
+          ></div>
+          <div class="booking-progress-line" id="line1"></div>
+          <div class="booking-progress-step" id="progress2" data-step="2"></div>
+          <div class="booking-progress-line" id="line2"></div>
+          <div class="booking-progress-step" id="progress3" data-step="3"></div>
+          <div class="booking-progress-line" id="line3"></div>
+          <div class="booking-progress-step" id="progress4" data-step="4"></div>
+        </div>
+
+        <!-- STEP 1 -->
+        <div class="booking-modal-step booking-active" id="step1">
+          <div class="booking-step-header">
+            <div class="booking-step-number">1</div>
+            <h2 class="booking-step-title">
+              Zonixtec — 30-Minute Discovery Call
+            </h2>
+          </div>
+
+          <div class="booking-discovery-subtitle">
+            Duration: 30 Minutes | Mode: Web Conference
+          </div>
+
+          <div class="booking-session-overview">
+            <h4 class="booking-session-title">
+              In this quick session, we'll cover:
+            </h4>
+            <div class="booking-session-items-grid">
+              <div class="booking-session-item">
+                <i class="fas fa-check-circle"></i>
+                <span>Introduction & Requirement Understanding</span>
+              </div>
+              <div class="booking-session-item">
+                <i class="fas fa-check-circle"></i>
+                <span>Relevant Use Case Demo</span>
+              </div>
+              <div class="booking-session-item">
+                <i class="fas fa-check-circle"></i>
+                <span>Technology Solutions & Offerings</span>
+              </div>
+              <div class="booking-session-item">
+                <i class="fas fa-check-circle"></i>
+                <span>Project Roadmap & Next Steps</span>
+              </div>
+            </div>
+
+            <div class="booking-discovery-goal">
+              <strong>Goal:</strong>
+              <p>
+                Understand your needs and explore how Zonixtec can deliver the
+                right tech solutions for your project.
+              </p>
+            </div>
+          </div>
+
+          <div class="booking-step-navigation">
+            <div></div>
+            <button class="booking-btn-primary" onclick="nextStep(1)">
+              Next: Select Date <i class="fas fa-arrow-right"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- STEP 2 -->
+        <div class="booking-modal-step" id="step2">
+          <div class="booking-step-header">
+            <div class="booking-step-number">2</div>
+            <h2 class="booking-step-title">Select Your Preferred Date</h2>
+          </div>
+
+          <input
+            type="text"
+            id="dateInput"
+            class="booking-calendar-input"
+            placeholder="Pick a date"
+            readonly
+          />
+
+          <div class="booking-step-navigation">
+            <button class="booking-btn-secondary" onclick="previousStep(2)">
+              <i class="fas fa-arrow-left"></i> Back
+            </button>
+            <button
+              class="booking-btn-primary"
+              id="dateNextBtn"
+              onclick="nextStep(2)"
+              disabled
+            >
+              Next: Select Time <i class="fas fa-arrow-right"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- STEP 3 -->
+        <div class="booking-modal-step" id="step3">
+          <div class="booking-step-header">
+            <div class="booking-step-number">3</div>
+            <h2 class="booking-step-title">Choose Your Time Slot</h2>
+          </div>
+
+          <div class="booking-time-slots">
+            <div class="booking-time-slot" data-time="10:30">10:30 AM</div>
+            <div class="booking-time-slot" data-time="11:00">11:00 AM</div>
+            <div class="booking-time-slot" data-time="11:30">11:30 AM</div>
+            <div class="booking-time-slot" data-time="12:00">12:00 PM</div>
+            <div class="booking-time-slot" data-time="12:30">12:30 PM</div>
+            <div class="booking-time-slot" data-time="13:00">1:00 PM</div>
+            <div class="booking-time-slot" data-time="13:30">1:30 PM</div>
+            <div class="booking-time-slot" data-time="14:00">2:00 PM</div>
+            <div class="booking-time-slot" data-time="14:30">2:30 PM</div>
+            <div class="booking-time-slot" data-time="15:00">3:00 PM</div>
+            <div class="booking-time-slot" data-time="15:30">3:30 PM</div>
+            <div class="booking-time-slot" data-time="16:00">4:00 PM</div>
+            <div class="booking-time-slot" data-time="16:30">4:30 PM</div>
+            <div class="booking-time-slot" data-time="17:00">5:00 PM</div>
+          </div>
+
+          <div class="booking-step-navigation">
+            <button class="booking-btn-secondary" onclick="previousStep(3)">
+              <i class="fas fa-arrow-left"></i> Back
+            </button>
+            <button
+              class="booking-btn-primary"
+              id="timeNextBtn"
+              onclick="nextStep(3)"
+              disabled
+            >
+              Next: Your Info <i class="fas fa-arrow-right"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- STEP 4 -->
+        <div class="booking-modal-step" id="step4">
+          <div class="booking-step-header">
+            <div class="booking-step-number">4</div>
+            <h2 class="booking-step-title">Your Information</h2>
+          </div>
+
+          <form class="booking-modal-form" id="bookingFormPage">
+            <div class="form-group-row">
+              <label for="bookingName">Full Name</label>
+              <input
+                type="text"
+                id="bookingName"
+                placeholder="Enter your full name"
+                required
+              />
+            </div>
+            <span class="error-text" id="nameError"></span>
+
+            <div class="form-group-row">
+              <label for="bookingEmail">Email</label>
+              <input
+                type="email"
+                id="bookingEmail"
+                placeholder="Enter your email"
+                required
+              />
+            </div>
+            <span class="error-text" id="emailError"></span>
+
+            <div class="form-group-row">
+              <label for="bookingPhone">Phone</label>
+              <input
+                type="tel"
+                id="bookingPhone"
+                placeholder="Enter your phone number"
+                required
+              />
+            </div>
+            <span class="error-text" id="phoneError"></span>
+
+            <div class="form-group-row">
+              <label for="bookingCompany">Company</label>
+              <input
+                type="text"
+                id="bookingCompany"
+                placeholder="Company (optional)"
+              />
+            </div>
+
+            <div class="form-group-row">
+              <label for="bookingMessage">Message</label>
+              <textarea
+                id="bookingMessage"
+                placeholder="Describe what services you need..."
+              ></textarea>
+            </div>
+            <span class="error-text" id="messageError"></span>
+
+            <div class="booking-step-navigation">
+              <button
+                type="button"
+                class="booking-btn-secondary"
+                onclick="previousStep(4)"
+              >
+                <i class="fas fa-arrow-left"></i> Back
+              </button>
+
+              <button type="submit" class="booking-btn-primary">
+                <i class="fas fa-calendar-check"></i> Book My Free Consultation
+              </button>
+            </div>
+          </form>
+        </div>
+
+        <!-- SUCCESS -->
+        <div id="bookingSuccessPage" class="booking-success-message">
+          <i class="fas fa-check-circle"></i>
+          <h3>Your Call is Booked!</h3>
+          <p>Our team will contact you shortly. Thank you!</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Booking Modal Script -->
+    <script src="../script/booking-modal.js"></script>
+    <script src="../script/30min-booking.js"></script>
+    <script src="../script/navbar.js"></script>
+    <script src="../script/allabout.js"></script>
+    <script src="../script/footer.js"></script>
+    <script src="./ComputerVision.js"></script>
+  </body>
+</html>

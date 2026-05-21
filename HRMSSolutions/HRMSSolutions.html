@@ -1,0 +1,823 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HRMS Solutions | Zonixtec</title>
+  <meta name="description"
+    content="Streamline your HR operations with Zonixtec's HRMS solutions—automating payroll, attendance, recruitment, and employee management for smarter, data-driven workforce operations." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="stylesheet" href="../CSS/allDropdown.css" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Orbitron:wght@400;500;600;700&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flatpickr/dist/flatpickr.min.css" />
+  <script src="https://cdn.jsdelivr.net/npm/flatpickr"></script>
+  <link rel="stylesheet" href="../CSS/30min-model.css" />
+  <link rel="stylesheet" href="./HRMSSolutions.css" />
+  <link rel="stylesheet" href="../CSS/footer.css" />
+  <link rel="stylesheet" href="../CSS/orbital-tech-stack.css" />
+  <link rel="stylesheet" href="../CSS/faq.css" />
+
+  <!-- Responsive Fixes CSS -->
+
+  <!-- Navbar CSS -->
+  <link rel="stylesheet" href="../CSS/navbar.css" />
+  <link rel="stylesheet" href="../CSS/mobile-menu.css" />
+  <link rel="stylesheet" href="../CSS/booking-modal.css" />
+</head>
+
+<body>
+  <!-- Header -->
+  <header id="header">
+    <div class="container">
+      <nav>
+        <a href="../Home/home.html" class="logo">
+          <img src="../Assets/Logo.svg" alt="Zonixtec Logo" style="height: 40px; width: auto" />
+        </a>
+        <div class="nav-links">
+          <!-- ABOUT DROPDOWN TRIGGER -->
+          <a href="#" class="about-toggle">About Us</a>
+          <!-- ABOUT DROPDOWN PANEL -->
+          <div class="about-dropdown">
+            <div>
+              <h2>About Us</h2>
+            </div>
+
+            <div class="about-container">
+              <div class="about-links">
+                <div>
+                  <a href="../About/aboutus.html">About Zonixtec</a>
+                  <a href="../WhyZonixtec/WhyZonixtec.html">Why Zonixtec?</a>
+                  <a href="../OurHistory/OurHistory.html">Our Journey</a>
+                </div>
+                <div>
+                  <a href="../CEODesk/CEODesk.html">From CEO's Desk</a>
+                  <a href="../Leadership/Leadership.html">Leadership</a>
+                  <a href="../CaseStudies/CaseStudies.html">Case Study</a>
+                </div>
+              </div>
+
+              <span class="about-close">&times;</span>
+
+              <div class="about-image">
+                <img src="../Assets/ai-nuclear-energy-background-future-innovation-disruptive-technology 3.png"
+                  alt="" />
+              </div>
+            </div>
+          </div>
+
+          <div class="nav-services-dropdown">
+            <a href="#" class="nav-services-toggle">Services <i class="fas fa-chevron-down"></i></a>
+            <div class="nav-services-content">
+              <div class="dropdown-scroll">
+                <a href="../WebDesignDevelopment/WebDesignDevelopment.html">Web Design & Development</a>
+                <a href="../WebAppDevelopment/WebAppDevelopment.html">Web App Development</a>
+                <a href="../CustomSoftware/CustomSoftware.html">Custom Software Development</a>
+                <a href="../CRMSolutions/CRMSolutions.html">Custom CRM Solutions</a>
+                <a href="../ERPSolutions/ERPSolutions.html">Custom ERP Solutions</a>
+                <a href="../BillingInvoice/BillingInvoice.html">Billing-Invoice Solutions</a>
+                <a href="../AIStrategy/AIStrategy.html">AI Strategy & Consulting</a>
+                <a href="../DigitalMarketing/DigitalMarketing.html">Digital Marketing Services</a>
+                <a href="../MobileDevelopment/MobileDevelopment.html">Mobile App Development</a>
+                <a href="../UIUX/ui.html">UI/UX Design Services</a>
+
+                <a href="../CloudSolutions/CloudSolutions.html">Cloud Solutions</a>
+                <a href="../HRMSSolutions/HRMSSolutions.html">HRMS Solutions</a>
+              </div>
+            </div>
+          </div>
+
+          <a href="../Career/Career.html">Career</a>
+          <a href="../Contact/contact.html">Contact</a>
+          <a href="javascript:void(0);" class="cta-buttons" onclick="openBookingModal()">
+            <i class="fas fa-phone-alt"></i> Book A 30 Min Call
+          </a>
+        </div>
+
+        <!-- BOOKING MODAL For Each Page -->
+
+        <button class="mobile-menu-btn" aria-label="Toggle mobile menu">
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HRMS Hero Section -->
+  <section class="hrms-hero section-padding">
+    <div class="container">
+      <div class="hrms-hero-content">
+        <div class="hrms-hero-text">
+          <h1 class="hrms-hero-title">HRMS Solutions at Zonixtec</h1>
+          <p class="hrms-hero-subtitle">
+            Empower People. Simplify Processes.
+          </p>
+          <p class="hrms-hero-description">
+            At Zonixtec, we build intelligent HRMS solutions that make
+            workforce management effortless. From onboarding and payroll to
+            performance tracking and attendance, our HRMS automates manual HR
+            tasks, reduces paperwork, and provides real-time visibility into
+            employee data—so your HR team can focus on people, not processes.
+          </p>
+          <a href="#hrms-features" class="cta-button">Explore HRMS Features</a>
+        </div>
+        <div class="hrms-hero-image">
+          <!-- HRMS Image with proper styling and fallback -->
+          <img src="../Assets/hrmss.png" alt="HRMS Solutions"
+            onerror="this.style.display='none'; document.getElementById('hrms-animation').style.display='flex';" />
+          <div class="hrms-animation" id="hrms-animation" style="display: none">
+            <i class="fas fa-users-cog"></i>
+            <p>HR Management Solutions</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HRMS Features Section -->
+  <section id="hrms-features" class="hrms-features-section section-padding">
+    <div class="container">
+      <h2 class="section-title">Key HRMS Features</h2>
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="feature-icon">
+            <i class="fas fa-user-tie"></i>
+          </div>
+          <h3 class="feature-title">Employee Management System</h3>
+          <p class="feature-desc">
+            Centralized dashboard for employee data, profiles, and history
+            with role-based access control.
+          </p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon">
+            <i class="fa-solid fa-indian-rupee-sign"></i>
+          </div>
+          <h3 class="feature-title">Payroll & Compensation Management</h3>
+          <p class="feature-desc">
+            Automate salary calculations, tax deductions, and payslip
+            generation with compliance-ready features.
+          </p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon">
+            <i class="fas fa-calendar-check"></i>
+          </div>
+          <h3 class="feature-title">Attendance & Leave Management</h3>
+          <p class="feature-desc">
+            Track working hours, shifts, and leaves with biometric or
+            web-based integration.
+          </p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon">
+            <i class="fas fa-user-plus"></i>
+          </div>
+          <h3 class="feature-title">Recruitment & Onboarding</h3>
+          <p class="feature-desc">
+            Manage job postings, applicant tracking, and smooth employee
+            onboarding processes.
+          </p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon">
+            <i class="fas fa-chart-line"></i>
+          </div>
+          <h3 class="feature-title">Performance & Appraisal Module</h3>
+          <p class="feature-desc">
+            Set goals, monitor KPIs, and conduct transparent evaluations with
+            analytics.
+          </p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon">
+            <i class="fas fa-cloud"></i>
+          </div>
+          <h3 class="feature-title">Cloud-Based Access</h3>
+          <p class="feature-desc">
+            Remote HR operations with secure, encrypted storage and real-time
+            analytics dashboards.
+          </p>
+        </div>
+      </div>
+      <div style="text-align: center; margin-top: 40px">
+        <a href="../Booking/Booking.html?service=hrms-solutions" class="cta-button">Request a Demo
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Implementation Section -->
+  <section class="implementation-section section-padding">
+    <div class="container">
+      <h2 class="section-title">Our Implementation Methodology</h2>
+      <p style="
+            text-align: center;
+            max-width: 800px;
+            margin: 0 auto 40px;
+            color: #cbd5e1;
+          ">
+        We follow a structured approach to ensure your HRMS implementation is
+        seamless, efficient, and tailored to your organization's specific
+        needs.
+      </p>
+
+      <div class="process-steps">
+        <div class="step">
+          <div class="step-number">1</div>
+          <div class="step-title">Discovery & Planning</div>
+        </div>
+        <div class="step">
+          <div class="step-number">2</div>
+          <div class="step-title">Configuration</div>
+        </div>
+        <div class="step">
+          <div class="step-number">3</div>
+          <div class="step-title">Data Migration</div>
+        </div>
+        <div class="step">
+          <div class="step-number">4</div>
+          <div class="step-title">Integration & Testing</div>
+        </div>
+        <div class="step">
+          <div class="step-number">5</div>
+          <div class="step-title">Training & Rollout</div>
+        </div>
+        <div class="step">
+          <div class="step-number">6</div>
+          <div class="step-title">Ongoing Support</div>
+        </div>
+      </div>
+      <!-- 
+        <div class="features-grid">
+          <div class="feature-card">
+            <h3 class="feature-title">Discovery & Planning</h3>
+            <p class="feature-desc">
+              We conduct in-depth workshops to understand your HR processes,
+              challenges, and objectives, creating a detailed implementation
+              roadmap.
+            </p>
+          </div>
+
+          <div class="feature-card">
+            <h3 class="feature-title">Configuration & Customization</h3>
+            <p class="feature-desc">
+              Our team configures the HRMS platform according to your
+              requirements, with custom workflows, approval hierarchies, and
+              policy implementations.
+            </p>
+          </div>
+
+          <div class="feature-card">
+            <h3 class="feature-title">Data Migration</h3>
+            <p class="feature-desc">
+              We securely migrate your existing employee data, ensuring accuracy
+              and integrity throughout the transfer process.
+            </p>
+          </div>
+
+          <div class="feature-card">
+            <h3 class="feature-title">Integration & Testing</h3>
+            <p class="feature-desc">
+              We integrate the HRMS with your existing systems and conduct
+              rigorous testing to ensure all modules function correctly.
+            </p>
+          </div>
+
+          <div class="feature-card">
+            <h3 class="feature-title">Training & Rollout</h3>
+            <p class="feature-desc">
+              Comprehensive training sessions for HR teams and employees,
+              followed by a phased rollout to ensure smooth adoption.
+            </p>
+          </div>
+
+          <div class="feature-card">
+            <h3 class="feature-title">Post-Implementation Support</h3>
+            <p class="feature-desc">
+              Ongoing support, regular updates, and optimization services to
+              keep your HRMS running at peak performance.
+            </p>
+          </div>
+        </div> -->
+    </div>
+  </section>
+  <section class="section-padding tech-stack-section" style="padding-bottom: 10px !important">
+    <div class="container">
+      <h2 class="section-title">Our Technology <span>Stack</span></h2>
+
+      <div class="orbital-container">
+        <div class="center-text">
+          <h3>Our Technology Stack</h3>
+        </div>
+
+        <!-- Outer Orbit - Frontend & ERP Platforms -->
+        <div class="orbit outer-orbit">
+          <div class="tech-icon">
+            <i class="fab fa-react"></i>
+            <span class="tech-label">React</span>
+          </div>
+          <div class="tech-icon">
+            <i class="fab fa-angular"></i>
+            <span class="tech-label">Angular</span>
+          </div>
+          <div class="tech-icon">
+            <i class="fab fa-vuejs"></i>
+            <span class="tech-label">Vue.js</span>
+          </div>
+          <div class="tech-icon">
+            <i class="fab fa-html5"></i>
+            <span class="tech-label">HTML5/CSS3</span>
+          </div>
+          <div class="tech-icon">
+            <i class="fas fa-building"></i>
+            <span class="tech-label">SAP</span>
+          </div>
+          <div class="tech-icon">
+            <i class="fas fa-building"></i>
+            <span class="tech-label">Oracle ERP</span>
+          </div>
+        </div>
+
+        <!-- Middle Orbit - Backend & Databases -->
+        <div class="orbit middle-orbit">
+          <div class="tech-icon">
+            <i class="fab fa-node-js"></i>
+            <span class="tech-label">Node.js</span>
+          </div>
+          <div class="tech-icon">
+            <i class="fab fa-python"></i>
+            <span class="tech-label">Python</span>
+          </div>
+          <div class="tech-icon">
+            <i class="fab fa-java"></i>
+            <span class="tech-label">Java</span>
+          </div>
+          <div class="tech-icon">
+            <i class="fab fa-php"></i>
+            <span class="tech-label">PHP</span>
+          </div>
+          <div class="tech-icon">
+            <i class="fas fa-database"></i>
+            <span class="tech-label">PostgreSQL</span>
+          </div>
+          <div class="tech-icon">
+            <i class="fas fa-database"></i>
+            <span class="tech-label">MySQL</span>
+          </div>
+        </div>
+
+        <!-- Inner Orbit - Cloud & Integration -->
+        <div class="orbit inner-orbit">
+          <div class="tech-icon">
+            <i class="fab fa-aws"></i>
+            <span class="tech-label">AWS</span>
+          </div>
+          <div class="tech-icon">
+            <i class="fab fa-microsoft"></i>
+            <span class="tech-label">Azure</span>
+          </div>
+          <div class="tech-icon">
+            <i class="fab fa-google"></i>
+            <span class="tech-label">Google Cloud</span>
+          </div>
+          <div class="tech-icon">
+            <i class="fab fa-docker"></i>
+            <span class="tech-label">Docker</span>
+          </div>
+          <div class="tech-icon">
+            <i class="fas fa-dharmachakra"></i>
+            <span class="tech-label">Kubernetes</span>
+          </div>
+          <div class="tech-icon">
+            <i class="fas fa-plug"></i>
+            <span class="tech-label">REST APIs</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- CTA Section -->
+  <section class="section-padding">
+    <div class="container">
+      <div class="cta-section">
+        <h2 class="cta-title">Ready to Transform Your HR Operations?</h2>
+        <p class="cta-subtitle">
+          Contact our HRMS specialists today for a personalized demo and
+          consultation.
+        </p>
+        <a href="../Booking/Booking.html?service=HRMS Solution" class="cta-button-large">Schedule a Demo</a>
+        <a href="../Contact/contact.html" class="cta-button-large">Contact Sales</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ Section -->
+  <section class="section-padding faq-section">
+    <div class="container">
+      <h2 class="section-title">Frequently Asked Questions</h2>
+      <div class="faq-container">
+        <div class="faq-item">
+          <div class="faq-question">
+            What businesses need an HRMS?
+            <i class="fas fa-chevron-down faq-toggle"></i>
+          </div>
+          <div class="faq-answer">
+            Any organization—startups, SMEs, or enterprises—with growing teams
+            can benefit from an automated HR system.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-question">
+            Can HRMS integrate with biometric systems or attendance devices?
+            <i class="fas fa-chevron-down faq-toggle"></i>
+          </div>
+          <div class="faq-answer">
+            Yes, we offer seamless integration with biometric, RFID, and
+            face-recognition systems.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-question">
+            Is the HRMS cloud-based or on-premise?
+            <i class="fas fa-chevron-down faq-toggle"></i>
+          </div>
+          <div class="faq-answer">
+            We provide both options—depending on your data security and
+            accessibility needs.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-question">
+            Can HRMS handle payroll compliance and taxation?
+            <i class="fas fa-chevron-down faq-toggle"></i>
+          </div>
+          <div class="faq-answer">
+            Absolutely. Our HRMS automates salary slips, deductions, and tax
+            filings with local compliance.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-question">
+            Do you offer customization for HR policies?
+            <i class="fas fa-chevron-down faq-toggle"></i>
+          </div>
+          <div class="faq-answer">
+            Yes, every HRMS module can be customized according to your
+            company's HR structure and approval flow.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-container">
+        <!-- Solutions Section with Dropdowns -->
+        <div class="footer-col">
+          <h3>Solutions</h3>
+          <div class="footer-links">
+            <!-- AI Services Dropdown -->
+            <div class="footer-dropdown">
+              <div class="footer-dropdown-header">
+                <a href="../AIServices/AIServices.html"><i class="fas fa-chevron-right"></i> AI Services</a>
+                <span class="dropdown-toggle"><i class="fas fa-chevron-down"></i></span>
+              </div>
+              <div class="footer-dropdown-content">
+                <a href="../AIStrategy/AIStrategy.html"><i class="fas fa-chevron-right"></i> AI Strategy &
+                  Consulting</a>
+                <a href="../MachineLearning/MachineLearning.html"><i class="fas fa-chevron-right"></i> Machine
+                  Learning</a>
+                <a href="../NLP/NLP.html"><i class="fas fa-chevron-right"></i> Natural Language
+                  Processing</a>
+                <a href="../ComputerVision/ComputerVision.html"><i class="fas fa-chevron-right"></i> Computer Vision</a>
+                <a href="../PredictiveAnalytics/PredictiveAnalytics.html"><i class="fas fa-chevron-right"></i>
+                  Predictive
+                  Analytics</a>
+                <a href="../ProcessAutomation/ProcessAutomation.html"><i class="fas fa-chevron-right"></i> Process
+                  Automation</a>
+              </div>
+            </div>
+
+            <!-- Core Development Dropdown -->
+            <div class="footer-dropdown">
+              <div class="footer-dropdown-header">
+                <span><i class="fas fa-chevron-right"></i> Core Development</span>
+                <span class="dropdown-toggle"><i class="fas fa-chevron-down"></i></span>
+              </div>
+              <div class="footer-dropdown-content">
+                <a href="../CustomSoftware/CustomSoftware.html"><i class="fas fa-chevron-right"></i> Custom Software
+                  Development</a>
+                <a href="../MobileDevelopment/MobileDevelopment.html"><i class="fas fa-chevron-right"></i> Mobile App
+                  Development</a>
+                <a href="../CloudSolutions/CloudSolutions.html"><i class="fas fa-chevron-right"></i> Cloud Solutions</a>
+              </div>
+            </div>
+
+            <!-- Design & Experience Dropdown -->
+            <div class="footer-dropdown">
+              <div class="footer-dropdown-header">
+                <span><i class="fas fa-chevron-right"></i> Design &
+                  Experience</span>
+                <span class="dropdown-toggle"><i class="fas fa-chevron-down"></i></span>
+              </div>
+              <div class="footer-dropdown-content">
+                <a href="../UIUX/ui.html"><i class="fas fa-chevron-right"></i> UI/UX Design</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Insights Section -->
+        <div class="footer-col">
+          <h3>Insights</h3>
+          <div class="footer-links">
+            <a href="../CaseStudies/CaseStudies.html"><i class="fas fa-chevron-right"></i> Case Studies</a>
+            <a href="../Blogs/Blogs.html"><i class="fas fa-chevron-right"></i> Blogs</a>
+            <a href="../CEODesk/CEODesk.html"><i class="fas fa-chevron-right"></i> From CEO's Desk</a>
+            <a href="../FAQs/FAQs.html"><i class="fas fa-chevron-right"></i> FAQs</a>
+            <a href="../Guides/Guides.html"><i class="fas fa-chevron-right"></i> Guides</a>
+            <a href="../HowTos/HowTos.html"><i class="fas fa-chevron-right"></i> How-tos</a>
+          </div>
+        </div>
+
+        <!-- Company Section -->
+        <div class="footer-col">
+          <h3>Company</h3>
+          <div class="footer-links">
+            <a href="../About/aboutus.html"><i class="fas fa-chevron-right"></i> About Us</a>
+            <a href="../About/aboutus.html#story"><i class="fas fa-chevron-right"></i> Our Story</a>
+            <a href="../About/aboutus.html#mission"><i class="fas fa-chevron-right"></i> Mission & Vision</a>
+            <a href="../About/aboutus.html#journey"><i class="fas fa-chevron-right"></i> Our Journey</a>
+            <a href="../About/aboutus.html#values"><i class="fas fa-chevron-right"></i> Core Values</a>
+            <a href="../Leadership/Leadership.html"><i class="fas fa-chevron-right"></i> Leadership</a>
+          </div>
+        </div>
+
+        <!-- Quick Links Section -->
+        <div class="footer-col">
+          <h3>Quick Links</h3>
+          <div class="footer-links">
+            <a href="../Home/home.html"><i class="fas fa-chevron-right"></i> Home</a>
+            <a href="../Testimonials/Testimonials.html"><i class="fas fa-chevron-right"></i> Testimonials</a>
+            <a href="../Career/Career.html"><i class="fas fa-chevron-right"></i> Careers</a>
+            <a href="../Contact/contact.html"><i class="fas fa-chevron-right"></i> Contact Us</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>
+          &copy;  2024-2026 Zonixtec IT Services Pvt Ltd. All Rights Reserved.
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Page-specific functionality only (navbar.js and footer.js handle mobile menu and footer dropdowns)
+    document.addEventListener("DOMContentLoaded", function () {
+      // Show HRMS animation if image fails to load
+      const image = document.querySelector(".hrms-hero-image img");
+      const animation = document.getElementById("hrms-animation");
+
+      if (image && image.naturalWidth === 0) {
+        image.style.display = "none";
+        animation.style.display = "flex";
+      }
+
+      // FAQ functionality
+      const faqItems = document.querySelectorAll(".faq-item");
+
+      faqItems.forEach((item) => {
+        const question = item.querySelector(".faq-question");
+
+        question.addEventListener("click", () => {
+          // Close other FAQ items
+          faqItems.forEach((otherItem) => {
+            if (otherItem !== item) {
+              otherItem.classList.remove("active");
+            }
+          });
+
+          // Toggle current FAQ item
+          item.classList.toggle("active");
+        });
+      });
+    });
+  </script>
+
+  <script src="Customscroll.js"></script>
+
+  <!-- Chatbot -->
+  <link rel="stylesheet" href="../CSS/chatbot.css" />
+  <script src="../script/chatbot.js"></script>
+
+  <!--open booking 30 min call modal -->
+
+  <div id="bookingModal" class="booking-modal">
+    <div class="booking-modal-content">
+      <!-- CLOSE BUTTON -->
+      <span class="booking-modal-close" onclick="closeBookingModal()">&times;</span>
+
+      <!-- STEP PROGRESS -->
+      <div class="booking-progress-indicator">
+        <div class="booking-progress-step booking-active" id="progress1" data-step="1"></div>
+        <div class="booking-progress-line" id="line1"></div>
+        <div class="booking-progress-step" id="progress2" data-step="2"></div>
+        <div class="booking-progress-line" id="line2"></div>
+        <div class="booking-progress-step" id="progress3" data-step="3"></div>
+        <div class="booking-progress-line" id="line3"></div>
+        <div class="booking-progress-step" id="progress4" data-step="4"></div>
+      </div>
+
+      <!-- STEP 1 -->
+      <div class="booking-modal-step booking-active" id="step1">
+        <div class="booking-step-header">
+          <div class="booking-step-number">1</div>
+          <h2 class="booking-step-title">
+            Zonixtec — 30-Minute Discovery Call
+          </h2>
+        </div>
+
+        <div class="booking-discovery-subtitle">
+          Duration: 30 Minutes | Mode: Web Conference
+        </div>
+
+        <div class="booking-session-overview">
+          <h4 class="booking-session-title">
+            In this quick session, we'll cover:
+          </h4>
+          <div class="booking-session-items-grid">
+            <div class="booking-session-item">
+              <i class="fas fa-check-circle"></i>
+              <span>Introduction & Requirement Understanding</span>
+            </div>
+            <div class="booking-session-item">
+              <i class="fas fa-check-circle"></i>
+              <span>Relevant Use Case Demo</span>
+            </div>
+            <div class="booking-session-item">
+              <i class="fas fa-check-circle"></i>
+              <span>Technology Solutions & Offerings</span>
+            </div>
+            <div class="booking-session-item">
+              <i class="fas fa-check-circle"></i>
+              <span>Project Roadmap & Next Steps</span>
+            </div>
+          </div>
+
+          <div class="booking-discovery-goal">
+            <strong>Goal:</strong>
+            <p>
+              Understand your needs and explore how Zonixtec can deliver the
+              right tech solutions for your project.
+            </p>
+          </div>
+        </div>
+
+        <div class="booking-step-navigation">
+          <div></div>
+          <button class="booking-btn-primary" onclick="nextStep(1)">
+            Next: Select Date <i class="fas fa-arrow-right"></i>
+          </button>
+        </div>
+      </div>
+
+      <!-- STEP 2 -->
+      <div class="booking-modal-step" id="step2">
+        <div class="booking-step-header">
+          <div class="booking-step-number">2</div>
+          <h2 class="booking-step-title">Select Your Preferred Date</h2>
+        </div>
+
+        <input type="text" id="dateInput" class="booking-calendar-input" placeholder="Pick a date" readonly />
+
+        <div class="booking-step-navigation">
+          <button class="booking-btn-secondary" onclick="previousStep(2)">
+            <i class="fas fa-arrow-left"></i> Back
+          </button>
+          <button class="booking-btn-primary" id="dateNextBtn" onclick="nextStep(2)" disabled>
+            Next: Select Time <i class="fas fa-arrow-right"></i>
+          </button>
+        </div>
+      </div>
+
+      <!-- STEP 3 -->
+      <div class="booking-modal-step" id="step3">
+        <div class="booking-step-header">
+          <div class="booking-step-number">3</div>
+          <h2 class="booking-step-title">Choose Your Time Slot</h2>
+        </div>
+
+        <div class="booking-time-slots">
+          <div class="booking-time-slot" data-time="10:30">10:30 AM</div>
+          <div class="booking-time-slot" data-time="11:00">11:00 AM</div>
+          <div class="booking-time-slot" data-time="11:30">11:30 AM</div>
+          <div class="booking-time-slot" data-time="12:00">12:00 PM</div>
+          <div class="booking-time-slot" data-time="12:30">12:30 PM</div>
+          <div class="booking-time-slot" data-time="13:00">1:00 PM</div>
+          <div class="booking-time-slot" data-time="13:30">1:30 PM</div>
+          <div class="booking-time-slot" data-time="14:00">2:00 PM</div>
+          <div class="booking-time-slot" data-time="14:30">2:30 PM</div>
+          <div class="booking-time-slot" data-time="15:00">3:00 PM</div>
+          <div class="booking-time-slot" data-time="15:30">3:30 PM</div>
+          <div class="booking-time-slot" data-time="16:00">4:00 PM</div>
+          <div class="booking-time-slot" data-time="16:30">4:30 PM</div>
+          <div class="booking-time-slot" data-time="17:00">5:00 PM</div>
+        </div>
+
+        <div class="booking-step-navigation">
+          <button class="booking-btn-secondary" onclick="previousStep(3)">
+            <i class="fas fa-arrow-left"></i> Back
+          </button>
+          <button class="booking-btn-primary" id="timeNextBtn" onclick="nextStep(3)" disabled>
+            Next: Your Info <i class="fas fa-arrow-right"></i>
+          </button>
+        </div>
+      </div>
+
+      <!-- STEP 4 -->
+      <div class="booking-modal-step" id="step4">
+        <div class="booking-step-header">
+          <div class="booking-step-number">4</div>
+          <h2 class="booking-step-title">Your Information</h2>
+        </div>
+
+        <form class="booking-modal-form" id="bookingFormPage">
+          <div class="form-group-row">
+            <label for="bookingName">Full Name</label>
+            <input type="text" id="bookingName" placeholder="Enter your full name" required />
+          </div>
+          <span class="error-text" id="nameError"></span>
+
+          <div class="form-group-row">
+            <label for="bookingEmail">Email</label>
+            <input type="email" id="bookingEmail" placeholder="Enter your email" required />
+          </div>
+          <span class="error-text" id="emailError"></span>
+
+          <div class="form-group-row">
+            <label for="bookingPhone">Phone</label>
+            <input type="tel" id="bookingPhone" placeholder="Enter your phone number" required />
+          </div>
+          <span class="error-text" id="phoneError"></span>
+
+          <div class="form-group-row">
+            <label for="bookingCompany">Company</label>
+            <input type="text" id="bookingCompany" placeholder="Company (optional)" />
+          </div>
+
+          <div class="form-group-row">
+            <label for="bookingMessage">Message</label>
+            <textarea id="bookingMessage" placeholder="Describe what services you need..."></textarea>
+          </div>
+          <span class="error-text" id="messageError"></span>
+
+          <div class="booking-step-navigation">
+            <button type="button" class="booking-btn-secondary" onclick="previousStep(4)">
+              <i class="fas fa-arrow-left"></i> Back
+            </button>
+
+            <button type="submit" class="booking-btn-primary">
+              <i class="fas fa-calendar-check"></i> Book My Free Consultation
+            </button>
+          </div>
+        </form>
+      </div>
+
+      <!-- SUCCESS -->
+      <div id="bookingSuccessPage" class="booking-success-message">
+        <i class="fas fa-check-circle"></i>
+        <h3>Your Call is Booked!</h3>
+        <p>Our team will contact you shortly. Thank you!</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Booking Modal Script -->
+  <script src="../script/booking-modal.js"></script>
+
+  <script src="../script/navbar.js"></script>
+  <script src="../script/footer.js"></script>
+  <script src="../script/allabout.js"></script>
+  <script src="../script/30min-booking.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,21 @@
+RewriteEngine On
+
+# --------------------------------------------------
+# 1. Redirect all .html URLs to clean URLs
+#    Example: /folder/file.html → /folder/file
+# --------------------------------------------------
+RewriteCond %{THE_REQUEST} \s/+(.+?)\.html[\s?]
+RewriteRule ^ %1 [R=301,L]
+
+# --------------------------------------------------
+# 2. Serve the .html file when clean URL is opened
+#    Example: /folder/file → /folder/file.html
+# --------------------------------------------------
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{REQUEST_FILENAME}.html -f
+RewriteRule ^(.+)$ $1.html [L]
+
+# --------------------------------------------------
+# 3. Apply default directory index
+# --------------------------------------------------
+DirectoryIndex home.html index.html index.php

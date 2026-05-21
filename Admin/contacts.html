@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Submissions - Zonixtec Admin</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./admin.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+
+<body>
+  <div class="admin-container">
+    <!-- Sidebar -->
+    <button class="sidebar-toggle" id="sidebarToggle" aria-label="Open sidebar"><i class="fas fa-bars"></i></button>
+    <div class="admin-sidebar">
+      <div class="admin-sidebar-header">
+        <h2>Zoni<span>x</span>tec</h2>
+        <p>Admin Dashboard</p>
+      </div>
+      <nav class="admin-nav">
+        <ul>
+          <li><a href="admin.html"><i class="fas fa-home"></i> <span>Dashboard</span></a></li>
+          <li><a href="contacts.html" class="active"><i class="fas fa-envelope"></i> <span>Contact Submissions</span></a></li>
+          <li><a href="job-application.html"><i class="fas fa-briefcase"></i> <span>Job Application</span></a></li>
+          <li><a href="bookings.html"><i class="fas fa-calendar-check"></i> <span>Bookings</span></a></li>
+          <li><a href="chatbot-conversations.html"><i class="fas fa-comments"></i> <span>Chatbot Conversations</span></a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <!-- Main -->
+    <div class="admin-main">
+      <div class="admin-header">
+        <h1>Contact Form Submissions</h1>
+        <div class="admin-user">
+          <div class="user-info">
+            <div class="name">Zonixtec</div>
+            <div class="role">Administrator</div>
+          </div>
+          <button class="logout-btn" title="Logout"><i class="fas fa-sign-out-alt"></i></button>
+        </div>
+      </div>
+
+      <!-- Stats -->
+      <div class="stats-container">
+        <div class="stat-card">
+          <div class="stat-icon blue"><i class="fas fa-inbox"></i></div>
+          <div class="stat-info">
+            <h3 id="total-contacts">0</h3>
+            <p>Total Submissions</p>
+          </div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon orange"><i class="fas fa-star"></i></div>
+          <div class="stat-info">
+            <h3 id="new-contacts">0</h3>
+            <p>New</p>
+          </div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon purple"><i class="fas fa-eye"></i></div>
+          <div class="stat-info">
+            <h3 id="read-contacts">0</h3>
+            <p>Read</p>
+          </div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon green"><i class="fas fa-check-circle"></i></div>
+          <div class="stat-info">
+            <h3 id="responded-contacts">0</h3>
+            <p>Responded</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Filter Buttons -->
+      <div class="mb-3">
+        <button class="btn btn-sm btn-primary filter-btn active" data-filter="all">All</button>
+        <button class="btn btn-sm btn-outline-warning filter-btn" data-filter="new">New</button>
+        <button class="btn btn-sm btn-outline-info filter-btn" data-filter="read">Read</button>
+        <button class="btn btn-sm btn-outline-success filter-btn" data-filter="responded">Responded</button>
+        <button class="btn btn-sm btn-outline-secondary filter-btn" data-filter="archived">Archived</button>
+      </div>
+
+      <!-- Contact Table -->
+      <div class="table-container">
+        <div class="table-header">
+          <h2>Contact Inquiries</h2>
+          <div class="table-actions">
+            <button class="btn btn-outline" onclick="refreshContacts()"><i class="fas fa-sync"></i> Refresh</button>
+          </div>
+        </div>
+        <table>
+          <thead>
+            <tr>
+              <th>Date</th>
+              <th>Name</th>
+              <th>Email</th>
+              <th>Phone</th>
+              <th>Subject</th>
+              <th>Status</th>
+              <th>Actions</th>
+            </tr>
+          </thead>
+          <tbody id="contacts-table-body">
+            <tr>
+              <td colspan="7" class="text-center">
+                <i class="fas fa-spinner fa-spin"></i> Loading contacts...
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <!-- View Contact Modal -->
+  <div class="modal fade" id="contact-modal" tabindex="-1" aria-labelledby="contactModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h2 class="modal-title fs-5" id="contactModalLabel">Contact Details</h2>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body" id="contact-modal-body">
+          <!-- Contact details will be loaded here -->
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+          <button type="button" class="btn btn-success" id="mark-responded-btn">Mark as Responded</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    $(document).ready(function () {
+      let currentFilter = 'all';
+      let currentContactId = null;
+
+      // Hamburger menu toggle
+      $('#sidebarToggle').on('click', function () {
+        $('.admin-sidebar').toggleClass('active');
+        $('.admin-container').toggleClass('sidebar-open');
+      });
+
+      // Hide sidebar when clicking outside on mobile
+      $(document).on('click touchstart', function (e) {
+        if ($(window).width() <= 991 &&
+          !$(e.target).closest('.admin-sidebar, #sidebarToggle').length &&
+          $('.admin-sidebar').hasClass('active')) {
+          $('.admin-sidebar').removeClass('active');
+          $('.admin-container').removeClass('sidebar-open');
+        }
+      });
+
+      // Logout functionality
+      $('.logout-btn').on('click', function () {
+        if (confirm('Are you sure you want to logout?')) {
+          sessionStorage.removeItem('admin_token');
+          window.location.href = 'login.html';
+        }
+      });
+
+      // Auth check
+      var adminToken = sessionStorage.getItem('admin_token');
+      if (!adminToken) {
+        window.location.href = 'login.html';
+        return;
+      }
+
+      // Helper: build auth headers for all admin API calls
+      function adminHeaders() {
+        return { 'Authorization': 'Bearer ' + sessionStorage.getItem('admin_token') };
+      }
+
+      // Load contacts
+      function loadContacts(status = null) {
+        let url = 'https://www.zonixtec.com/server/contact/get-contacts.php?limit=100';
+        if (status && status !== 'all') {
+          url += `&status=${status}`;
+        }
+
+        $.ajax({
+          url: url,
+          type: 'GET',
+          headers: adminHeaders(),
+          dataType: 'json',
+          success: function (response) {
+            if (response.success && response.data && response.data.length > 0) {
+              displayContacts(response.data);
+              updateStats(response.data);
+            } else {
+              $('#contacts-table-body').html('<tr><td colspan="7" class="text-center">No contacts found</td></tr>');
+              updateStats([]);
+            }
+          },
+          error: function (xhr, status, error) {
+            console.error('Error loading contacts:', error);
+            $('#contacts-table-body').html('<tr><td colspan="7" class="text-center text-danger">Failed to load contacts</td></tr>');
+          }
+        });
+      }
+
+      // Display contacts in table
+      function displayContacts(contacts) {
+        let rows = '';
+        contacts.forEach(function (contact) {
+          const statusClass = contact.status === 'new' ? 'warning' : 
+                            contact.status === 'read' ? 'info' : 
+                            contact.status === 'responded' ? 'success' : 'secondary';
+          
+          rows += `<tr>
+            <td>${new Date(contact.created_at).toLocaleDateString()}</td>
+            <td>${contact.name}</td>
+            <td><a href="mailto:${contact.email}">${contact.email}</a></td>
+            <td><a href="tel:${contact.phone}">${contact.phone}</a></td>
+            <td>${contact.subject}</td>
+            <td><span class="badge bg-${statusClass}">${contact.status}</span></td>
+            <td>
+              <button class="btn btn-sm btn-outline-primary view-contact" data-id="${contact.id}">
+                <i class="fas fa-eye"></i> View
+              </button>
+            </td>
+          </tr>`;
+        });
+        $('#contacts-table-body').html(rows);
+      }
+
+      // Update statistics
+      function updateStats(contacts) {
+        const total = contacts.length;
+        const newCount = contacts.filter(c => c.status === 'new').length;
+        const readCount = contacts.filter(c => c.status === 'read').length;
+        const respondedCount = contacts.filter(c => c.status === 'responded').length;
+
+        $('#total-contacts').text(total);
+        $('#new-contacts').text(newCount);
+        $('#read-contacts').text(readCount);
+        $('#responded-contacts').text(respondedCount);
+      }
+
+      // Filter buttons
+      $('.filter-btn').on('click', function () {
+        $('.filter-btn').removeClass('active btn-primary').addClass('btn-outline-primary');
+        $(this).addClass('active btn-primary').removeClass('btn-outline-primary');
+        
+        currentFilter = $(this).data('filter');
+        loadContacts(currentFilter === 'all' ? null : currentFilter);
+      });
+
+      // View contact details
+      $(document).on('click', '.view-contact', function () {
+        const contactId = $(this).data('id');
+        currentContactId = contactId;
+
+        $.ajax({
+          url: '../server/contact/get-contacts.php',
+          type: 'GET',
+          headers: adminHeaders(),
+          dataType: 'json',
+          success: function (response) {
+            if (response.success && response.data) {
+              const contact = response.data.find(c => c.id == contactId);
+              if (contact) {
+                showContactModal(contact);
+              }
+            }
+          },
+          error: function () {
+            alert('Failed to load contact details');
+          }
+        });
+      });
+
+      // Show contact in modal
+      function showContactModal(contact) {
+        const modalBody = `
+          <div class="row mb-3">
+            <div class="col-md-6">
+              <strong>Name:</strong>
+              <p>${contact.name}</p>
+            </div>
+            <div class="col-md-6">
+              <strong>Email:</strong>
+              <p><a href="mailto:${contact.email}">${contact.email}</a></p>
+            </div>
+          </div>
+          <div class="row mb-3">
+            <div class="col-md-6">
+              <strong>Phone:</strong>
+              <p><a href="tel:${contact.phone}">${contact.phone}</a></p>
+            </div>
+            <div class="col-md-6">
+              <strong>Status:</strong>
+              <p><span class="badge bg-${contact.status === 'new' ? 'warning' : contact.status === 'read' ? 'info' : contact.status === 'responded' ? 'success' : 'secondary'}">${contact.status}</span></p>
+            </div>
+          </div>
+          <div class="mb-3">
+            <strong>Subject:</strong>
+            <p>${contact.subject}</p>
+          </div>
+          <div class="mb-3">
+            <strong>Message:</strong>
+            <p class="border p-3 rounded bg-light">${contact.message}</p>
+          </div>
+          <div class="row">
+            <div class="col-md-6">
+              <strong>Submitted:</strong>
+              <p>${new Date(contact.created_at).toLocaleString()}</p>
+            </div>
+            <div class="col-md-6">
+              <strong>IP Address:</strong>
+              <p>${contact.ip_address || 'N/A'}</p>
+            </div>
+          </div>
+        `;
+        
+        $('#contact-modal-body').html(modalBody);
+        $('#contact-modal').modal('show');
+      }
+
+      // Mark as responded
+      $('#mark-responded-btn').on('click', function () {
+        if (!currentContactId) return;
+
+        // For now, just close the modal and refresh
+        // You can add an API call here to update the status in the database
+        $('#contact-modal').modal('hide');
+        alert('Status update feature coming soon!');
+        // Uncomment when you have the update API:
+        // updateContactStatus(currentContactId, 'responded');
+      });
+
+      // Refresh contacts
+      window.refreshContacts = function () {
+        loadContacts(currentFilter === 'all' ? null : currentFilter);
+      };
+
+      // Initial load
+      loadContacts();
+    });
+  </script>
+</body>
+
+</html>

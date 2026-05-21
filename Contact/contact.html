@@ -1,0 +1,1299 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact Us | Zonixtec - Advanced AI Solutions</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="stylesheet" href="../CSS/allDropdown.css" />
+    <link
+      rel="icon"
+      href="../Assets/fibicon.png"
+      sizes="32x32"
+      type="image/png"
+    />
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Orbitron:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/flatpickr/dist/flatpickr.min.css"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/flatpickr"></script>
+    <link rel="stylesheet" href="../CSS/30min-model.css" />
+    <link rel="stylesheet" href="./contact.css" />
+    <link rel="stylesheet" href="../CSS/footer.css" />
+
+    <!-- Footer dropdown styles -->
+    <style>
+      .footer-dropdown-content {
+        display: none;
+        margin-left: 15px;
+      }
+
+      .footer-dropdown.open .footer-dropdown-content {
+        display: block;
+      }
+
+    
+      .footer-dropdown-header:hover {
+        color: var(--secondary);
+      }
+    </style>
+
+    <!-- Navbar CSS -->
+    <link rel="stylesheet" href="../CSS/navbar.css" />
+  </head>
+
+  <body>
+    <!-- Header -->
+    <header id="header">
+      <div class="container">
+        <nav>
+          <a href="../Home/home.html" class="logo">
+            <img
+              src="../Assets/Logo.svg"
+              alt="Zonixtec Logo"
+              style="height: 40px; width: auto"
+            />
+          </a>
+          <div class="nav-links">
+            <!-- ABOUT DROPDOWN TRIGGER -->
+            <a href="#" class="about-toggle">About Us</a>
+            <!-- ABOUT DROPDOWN PANEL -->
+            <div class="about-dropdown">
+              <div>
+                <h2>About Us</h2>
+              </div>
+
+              <div class="about-container">
+                <div class="about-links">
+                  <div>
+                    <a href="../About/aboutus.html">About Zonixtec</a>
+                    <a href="../WhyZonixtec/WhyZonixtec.html">Why Zonixtec?</a>
+                    <a href="../OurHistory/OurHistory.html">Our Journey</a>
+                  </div>
+                  <div>
+                    <a href="../CEODesk/CEODesk.html">From CEO's Desk</a>
+                    <a href="../Leadership/Leadership.html">Leadership</a>
+                    <a href="../CaseStudies/CaseStudies.html">Case Study</a>
+                  </div>
+                </div>
+
+                <span class="about-close"><i class="fas fa-times"></i></span>
+
+                <div class="about-image">
+                  <img
+                    src="../Assets/ai-nuclear-energy-background-future-innovation-disruptive-technology 3.png"
+                    alt=""
+                  />
+                </div>
+              </div>
+            </div>
+
+            <div class="nav-services-dropdown">
+              <a href="../Services/Services.html" class="nav-services-toggle"
+                >Services <i class="fas fa-chevron-down"></i
+              ></a>
+              <div class="nav-services-content">
+                <div class="nav-services-scroll">
+                  <a href="../WebDesignDevelopment/WebDesignDevelopment.html"
+                    >Web Design & Development</a
+                  >
+                  <a href="../WebAppDevelopment/WebAppDevelopment.html"
+                    >Web App Development</a
+                  >
+                  <a href="../CustomSoftware/CustomSoftware.html"
+                    >Custom Software Development</a
+                  >
+                  <a href="../CRMSolutions/CRMSolutions.html"
+                    >Custom CRM Solutions</a
+                  >
+                  <a href="../ERPSolutions/ERPSolutions.html"
+                    >Custom ERP Solutions</a
+                  >
+                  <a href="../BillingInvoice/BillingInvoice.html"
+                    >Billing-Invoice Solutions</a
+                  >
+                  <a href="../AIStrategy/AIStrategy.html"
+                    >AI Strategy & Consulting</a
+                  >
+                  <a href="../DigitalMarketing/DigitalMarketing.html"
+                    >Digital Marketing Services</a
+                  >
+                  <a href="../MobileDevelopment/MobileDevelopment.html"
+                    >Mobile App Development</a
+                  >
+                  <a href="../UIUX/ui.html">UI/UX Design Services</a>
+
+                  <a href="../CloudSolutions/CloudSolutions.html"
+                    >Cloud Solutions</a
+                  >
+                  <a href="../HRMSSolutions/HRMSSolutions.html"
+                    >HRMS Solutions</a
+                  >
+                </div>
+              </div>
+            </div>
+
+            <a href="../Career/Career.html">Career</a>
+            <a href="../Contact/contact.html">Contact</a>
+            <a
+              href="javascript:void(0);"
+              class="cta-buttons"
+              onclick="openBookingModal()"
+            >
+              <i class="fas fa-phone-alt"></i> Book A 30 Min Call
+            </a>
+          </div>
+
+          <!-- BOOKING MODAL For Each Page -->
+
+          <button class="mobile-menu-btn" aria-label="Toggle mobile menu">
+            <span class="hamburger-line"></span>
+            <span class="hamburger-line"></span>
+            <span class="hamburger-line"></span>
+          </button>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Contact Hero Section -->
+    <section class="contact-hero">
+      <div class="container">
+        <div class="contact-hero-content">
+          <h1 class="contact-hero-title">Let's Talk!</h1>
+
+          <p class="hero-description">
+            Reach out today to talk about your project. Our team is here to help
+            you transform your business.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section-padding">
+      <div class="container">
+        <div class="contact-section">
+          <div class="contact-info">
+            <div class="contact-card">
+              <h3>Our Location</h3>
+              <div class="info-item">
+                <div class="info-icon">
+                  <i class="fas fa-map-marker-alt"></i>
+                </div>
+                <div class="info-content">
+                  <p>
+                    <a
+                      href="https://maps.google.com/?q=Zonixtec IT Services PVT LTD, 2nd Floor, Vasukamal Express, Rohan Sehar Ln, Pan Card Club Rd, behind Beverly Hills Society, Samarth Colony, Baner"
+                      target="_blank"
+                      style="color: inherit; text-decoration: none"
+                    >
+                      Zonixtec IT Services Pvt Ltd<br />
+                      2nd Floor, Vasukamal Express, Rohan Sehar Ln, Pan Card
+                      Club Rd, behind Beverly Hills Society, Samarth Colony,
+                      Baner 411069, Pune, Maharashtra, India
+                    </a>
+                  </p>
+                </div>
+              </div>
+
+              <div class="contact-links">
+                <a href="tel:+919209670926" class="contact-link-item">
+                  <div class="contact-link-icon">
+                    <i class="fas fa-phone"></i>
+                  </div>
+                  <span>Call Us</span>
+                  <span class="contact-link-value"> +91 9209670926 </span>
+                </a>
+
+                <a
+                  href="mailto:support@office.zonixtec.com"
+                  class="contact-link-item"
+                >
+                  <div class="contact-link-icon">
+                    <i class="fas fa-envelope"></i>
+                  </div>
+                  <span>Mail Us</span>
+                  <span class="contact-link-value">
+                    support@office.zonixtec.com
+                  </span>
+                </a>
+
+                <a
+                  href="https://www.linkedin.com/company/zonixtec-it-services-private-limited/"
+                  class="contact-link-item"
+                  aria-label="LinkedIn"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <div class="contact-link-icon">
+                    <i class="fab fa-linkedin-in"></i>
+                  </div>
+                  <span>LinkedIn</span>
+                  <span class="contact-link-value">Connect</span>
+                </a>
+
+                <a
+                  href="https://www.instagram.com/zonixtec_it_services_pune?igsh=MWhpaXJ1aHU1OGJ4Zg=="
+                  class="contact-link-item"
+                  aria-label="Instagram"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <div class="contact-link-icon">
+                    <i class="fab fa-instagram"></i>
+                  </div>
+                  <span>Instagram</span>
+                  <span class="contact-link-value">Follow</span>
+                </a>
+              </div>
+            </div>
+
+            <div class="contact-card">
+              <h3>Business Hours</h3>
+              <div class="info-item">
+                <div class="info-icon">
+                  <i class="fas fa-clock"></i>
+                </div>
+                <div class="info-content">
+                  <h4>Working Days</h4>
+
+                  <p>Monday - Friday: 10:00 AM - 6:00 PM</p>
+                  <p>1st and 3rd saturday: 10:00 AM - 6:00 PM</p>
+                </div>
+              </div>
+
+              <div class="info-item">
+                <div class="info-icon">
+                  <i class="fas fa-headset"></i>
+                </div>
+                <div class="info-content">
+                  <h4>Support Availability</h4>
+                  <p>Technical Support: Available during business hours</p>
+                  <p>Extended Support: Can be arranged based on requirements</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-form">
+            <div class="contact-card">
+              <h3
+                style="
+                  margin-bottom: 30px;
+                  padding-bottom: 15px;
+                  border-bottom: 2px solid rgba(100, 116, 139, 0.2);
+                "
+              >
+                Do you still have any queries?
+              </h3>
+              <form
+                id="contactForm"
+                method="POST"
+                novalidate
+              >
+                <div class="form-group">
+                  <label class="form-label" for="name"
+                    >Full Name <span class="required-asterisk">*</span></label
+                  >
+                  <input
+                    type="text"
+                    id="name"
+                    name="name"
+                    class="form-control"
+                    placeholder="Enter your name"
+                    required
+                  />
+                  <small class="error" id="nameError"></small>
+                </div>
+
+                <div class="form-group">
+                  <label class="form-label" for="email"
+                    >Email Address
+                    <span class="required-asterisk">*</span></label
+                  >
+                  <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    class="form-control"
+                    placeholder="Enter your email"
+                    required
+                  />
+                  <small class="error" id="emailError"></small>
+                </div>
+
+                <div class="form-group">
+                  <label class="form-label" for="phone"
+                    >Phone Number
+                    <span class="required-asterisk">*</span></label
+                  >
+                  <input
+                    type="tel"
+                    id="phone"
+                    name="phone"
+                    class="form-control"
+                    placeholder="Enter your 10-digit phone number"
+                    required
+                    inputmode="tel"
+                    maxlength="10"
+                  />
+                  <small class="error" id="phoneError"></small>
+                </div>
+
+                <div class="form-group">
+                  <label class="form-label" for="subject"
+                    >Subject <span class="required-asterisk">*</span></label
+                  >
+                  <input
+                    type="text"
+                    id="subject"
+                    name="subject"
+                    class="form-control"
+                    placeholder="What is this regarding?"
+                    required
+                  />
+                  <small class="error" id="subjectError"></small>
+                </div>
+
+                <div class="form-group">
+                  <label class="form-label" for="message"
+                    >Your Message
+                    <span class="required-asterisk">*</span></label
+                  >
+                  <textarea
+                    id="message"
+                    name="message"
+                    class="form-control"
+                    placeholder="How can we help you?"
+                    required
+                    style="font-family: inherit"
+                  ></textarea>
+                  <small class="error" id="messageError"></small>
+                </div>
+
+                <button type="submit" class="submit-btn">Send Message</button>
+              </form>
+            </div>
+          </div>
+        </div>
+
+        <!-- FAQ Section - Full Width -->
+        <div class="faq-full-section">
+          <div class="contact-card">
+            <h3>Frequently Asked Questions</h3>
+            <div class="faq-section">
+              <div class="faq-item">
+                <div class="faq-question">
+                  <h4>Why should I choose Zonixtec?</h4>
+                  <i class="fas fa-chevron-down faq-icon"></i>
+                </div>
+                <div class="faq-answer">
+                  <p>
+                    Zonixtec is more than just a technology solutions provider –
+                    we're a trusted Digital Transformation Partner committed to
+                    driving innovation and Business growth. We deliver custom AI
+                    solutions, Scalable software development, and Result-driven
+                    digital strategies with proven expertise and a strong
+                    technical team. We ensure every project creates measurable
+                    business impact and long-term value.
+                  </p>
+                </div>
+              </div>
+
+              <div class="faq-item">
+                <div class="faq-question">
+                  <h4>What makes Zonixtec's AI solutions different?</h4>
+                  <i class="fas fa-chevron-down faq-icon"></i>
+                </div>
+                <div class="faq-answer">
+                  <p>
+                    We focus on delivering customized, ROI-driven AI solutions
+                    that align with your business goals—rather than generic,
+                    one-size-fits-all tools.
+                  </p>
+                </div>
+              </div>
+
+              <div class="faq-item">
+                <div class="faq-question">
+                  <h4>How do I know if my business is ready for AI?</h4>
+                  <i class="fas fa-chevron-down faq-icon"></i>
+                </div>
+                <div class="faq-answer">
+                  <p>
+                    We offer an AI Maturity assessment to evaluate your current
+                    systems, data, and processes, and then create a roadmap for
+                    integration.
+                  </p>
+                </div>
+              </div>
+
+              <div class="faq-item">
+                <div class="faq-question">
+                  <h4>How can I initiate a partnership with Zonixtec?</h4>
+                  <i class="fas fa-chevron-down faq-icon"></i>
+                </div>
+                <div class="faq-answer">
+                  <p>
+                    Simply reach out through our Contact page or schedule a call
+                    with our team. We'll discuss your goals and explore the
+                    right collaboration model.
+                  </p>
+                </div>
+              </div>
+
+              <div class="faq-item">
+                <div class="faq-question">
+                  <h4>Do you provide post-deployment support?</h4>
+                  <i class="fas fa-chevron-down faq-icon"></i>
+                </div>
+                <div class="faq-answer">
+                  <p>
+                    Yes, we offer ongoing monitoring, maintenance, and
+                    optimization to ensure long-term success.
+                  </p>
+                </div>
+              </div>
+
+              <div class="faq-item">
+                <div class="faq-question">
+                  <h4>How secure is my business data with Zonixtec?</h4>
+                  <i class="fas fa-chevron-down faq-icon"></i>
+                </div>
+                <div class="faq-answer">
+                  <p>
+                    Data Security is a Top Priority. We follow Industry-standard
+                    encryption, compliance, and governance protocols to ensure
+                    your information is safe.
+                  </p>
+                </div>
+              </div>
+
+              <div class="faq-item">
+                <div class="faq-question">
+                  <h4>What are your Business hours?</h4>
+                  <i class="fas fa-chevron-down faq-icon"></i>
+                </div>
+                <div class="faq-answer">
+                  <p>
+                    We're available to serve you from Monday to Friday, 10:00 AM
+                    – 6:00 PM (IST) And   1st and 3rd saturday: 10:00 AM - 6:00 PM For urgent support, you can always drop us
+                    an email—we'll get back to you as soon as possible.
+                  
+                  </p>
+                </div>
+              </div>
+
+              <div class="faq-item">
+                <div class="faq-question">
+                  <h4>How can I get in touch with your team?</h4>
+                  <i class="fas fa-chevron-down faq-icon"></i>
+                </div>
+                <div class="faq-answer">
+                  <p>
+                    It's too simple - You can easily reach us through Phone,
+                    email, or social media (LinkedIn & Instagram). For quick
+                    queries, simply fill out the contact form and our team will
+                    respond within 24–48 hours.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Map Section -->
+    <section class="section-padding">
+      <div class="container">
+        <h2 class="section-title">Visit Our Office</h2>
+        <div class="map-section">
+          <div class="map-container">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3782.401332749888!2d73.77138097393669!3d18.555936668095473!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bc2bf75fdccb443%3A0x95033d622663a25!2sZonixtec%20IT%20Services%20Pvt%20Ltd!5e0!3m2!1sen!2sin!4v1750761310434!5m2!1sen!2sin"
+              width="600"
+              height="450"
+              style="border: 0"
+              allowfullscreen=""
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+            ></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer Section -->
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-container">
+          <!-- Solutions Section with Dropdowns -->
+          <div class="footer-col">
+            <h3>Solutions</h3>
+            <div class="footer-links">
+              <!-- AI Services Dropdown -->
+              <div class="footer-dropdown">
+                <div class="footer-dropdown-header">
+                  <a href="../AIServices/AIServices.html"
+                    ><i class="fas fa-chevron-right"></i> AI Services</a
+                  >
+                  <span class="dropdown-toggle"
+                    ><i class="fas fa-chevron-down"></i
+                  ></span>
+                </div>
+                <div class="footer-dropdown-content">
+                  <a href="../AIStrategy/AIStrategy.html"
+                    ><i class="fas fa-chevron-right"></i> AI Strategy &
+                    Consulting</a
+                  >
+                  <a href="../MachineLearning/MachineLearning.html"
+                    ><i class="fas fa-chevron-right"></i> Machine Learning</a
+                  >
+                  <a href="../NLP/NLP.html"
+                    ><i class="fas fa-chevron-right"></i> Natural Language
+                    Processing</a
+                  >
+                  <a href="../ComputerVision/ComputerVision.html"
+                    ><i class="fas fa-chevron-right"></i> Computer Vision</a
+                  >
+                  <a href="../PredictiveAnalytics/PredictiveAnalytics.html"
+                    ><i class="fas fa-chevron-right"></i> Predictive
+                    Analytics</a
+                  >
+                  <a href="../ProcessAutomation/ProcessAutomation.html"
+                    ><i class="fas fa-chevron-right"></i> Process Automation</a
+                  >
+                </div>
+              </div>
+
+              <!-- Core Development Dropdown -->
+              <div class="footer-dropdown">
+                <div class="footer-dropdown-header">
+                  <span
+                    ><i class="fas fa-chevron-right"></i> Core Development</span
+                  >
+                  <span class="dropdown-toggle"
+                    ><i class="fas fa-chevron-down"></i
+                  ></span>
+                </div>
+                <div class="footer-dropdown-content">
+                  <a href="../CustomSoftware/CustomSoftware.html"
+                    ><i class="fas fa-chevron-right"></i> Custom Software
+                    Development</a
+                  >
+                  <a href="../MobileDevelopment/MobileDevelopment.html"
+                    ><i class="fas fa-chevron-right"></i> Mobile App
+                    Development</a
+                  >
+                  <a href="../CloudSolutions/CloudSolutions.html"
+                    ><i class="fas fa-chevron-right"></i> Cloud Solutions</a
+                  >
+                </div>
+              </div>
+
+              <!-- Design & Experience Dropdown -->
+              <div class="footer-dropdown">
+                <div class="footer-dropdown-header">
+                  <span
+                    ><i class="fas fa-chevron-right"></i> Design &
+                    Experience</span
+                  >
+                  <span class="dropdown-toggle"
+                    ><i class="fas fa-chevron-down"></i
+                  ></span>
+                </div>
+                <div class="footer-dropdown-content">
+                  <a href="../UIUX/ui.html"
+                    ><i class="fas fa-chevron-right"></i> UI/UX Design</a
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Insights Section -->
+          <div class="footer-col">
+            <h3>Insights</h3>
+            <div class="footer-links">
+              <a href="../CaseStudies/CaseStudies.html"
+                ><i class="fas fa-chevron-right"></i> Case Studies</a
+              >
+              <a href="../Blogs/Blogs.html"
+                ><i class="fas fa-chevron-right"></i> Blogs</a
+              >
+              <a href="../CEODesk/CEODesk.html"
+                ><i class="fas fa-chevron-right"></i> From CEO's Desk</a
+              >
+              <a href="../FAQs/FAQs.html"
+                ><i class="fas fa-chevron-right"></i> FAQs</a
+              >
+              <a href="../Guides/Guides.html"
+                ><i class="fas fa-chevron-right"></i> Guides</a
+              >
+              <a href="../HowTos/HowTos.html"
+                ><i class="fas fa-chevron-right"></i> How-tos</a
+              >
+            </div>
+          </div>
+
+          <!-- Company Section -->
+          <div class="footer-col">
+            <h3>Company</h3>
+            <div class="footer-links">
+              <a href="../About/aboutus.html"
+                ><i class="fas fa-chevron-right"></i> About Us</a
+              >
+              <a href="../About/aboutus.html#story"
+                ><i class="fas fa-chevron-right"></i> Our Story</a
+              >
+              <a href="../About/aboutus.html#mission"
+                ><i class="fas fa-chevron-right"></i> Mission & Vision</a
+              >
+              <a href="../About/aboutus.html#journey"
+                ><i class="fas fa-chevron-right"></i> Our Journey</a
+              >
+              <a href="../About/aboutus.html#values"
+                ><i class="fas fa-chevron-right"></i> Core Values</a
+              >
+              <a href="../Leadership/Leadership.html"
+                ><i class="fas fa-chevron-right"></i> Leadership</a
+              >
+            </div>
+          </div>
+
+          <!-- Quick Links Section -->
+          <div class="footer-col">
+            <h3>Quick Links</h3>
+            <div class="footer-links">
+              <a href="../Home/home.html"
+                ><i class="fas fa-chevron-right"></i> Home</a
+              >
+              <a href="../Testimonials/Testimonials.html"
+                ><i class="fas fa-chevron-right"></i> Testimonials</a
+              >
+              <a href="../Career/Career.html"
+                ><i class="fas fa-chevron-right"></i> Careers</a
+              >
+              <a href="../Contact/contact.html"
+                ><i class="fas fa-chevron-right"></i> Contact Us</a
+              >
+            </div>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>
+            &copy;  2024-2026 Zonixtec IT Services Pvt Ltd. All Rights Reserved.
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      // Footer dropdown functionality
+      document.querySelectorAll(".footer-dropdown-header").forEach((header) => {
+        header.addEventListener("click", () => {
+          const parent = header.parentElement;
+          parent.classList.toggle("open");
+        });
+      });
+
+      // FAQ functionality
+      document.querySelectorAll(".faq-question").forEach((question) => {
+        question.addEventListener("click", () => {
+          const faqItem = question.parentElement;
+
+          // Close other FAQs
+          document.querySelectorAll(".faq-item").forEach((item) => {
+            if (item !== faqItem && item.classList.contains("active")) {
+              item.classList.remove("active");
+            }
+          });
+
+          // Toggle current FAQ
+          faqItem.classList.toggle("active");
+        });
+      });
+
+      // Real-time Form Validation
+      document.addEventListener("DOMContentLoaded", function () {
+        const form = document.getElementById("contactForm");
+        if (!form) return; // Exit if form doesn't exist
+
+        const nameInput = document.getElementById("name");
+        const emailInput = document.getElementById("email");
+        const phoneInput = document.getElementById("phone");
+        const subjectInput = document.getElementById("subject");
+        const messageInput = document.getElementById("message");
+
+        const nameError = document.getElementById("nameError");
+        const emailError = document.getElementById("emailError");
+        const phoneError = document.getElementById("phoneError");
+        const subjectError = document.getElementById("subjectError");
+        const messageError = document.getElementById("messageError");
+
+        // Validation state tracking
+        const validationState = {
+          name: false,
+          email: false,
+          phone: false,
+          subject: false,
+          message: false,
+        };
+
+        // Validation Functions
+        function validateName(value) {
+          const trimmed = value.trim();
+          if (trimmed.length === 0) {
+            return { valid: false, message: "Full name is required." };
+          }
+          if (!/^[A-Za-z\s]+$/.test(trimmed)) {
+            return {
+              valid: false,
+              message: "Full name should contain only letters and spaces.",
+            };
+          }
+          if (trimmed.length < 2) {
+            return {
+              valid: false,
+              message: "Full name must be at least 2 characters.",
+            };
+          }
+          if (trimmed.length > 50) {
+            return {
+              valid: false,
+              message: "Full name must not exceed 50 characters.",
+            };
+          }
+          return { valid: true, message: "" };
+        }
+
+        function validateEmail(value) {
+          const trimmed = value.trim();
+          if (trimmed.length === 0) {
+            return { valid: false, message: "Email is required." };
+          }
+          // Enhanced email regex that validates proper TLD (com, org, net, edu, gov, io, in, etc.)
+          const emailRegex = /^[a-zA-Z0-9._-]+@[a-zA-Z0-9.-]+\.(com|org|net|edu|gov|mil|int|biz|info|name|museum|coop|aero|jobs|travel|io|co|uk|us)$/i;
+          if (!emailRegex.test(trimmed)) {
+            return {
+              valid: false,
+              message: "Please enter a valid email address.",
+            };
+          }
+          return { valid: true, message: "" };
+        }
+
+        function validatePhone(value) {
+          const trimmed = value.trim();
+          if (trimmed.length === 0) {
+            return { valid: false, message: "Phone number is required." };
+          }
+          // Remove any non-digit characters
+          const digitsOnly = trimmed.replace(/\D/g, "");
+          if (digitsOnly.length !== 10) {
+            return {
+              valid: false,
+              message:
+                "Enter a valid 10-digit Indian phone number starting with 6–9.",
+            };
+          }
+          if (!/^[6-9]/.test(digitsOnly)) {
+            return {
+              valid: false,
+              message:
+                "Enter a valid 10-digit Indian phone number starting with 6–9.",
+            };
+          }
+          return { valid: true, message: "" };
+        }
+
+        function validateSubject(value) {
+          const trimmed = value.trim();
+          if (trimmed.length === 0) {
+            return { valid: false, message: "Subject is required." };
+          }
+          if (trimmed.length < 2) {
+            return {
+              valid: false,
+              message: "Subject must be at least 2 characters.",
+            };
+          }
+          return { valid: true, message: "" };
+        }
+
+        function validateMessage(value) {
+          const trimmed = value.trim();
+          if (trimmed.length === 0) {
+            return { valid: false, message: "Message is required." };
+          }
+          if (trimmed.length < 10) {
+            return {
+              valid: false,
+              message: "Message must be at least 10 characters.",
+            };
+          }
+          return { valid: true, message: "" };
+        }
+
+        // Update UI based on validation result
+        function updateFieldValidation(
+          input,
+          errorElement,
+          isValid,
+          errorMessage
+        ) {
+          if (isValid) {
+            input.classList.remove("error");
+            input.classList.add("valid");
+            errorElement.textContent = "";
+          } else {
+            input.classList.remove("valid");
+            input.classList.add("error");
+            errorElement.textContent = errorMessage;
+          }
+        }
+
+        // Real-time validation handlers
+        function handleNameValidation() {
+          const result = validateName(nameInput.value);
+          validationState.name = result.valid;
+          updateFieldValidation(
+            nameInput,
+            nameError,
+            result.valid,
+            result.message
+          );
+        }
+
+        function handleEmailValidation() {
+          const result = validateEmail(emailInput.value);
+          validationState.email = result.valid;
+          updateFieldValidation(
+            emailInput,
+            emailError,
+            result.valid,
+            result.message
+          );
+        }
+
+        function handlePhoneValidation() {
+          // Only allow digits
+          phoneInput.value = phoneInput.value.replace(/\D/g, "");
+          const result = validatePhone(phoneInput.value);
+          validationState.phone = result.valid;
+          updateFieldValidation(
+            phoneInput,
+            phoneError,
+            result.valid,
+            result.message
+          );
+        }
+
+        function handleSubjectValidation() {
+          const result = validateSubject(subjectInput.value);
+          validationState.subject = result.valid;
+          updateFieldValidation(
+            subjectInput,
+            subjectError,
+            result.valid,
+            result.message
+          );
+        }
+
+        function handleMessageValidation() {
+          const result = validateMessage(messageInput.value);
+          validationState.message = result.valid;
+          updateFieldValidation(
+            messageInput,
+            messageError,
+            result.valid,
+            result.message
+          );
+        }
+
+        // Check if all fields are valid
+        function isFormValid() {
+          return Object.values(validationState).every(
+            (valid) => valid === true
+          );
+        }
+
+        // Attach event listeners for real-time validation
+        nameInput.addEventListener("input", handleNameValidation);
+        nameInput.addEventListener("keyup", handleNameValidation);
+        nameInput.addEventListener("blur", handleNameValidation);
+
+        emailInput.addEventListener("input", handleEmailValidation);
+        emailInput.addEventListener("keyup", handleEmailValidation);
+        emailInput.addEventListener("blur", handleEmailValidation);
+
+        phoneInput.addEventListener("input", handlePhoneValidation);
+        phoneInput.addEventListener("keyup", handlePhoneValidation);
+        phoneInput.addEventListener("blur", handlePhoneValidation);
+
+        subjectInput.addEventListener("input", handleSubjectValidation);
+        subjectInput.addEventListener("keyup", handleSubjectValidation);
+        subjectInput.addEventListener("blur", handleSubjectValidation);
+
+        messageInput.addEventListener("input", handleMessageValidation);
+        messageInput.addEventListener("keyup", handleMessageValidation);
+        messageInput.addEventListener("blur", handleMessageValidation);
+
+        // Form submission validation
+        form.addEventListener("submit", function (e) {
+          e.preventDefault();
+          
+          // Validate all fields on submit
+          handleNameValidation();
+          handleEmailValidation();
+          handlePhoneValidation();
+          handleSubjectValidation();
+          handleMessageValidation();
+
+          if (!isFormValid()) {
+            // Focus on first invalid field
+            if (!validationState.name) {
+              nameInput.focus();
+            } else if (!validationState.email) {
+              emailInput.focus();
+            } else if (!validationState.phone) {
+              phoneInput.focus();
+            } else if (!validationState.subject) {
+              subjectInput.focus();
+            } else if (!validationState.message) {
+              messageInput.focus();
+            }
+            return false;
+          }
+          
+          // If form is valid, show success modal
+          document.getElementById('successModal').style.display = 'flex';
+          
+          // Reset form
+          form.reset();
+          
+          // Reset validation states
+          Object.keys(validationState).forEach(key => {
+            validationState[key] = true;
+          });
+          
+          // Clear all error messages
+          document.querySelectorAll('.error').forEach(error => {
+            error.textContent = '';
+          });
+        });
+      });
+      
+      // Close success modal function
+      function closeSuccessModal() {
+        document.getElementById('successModal').style.display = 'none';
+      }
+      
+      // Close modal when clicking outside
+      document.addEventListener('click', function(e) {
+        const modal = document.getElementById('successModal');
+        if (e.target === modal) {
+          closeSuccessModal();
+        }
+      });
+
+      // Fix layout stability and prevent alignment issues on page load
+      document.addEventListener("DOMContentLoaded", function () {
+        // Add loaded class to body to fade in content
+        setTimeout(() => {
+          document.body.classList.add("loaded");
+        }, 100);
+
+        // Force layout recalculation to prevent alignment issues
+        const sections = document.querySelectorAll(
+          ".contact-section, .footer-container"
+        );
+        sections.forEach((section) => {
+          section.style.display = "none";
+          section.offsetHeight; // Force reflow
+          section.style.display = "";
+        });
+      });
+
+      // Viewport height fix for mobile
+      function setVh() {
+        let vh = window.innerHeight * 0.01;
+        document.documentElement.style.setProperty("--vh", `${vh}px`);
+      }
+
+      setVh();
+      window.addEventListener("resize", setVh);
+      window.addEventListener("orientationchange", () => {
+        setTimeout(setVh, 100);
+      });
+    </script>
+
+    <script src="Customscroll.js"></script>
+
+    <!-- Chatbot -->
+    <link rel="stylesheet" href="../CSS/chatbot.css" />
+    <script src="../script/chatbot.js"></script>
+
+    <!-- Booking Modal -->
+    <!--open booking 30 min call modal -->
+
+    <div id="bookingModal" class="booking-modal">
+      <div class="booking-modal-content">
+        <!-- CLOSE BUTTON -->
+        <span class="booking-modal-close" onclick="closeBookingModal()"
+          >&times;</span
+        >
+
+        <!-- STEP PROGRESS -->
+        <div class="booking-progress-indicator">
+          <div
+            class="booking-progress-step booking-active"
+            id="progress1"
+            data-step="1"
+          ></div>
+          <div class="booking-progress-line" id="line1"></div>
+          <div class="booking-progress-step" id="progress2" data-step="2"></div>
+          <div class="booking-progress-line" id="line2"></div>
+          <div class="booking-progress-step" id="progress3" data-step="3"></div>
+          <div class="booking-progress-line" id="line3"></div>
+          <div class="booking-progress-step" id="progress4" data-step="4"></div>
+        </div>
+
+        <!-- STEP 1 -->
+        <div class="booking-modal-step booking-active" id="step1">
+          <div class="booking-step-header">
+            <div class="booking-step-number">1</div>
+            <h2 class="booking-step-title">
+              Zonixtec — 30-Minute Discovery Call
+            </h2>
+          </div>
+
+          <div class="booking-discovery-subtitle">
+            Duration: 30 Minutes | Mode: Web Conference
+          </div>
+
+          <div class="booking-session-overview">
+            <h4 class="booking-session-title">
+              In this quick session, we'll cover:
+            </h4>
+            <div class="booking-session-items-grid">
+              <div class="booking-session-item">
+                <i class="fas fa-check-circle"></i>
+                <span>Introduction & Requirement Understanding</span>
+              </div>
+              <div class="booking-session-item">
+                <i class="fas fa-check-circle"></i>
+                <span>Relevant Use Case Demo</span>
+              </div>
+              <div class="booking-session-item">
+                <i class="fas fa-check-circle"></i>
+                <span>Technology Solutions & Offerings</span>
+              </div>
+              <div class="booking-session-item">
+                <i class="fas fa-check-circle"></i>
+                <span>Project Roadmap & Next Steps</span>
+              </div>
+            </div>
+
+            <div class="booking-discovery-goal">
+              <strong>Goal:</strong>
+              <p>
+                Understand your needs and explore how Zonixtec can deliver the
+                right tech solutions for your project.
+              </p>
+            </div>
+          </div>
+
+          <div class="booking-step-navigation">
+            <div></div>
+            <button class="booking-btn-primary" onclick="nextStep(1)">
+              Next: Select Date <i class="fas fa-arrow-right"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- STEP 2 -->
+        <div class="booking-modal-step" id="step2">
+          <div class="booking-step-header">
+            <div class="booking-step-number">2</div>
+            <h2 class="booking-step-title">Select Your Preferred Date</h2>
+          </div>
+
+          <input
+            type="text"
+            id="dateInput"
+            class="booking-calendar-input"
+            placeholder="Pick a date"
+            readonly
+          />
+
+          <div class="booking-step-navigation">
+            <button class="booking-btn-secondary" onclick="previousStep(2)">
+              <i class="fas fa-arrow-left"></i> Back
+            </button>
+            <button
+              class="booking-btn-primary"
+              id="dateNextBtn"
+              onclick="nextStep(2)"
+              disabled
+            >
+              Next: Select Time <i class="fas fa-arrow-right"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- STEP 3 -->
+        <div class="booking-modal-step" id="step3">
+          <div class="booking-step-header">
+            <div class="booking-step-number">3</div>
+            <h2 class="booking-step-title">Choose Your Time Slot</h2>
+          </div>
+
+          <div class="booking-time-slots">
+            <div class="booking-time-slot" data-time="10:30">10:30 AM</div>
+            <div class="booking-time-slot" data-time="11:00">11:00 AM</div>
+            <div class="booking-time-slot" data-time="11:30">11:30 AM</div>
+            <div class="booking-time-slot" data-time="12:00">12:00 PM</div>
+            <div class="booking-time-slot" data-time="12:30">12:30 PM</div>
+            <div class="booking-time-slot" data-time="13:00">1:00 PM</div>
+            <div class="booking-time-slot" data-time="13:30">1:30 PM</div>
+            <div class="booking-time-slot" data-time="14:00">2:00 PM</div>
+            <div class="booking-time-slot" data-time="14:30">2:30 PM</div>
+            <div class="booking-time-slot" data-time="15:00">3:00 PM</div>
+            <div class="booking-time-slot" data-time="15:30">3:30 PM</div>
+            <div class="booking-time-slot" data-time="16:00">4:00 PM</div>
+            <div class="booking-time-slot" data-time="16:30">4:30 PM</div>
+            <div class="booking-time-slot" data-time="17:00">5:00 PM</div>
+          </div>
+
+          <div class="booking-step-navigation">
+            <button class="booking-btn-secondary" onclick="previousStep(3)">
+              <i class="fas fa-arrow-left"></i> Back
+            </button>
+            <button
+              class="booking-btn-primary"
+              id="timeNextBtn"
+              onclick="nextStep(3)"
+              disabled
+            >
+              Next: Your Info <i class="fas fa-arrow-right"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- STEP 4 -->
+        <div class="booking-modal-step" id="step4">
+          <div class="booking-step-header">
+            <div class="booking-step-number">4</div>
+            <h2 class="booking-step-title">Your Information</h2>
+          </div>
+
+          <form class="booking-modal-form" id="bookingFormPage">
+            <div class="form-group-row">
+              <label for="bookingName">Full Name</label>
+              <input
+                type="text"
+                id="bookingName"
+                placeholder="Enter your full name"
+                required
+              />
+            </div>
+            <span class="error-text" id="nameError"></span>
+
+            <div class="form-group-row">
+              <label for="bookingEmail">Email</label>
+              <input
+                type="email"
+                id="bookingEmail"
+                placeholder="Enter your email"
+                required
+              />
+            </div>
+            <span class="error-text" id="emailError"></span>
+
+            <div class="form-group-row">
+              <label for="bookingPhone">Phone</label>
+              <input
+                type="tel"
+                id="bookingPhone"
+                placeholder="Enter your phone number"
+                required
+              />
+            </div>
+            <span class="error-text" id="phoneError"></span>
+
+            <div class="form-group-row">
+              <label for="bookingCompany">Company</label>
+              <input
+                type="text"
+                id="bookingCompany"
+                placeholder="Company (optional)"
+              />
+            </div>
+
+            <div class="form-group-row">
+              <label for="bookingMessage">Message</label>
+              <textarea
+                id="bookingMessage"
+                placeholder="Describe what services you need..."
+              ></textarea>
+            </div>
+            <span class="error-text" id="messageError"></span>
+
+            <div class="booking-step-navigation">
+              <button
+                type="button"
+                class="booking-btn-secondary"
+                onclick="previousStep(4)"
+              >
+                <i class="fas fa-arrow-left"></i> Back
+              </button>
+
+              <button type="submit" class="booking-btn-primary">
+                <i class="fas fa-calendar-check"></i> Book My Free Consultation
+              </button>
+            </div>
+          </form>
+        </div>
+
+        <!-- SUCCESS -->
+        <div id="bookingSuccessPage" class="booking-success-message">
+          <i class="fas fa-check-circle"></i>
+          <h3>Your Call is Booked!</h3>
+          <p>Our team will contact you shortly. Thank you!</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Success Popup Modal -->
+    <div id="successModal" class="success-modal" style="display: none;">
+      <div class="success-modal-content">
+        <div class="success-icon">
+          <i class="fas fa-check-circle"></i>
+        </div>
+        <h2>Thank You!</h2>
+        <p>Your message has been received successfully.</p>
+        <p class="success-subtext">We'll get back to you within 24 hours.</p>
+        <button class="success-btn" onclick="closeSuccessModal()">Close</button>
+      </div>
+    </div>
+
+    <!-- Booking Modal Script -->
+    <script src="../script/booking-modal.js"></script>
+    <script src="../script/navbar.js"></script>
+    <script src="../script/30min-booking.js"></script>
+    <script src="../script/allabout.js"></script>
+  </body>
+</html>
