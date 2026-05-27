@@ -1211,14 +1211,7 @@ nav {
   }
 }
 /* iPad Pro (1024px) Fix for Footer Overflow */
-@media (max-width: 1190px) {
-  .footer-container {
-    grid-template-columns: repeat(2, 1fr); /* 2 columns instead of 4 */
-    gap: 40px; /* smaller gap */
-    padding-left: 20px;
-    padding-right: 20px;
-  }
-}
+
 
 .quote-icon {
   font-size: 1.5rem;
@@ -1229,3 +1222,356 @@ nav {
   opacity: 0.9;
   transform: rotate(180deg);
 }
+
+/* ========================================
+   CASE STUDIES LISTING PAGE
+======================================== */
+
+/* Back bar */
+.cs-back-bar {
+  padding-top: 150px;
+  padding-bottom: 14px;
+}
+
+/* When case-hero follows a back-bar, reduce its own top padding */
+.cs-back-bar + .case-hero {
+  padding-top: 16px;
+}
+
+.cs-back-link {
+  color: var(--secondary);
+  text-decoration: none;
+  font-size: 0.95rem;
+  font-weight: 500;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  transition: gap 0.2s ease;
+}
+
+.cs-back-link:hover {
+  gap: 14px;
+  color: #fff;
+}
+
+/* Hero override for listing page */
+.cs-listing-hero {
+  padding-top: 130px;
+  padding-bottom: 60px;
+  text-align: center;
+}
+
+.cs-listing-hero h1 {
+  font-size: 2.8rem;
+  margin-bottom: 1rem;
+}
+
+.cs-listing-hero h1 span {
+  color: var(--secondary);
+}
+
+.cs-listing-hero p {
+  font-size: 1.1rem;
+  color: var(--gray);
+  max-width: 700px;
+  margin: 0 auto 2.5rem;
+}
+
+/* Hero Stats */
+.cs-hero-stats {
+  display: flex;
+  justify-content: center;
+  gap: 48px;
+  flex-wrap: wrap;
+  margin-top: 2rem;
+}
+
+.cs-stat-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+
+.cs-stat-number {
+  font-family: "Orbitron", sans-serif;
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: var(--secondary);
+  line-height: 1;
+}
+
+.cs-stat-label {
+  font-size: 0.85rem;
+  color: var(--gray);
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+/* Grid section */
+.cs-grid-section {
+  padding: 40px 0 80px;
+}
+
+.cs-cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+  gap: 32px;
+  margin-top: 16px;
+}
+
+/* Case Study Card */
+.cs-card {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  background: rgba(10, 10, 40, 0.6);
+  border: 1px solid rgba(0, 242, 255, 0.15);
+  border-radius: 16px;
+  padding: 36px 32px 28px;
+  text-decoration: none;
+  color: var(--light);
+  transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+
+.cs-card:hover {
+  transform: translateY(-8px);
+  border-color: var(--secondary);
+  box-shadow: 0 16px 40px rgba(0, 242, 255, 0.12);
+}
+
+.cs-card-icon {
+  width: 56px;
+  height: 56px;
+  border-radius: 14px;
+  background: linear-gradient(135deg, rgba(0, 102, 255, 0.3), rgba(0, 242, 255, 0.2));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.6rem;
+  color: var(--secondary);
+  border: 1px solid rgba(0, 242, 255, 0.25);
+  margin-bottom: 4px;
+}
+
+.cs-card-tag {
+  display: inline-block;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--secondary);
+  background: rgba(0, 242, 255, 0.1);
+  border: 1px solid rgba(0, 242, 255, 0.2);
+  border-radius: 20px;
+  padding: 4px 14px;
+  width: fit-content;
+}
+
+.cs-card-title {
+  font-family: "Orbitron", sans-serif;
+  font-size: 1.15rem;
+  font-weight: 600;
+  color: var(--light);
+  line-height: 1.4;
+  margin: 0;
+}
+
+.cs-card-client,
+.cs-card-industry {
+  font-size: 0.9rem;
+  color: var(--gray);
+  margin: 0;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.cs-card-client i,
+.cs-card-industry i {
+  color: var(--secondary);
+  width: 14px;
+}
+
+.cs-card-excerpt {
+  font-size: 0.95rem;
+  color: rgba(245, 245, 245, 0.72);
+  line-height: 1.7;
+  margin: 4px 0;
+  flex: 1;
+}
+
+/* Metrics row */
+.cs-card-metrics {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-top: 8px;
+  padding-top: 16px;
+  border-top: 1px solid rgba(255, 255, 255, 0.07);
+}
+
+.cs-metric {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 2px;
+  background: rgba(0, 242, 255, 0.06);
+  border: 1px solid rgba(0, 242, 255, 0.12);
+  border-radius: 10px;
+  padding: 10px 16px;
+  flex: 1;
+  min-width: 80px;
+}
+
+.cs-metric-value {
+  font-family: "Orbitron", sans-serif;
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--secondary);
+}
+
+.cs-metric-label {
+  font-size: 0.72rem;
+  color: var(--gray);
+  line-height: 1.3;
+}
+
+/* CTA arrow at bottom of card */
+.cs-card-cta {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--secondary);
+  font-size: 0.9rem;
+  font-weight: 600;
+  margin-top: 4px;
+  transition: gap 0.2s ease;
+}
+
+.cs-card:hover .cs-card-cta {
+  gap: 14px;
+}
+
+/* CTA Banner */
+.cs-cta-banner {
+  background: linear-gradient(135deg, rgba(0, 102, 255, 0.15), rgba(0, 242, 255, 0.08));
+  border-top: 1px solid rgba(0, 242, 255, 0.15);
+  border-bottom: 1px solid rgba(0, 242, 255, 0.15);
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.cs-cta-banner h2 {
+  font-size: 2rem;
+  margin-bottom: 12px;
+  color: var(--light);
+}
+
+.cs-cta-banner p {
+  font-size: 1.05rem;
+  color: var(--gray);
+  margin-bottom: 28px;
+  font-family: "Poppins", sans-serif;
+}
+
+/* New CRM case study specific elements */
+.cs-pain-points-text .cs-painpoints-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+}
+
+.cs-pain-card {
+  background: linear-gradient(180deg, rgba(15, 43, 95, 0.8), rgba(13, 25, 52, 0.9));
+  border-radius: 14px;
+  padding: 28px 22px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.cs-pain-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 25px rgba(0, 234, 255, 0.15);
+}
+
+.cs-pain-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, rgba(0, 102, 255, 0.3), rgba(0, 242, 255, 0.2));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.2rem;
+  color: var(--secondary);
+  margin-bottom: 14px;
+}
+
+.cs-pain-card h4 {
+  font-family: "Orbitron", sans-serif;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--secondary);
+  margin-bottom: 10px;
+}
+
+.cs-pain-card p {
+  font-size: 0.9rem;
+  color: rgba(245, 245, 245, 0.75);
+  line-height: 1.6;
+}
+
+.cs-crm-icon,
+.cs-solution-icon {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Responsive for listing page */
+@media (max-width: 992px) {
+  .cs-cards-grid {
+    grid-template-columns: 1fr;
+    max-width: 560px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .cs-painpoints-grid {
+    grid-template-columns: repeat(2, 1fr) !important;
+  }
+}
+
+@media (max-width: 600px) {
+  .cs-listing-hero h1 {
+    font-size: 2rem;
+  }
+
+  .cs-hero-stats {
+    gap: 28px;
+  }
+
+  .cs-stat-number {
+    font-size: 1.8rem;
+  }
+
+  .cs-card {
+    padding: 28px 22px;
+  }
+
+  .cs-card-title {
+    font-size: 1rem;
+  }
+
+  .cs-painpoints-grid {
+    grid-template-columns: 1fr !important;
+  }
+
+  .cs-cta-banner h2 {
+    font-size: 1.5rem;
+  }
+}
+

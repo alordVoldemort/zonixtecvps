@@ -1,0 +1,611 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>What Indian Startups Get Wrong When Building a Mobile App | Zonixtec Blog</title>
+  <link rel="icon" href="/zonixtec-icon.png?v=5" type="image/png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <!-- Flatpickr for Date Picker -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flatpickr/dist/flatpickr.min.css" />
+  <script src="https://cdn.jsdelivr.net/npm/flatpickr"></script>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Orbitron:wght@400;500;600;700&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+
+  <!-- External CSS -->
+  <link rel="stylesheet" href="../CSS/navbar.css" />
+  <link rel="stylesheet" href="../CSS/mobile-menu.css" />
+  <link rel="stylesheet" href="../CSS/footer.css" />
+  <link rel="stylesheet" href="../CSS/allDropdown.css" />
+  <link rel="stylesheet" href="../CSS/30min-model.css" />
+  <link rel="stylesheet" href="../CSS/chatbot.css" />
+
+  <!-- Page Specific CSS -->
+  <link rel="stylesheet" href="Blogs.css" />
+</head>
+
+<body>
+  <header id="header">
+    <div class="container">
+      <nav>
+        <a href="../Home/home.html" class="logo">
+          <img src="../Assets/Logo.svg" alt="Zonixtec Logo" style="height: 40px; width: auto" />
+        </a>
+        <div class="nav-links">
+          <!-- ABOUT DROPDOWN TRIGGER -->
+          <a href="#" class="about-toggle">About Us</a>
+          <!-- ABOUT DROPDOWN PANEL -->
+          <div class="about-dropdown">
+            <div>
+              <h2>About Us</h2>
+            </div>
+
+            <div class="about-container">
+              <div class="about-links">
+                <div>
+                  <a href="../About/aboutus.html">About Zonixtec</a>
+                  <a href="../WhyZonixtec/WhyZonixtec.html">Why Zonixtec?</a>
+                  <a href="../OurHistory/OurHistory.html">Our Journey</a>
+                </div>
+                <div>
+                  <a href="../CEODesk/CEODesk.html">From CEO's Desk</a>
+                  <a href="../Leadership/Leadership.html">Leadership</a>
+                  <a href="../CaseStudies/CaseStudies.html">Case Study</a>
+                </div>
+              </div>
+
+              <span class="about-close">&times;</span>
+
+              <div class="about-image">
+                <img src="../Assets/ai-nuclear-energy-background-future-innovation-disruptive-technology 3.png"
+                  alt="" />
+              </div>
+            </div>
+          </div>
+
+          <div class="nav-services-dropdown">
+            <a href="../Services/Services.html" class="nav-services-toggle">Services <i
+                class="fas fa-chevron-down"></i></a>
+            <div class="nav-services-content">
+              <div class="nav-services-scroll">
+                <a href="../WebDesignDevelopment/WebDesignDevelopment.html">Web Design &amp; Development</a>
+                <a href="../WebAppDevelopment/WebAppDevelopment.html">Web App Development</a>
+                <a href="../CustomSoftware/CustomSoftware.html">Custom Software Development</a>
+                <a href="../CRMSolutions/CRMSolutions.html">Custom CRM Solutions</a>
+                <a href="../ERPSolutions/ERPSolutions.html">Custom ERP Solutions</a>
+                <a href="../BillingInvoice/BillingInvoice.html">Billing-Invoice Solutions</a>
+                <a href="../AIStrategy/AIStrategy.html">AI Strategy &amp; Consulting</a>
+                <a href="../DigitalMarketing/DigitalMarketing.html">Digital Marketing Services</a>
+                <a href="../MobileDevelopment/MobileDevelopment.html">Mobile App Development</a>
+                <a href="../UIUX/ui.html">UI/UX Design Services</a>
+                <a href="../CloudSolutions/CloudSolutions.html">Cloud Solutions</a>
+                <a href="../HRMSSolutions/HRMSSolutions.html">HRMS Solutions</a>
+              </div>
+            </div>
+          </div>
+
+          <a href="../Career/Career.html">Career</a>
+          <a href="../Contact/contact.html">Contact</a>
+          <a href="javascript:void(0);" class="cta-buttons" onclick="openBookingModal()">
+            <i class="fas fa-phone-alt"></i> Book A 30 Min Call
+          </a>
+        </div>
+
+        <button class="mobile-menu-btn" aria-label="Toggle mobile menu">
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- BLOG -->
+  <main style="padding-top: 110px; padding-bottom: 60px;">
+    <div class="container">
+      <div class="blog-article" id="blog-mobile-app-mistakes">
+        <div class="blog-header">
+          <h1>What Indian Startups Get Wrong When Building a Mobile App</h1>
+          <div class="blog-header-meta">
+            <span><i class="far fa-calendar"></i> May 25, 2026</span>
+            <span><i class="far fa-clock"></i> 8 min read</span>
+            <span><i class="far fa-user"></i> Zonixtec Research Team</span>
+          </div>
+        </div>
+
+        <div class="blog-body">
+
+          <p>
+            Over 11,000 Indian startups shut down in 2025. Not because they had bad ideas. Because technology
+            decisions made in the first three months became unfixable problems eighteen months later. In the past
+            three years alone, over 39,860 startups have folded in India, with 2025 accounting for more than 11,220
+            closures.
+          </p>
+          <p>
+            Mobile apps sit at the centre of this pattern. They are the highest-budget, most consequence-heavy
+            technical decision an early-stage Indian startup makes. And the mistakes that cause expensive failures are
+            not random. They are the same five calls, made in the same sequence, by different founders every year.
+          </p>
+          <p>Here is what those mistakes look like — and what to do instead.</p>
+
+          <h2>Mistake 1: Choosing a Platform Based on Assumption, Not Requirements</h2>
+          <p>
+            Most Indian founders arrive at this decision with a belief: native apps are of better quality, so if we
+            are serious, we build native, on both platforms.
+          </p>
+          <p>
+            What that actually means in practice: two separate codebases, two development streams, doubled QA effort,
+            and a timeline sized for one platform now stretched across two. The wrong platform choice in 2026 costs
+            40–60% in rework at scale. One well-documented case involved a team with a solid budget and an eight-month
+            dual-platform timeline. By month seven, they had shipped the iOS app and run out of budget entirely. The
+            Android version was never built. They lost half their potential market because they equated "native" with
+            "safer."
+          </p>
+          <p>
+            In 2026, Flutter has emerged as the leading cross-platform framework among Indian development teams —
+            faster rendering, stronger UI capabilities, and lower long-term maintenance effort. Cross-platform apps
+            built with Flutter or React Native cost 25–40% less than two separate native builds, and for most business
+            apps in 2026, deliver comparable performance.
+          </p>
+          <p>
+            Native development is the right answer when performance requirements are genuinely exceptional —
+            hardware-intensive gaming, complex biometric flows, deep sensor integration. For everything else, choosing
+            native dual-platform because it sounds more serious is not a technical decision. It is an expensive
+            assumption.
+          </p>
+          <div class="highlight-box">
+            <p>
+              <strong>The right question before any platform call:</strong> does this app actually need native, or does
+              it need to ship on both platforms, quickly, within budget? Those are different questions with different
+              answers.
+            </p>
+          </div>
+
+          <h2>Mistake 2: Writing a Features List Before Talking to Users</h2>
+          <p>
+            Indian startup founders arrive at development agencies with detailed specification documents. Home screen,
+            dashboard, booking flow, payment gateway, loyalty programme, admin panel, notification system — sixteen
+            screens specified before the product team has spoken to twenty real users about whether any of it solves a
+            problem worth paying for.
+          </p>
+          <p>The issue is not the detail. It is the sequence.</p>
+          <p>
+            Poor documentation creates a domino effect throughout the development lifecycle — developers waste time
+            building features that need to be rebuilt, designers create interfaces that don't align with functionality,
+            and project managers struggle to track progress against undefined goals. Add to this the cost of building
+            the wrong thing with precision: the developer hours, the rework cycles, and the runway burned validating a
+            hypothesis that a ₹50,000 prototype could have killed in week two. Startups should budget ₹4–12 lakh for
+            a cross-platform MVP — get core features live, validate with real users, then iterate.
+          </p>
+          <p>
+            Airbnb's first version had one function: list a room and book it. No messaging, no reviews, no
+            recommendations. Those came after users proved they wanted them.
+          </p>
+          <div class="highlight-box">
+            <p>
+              An MVP is not a cheaper version of your full product. It is the smallest version that lets you learn the
+              most important thing you do not yet know. Every feature on your list should be evaluated against that
+              definition before a development contract is signed.
+            </p>
+          </div>
+
+          <h2>Mistake 3: Selecting a Vendor on Price, Not Process</h2>
+          <p>
+            The standard vendor selection process in India: send a brief to five agencies, collect five quotes, choose
+            the one that fits the budget. What this measures is an agency's ability to write a competitive proposal
+            quickly. It does not measure discovery quality, scope management discipline, communication under pressure,
+            or willingness to challenge a flawed brief.
+          </p>
+          <p>
+            Those unmeasured qualities are exactly what determine whether the project ends with working software or
+            with a half-built product, a four-month delay, and a disagreement about who is responsible for what.
+          </p>
+          <p>The red flags are visible before a contract is signed:</p>
+          <ul>
+            <li>A fixed price against a vague brief means the agency skipped discovery and accepted your risk. They will transfer it back through change requests once the build starts.</li>
+            <li>A full-featured app promised in eight weeks is a timeline compressed to win the deal. Rushed development creates technical debt that costs 2–3× the original savings to fix.</li>
+          </ul>
+          <p>
+            The partner worth hiring is the one who asks the question that reveals what you have not thought through —
+            before you have paid for the answer.
+          </p>
+          <div class="highlight-box">
+            <p>
+              A proper discovery phase — user research, wireframing, high-fidelity prototyping — typically consumes
+              10–15% of the total project budget. A well-designed prototype is not just about aesthetics; it identifies
+              logical flaws before they become expensive coding errors.
+            </p>
+          </div>
+
+          <h2>Mistake 4: Launching Without Instrumentation</h2>
+          <p>
+            Most Indian startup apps go live with a payment gateway, push notifications, and almost no event-level
+            tracking of what users actually do once they are inside the product. Downloads get counted. App store
+            ratings get monitored. But the specific moments where users drop off, the features they return to, the
+            flows that convert — that data does not exist, because no one defined what to measure before launch.
+          </p>
+          <p>
+            Without instrumentation, every product decision after go-live is instinct dressed up as experience.
+            Founders are confident. They are also working with significantly less information than they believe.
+          </p>
+          <p>
+            The fix is neither complicated nor expensive. GA4 alongside a session recording tool. Five events are
+            defined and tracked from week one: signup completion, first core action, return visit, payment initiation,
+            and support contact. There is no excuse for operating a startup without analytics in 2026 — it takes 30
+            minutes to set up, costs nothing at early volumes, and you cannot improve what you cannot measure.
+          </p>
+          <div class="highlight-box">
+            <p>
+              The Indian startups that iterate fastest are not smarter than the ones that fail. They are more
+              instrumented.
+            </p>
+          </div>
+
+          <h2>Mistake 5: Treating the Launch as the End of the Project</h2>
+          <p>
+            App store guidelines update. Operating systems change on schedules you do not control. Payment
+            certifications expire. APIs deprecate. Security vulnerabilities get patched. A live mobile app requires
+            continuous maintenance — not because something went wrong, but because it is a live product operating
+            inside a constantly changing environment.
+          </p>
+          <p>
+            Most Indian startups post-launch have no maintenance arrangement in place. The development agency has
+            moved on. The developer who knew the codebase has left. Documentation does not exist. A new team is now
+            charging day rates to reverse-engineer what was built, at two to three times what maintaining it would
+            have cost.
+          </p>
+          <div class="highlight-box">
+            <p>
+              Budget 15–20% of the initial development cost annually for maintenance — this covers updates, bug fixes,
+              server costs, API subscriptions, and performance improvements to keep the app stable. For a ₹12 lakh app,
+              that is roughly ₹15,000–20,000 per month. That is not an optional line item. It is the cost of keeping
+              your investment alive.
+            </p>
+          </div>
+
+          <h2>The Underlying Pattern</h2>
+          <p>
+            Every mistake on this list has the same root cause: the app was treated as a deliverable rather than the
+            start of a product lifecycle. Platform choice was made once and considered permanent. The scope was handed
+            over and assumed complete. The vendor was managed at arm's length. The launch was the finish line.
+          </p>
+          <p>
+            The Indian startups that ship well, retain users, and raise follow-on funding treat the app differently.
+            The platform is chosen based on requirements, not reputation. The scope is a hypothesis validated against
+            real users before the build begins. The development partner is accountable for outcomes, not outputs. The
+            launch is the first data point in a continuous loop of learning and improvement.
+          </p>
+          <p>
+            That shift — from treating the app as a project to treating it as a product — is the one thing that no
+            specification document can install. But it is the thing that separates the 30% which make it from the 70%
+            that don't.
+          </p>
+
+          <div class="highlight-box">
+            <h3>Not sure if your business needs a mobile app, an MVP, or a smarter platform-first approach?</h3>
+            <p>
+              Book a mobile app strategy session with Zonixtec, and we'll give you an honest recommendation — whether
+              that's custom app development, starting with an MVP, or choosing the right technology stack for scale.
+            </p>
+            <p>
+              Get expert guidance on platform selection, feature prioritisation, and realistic development costs before
+              you invest. No obligation.
+            </p>
+            <a href="../MobileDevelopment/MobileDevelopment.html"
+              style="display:inline-block; margin-top:12px; padding:12px 28px; background:linear-gradient(135deg,#6c63ff,#3ecfcf); color:#fff; border-radius:8px; font-weight:600; text-decoration:none;">
+              Book your strategy session &rarr;
+            </a>
+            <p style="margin-top:16px;">
+              <strong>Call us:</strong> +91 92096 70926<br />
+              <strong>Address:</strong> Zonixtec IT Services Pvt Ltd, 2nd Floor, Vasukamal Express, Rohan Sehar Ln,
+              Pan Card Club Rd, behind Beverly Hills Society, Samarth Colony, Baner 411069, Pune, Maharashtra, India
+            </p>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </main>
+  <!-- BLOG END -->
+
+  <footer class="footer" style="padding-top: 0px">
+    <div class="container">
+      <div class="footer-container">
+        <!-- Solutions Section with Dropdowns -->
+        <div class="footer-col">
+          <h3>Solutions</h3>
+          <div class="footer-links">
+            <!-- AI Services Dropdown -->
+            <div class="footer-dropdown">
+              <div class="footer-dropdown-header">
+                <a href="../AIServices/AIServices.html"><i class="fas fa-chevron-right"></i> AI Services</a>
+                <span class="dropdown-toggle"><i class="fas fa-chevron-down"></i></span>
+              </div>
+              <div class="footer-dropdown-content">
+                <a href="../AIStrategy/AIStrategy.html"><i class="fas fa-chevron-right"></i> AI Strategy &amp;
+                  Consulting</a>
+                <a href="../MachineLearning/MachineLearning.html"><i class="fas fa-chevron-right"></i> Machine
+                  Learning</a>
+                <a href="../NLP/NLP.html"><i class="fas fa-chevron-right"></i> Natural Language Processing</a>
+                <a href="../ComputerVision/ComputerVision.html"><i class="fas fa-chevron-right"></i> Computer
+                  Vision</a>
+                <a href="../PredictiveAnalytics/PredictiveAnalytics.html"><i class="fas fa-chevron-right"></i>
+                  Predictive Analytics</a>
+                <a href="../ProcessAutomation/ProcessAutomation.html"><i class="fas fa-chevron-right"></i> Process
+                  Automation</a>
+              </div>
+            </div>
+
+            <!-- Core Development Dropdown -->
+            <div class="footer-dropdown">
+              <div class="footer-dropdown-header">
+                <span><i class="fas fa-chevron-right"></i> Core Development</span>
+                <span class="dropdown-toggle"><i class="fas fa-chevron-down"></i></span>
+              </div>
+              <div class="footer-dropdown-content">
+                <a href="../CustomSoftware/CustomSoftware.html"><i class="fas fa-chevron-right"></i> Custom Software
+                  Development</a>
+                <a href="../MobileDevelopment/MobileDevelopment.html"><i class="fas fa-chevron-right"></i> Mobile App
+                  Development</a>
+                <a href="../CloudSolutions/CloudSolutions.html"><i class="fas fa-chevron-right"></i> Cloud
+                  Solutions</a>
+              </div>
+            </div>
+
+            <!-- Design & Experience Dropdown -->
+            <div class="footer-dropdown">
+              <div class="footer-dropdown-header">
+                <span><i class="fas fa-chevron-right"></i> Design &amp; Experience</span>
+                <span class="dropdown-toggle"><i class="fas fa-chevron-down"></i></span>
+              </div>
+              <div class="footer-dropdown-content">
+                <a href="../UIUX/ui.html">UI/UX Design Services</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Insights Section -->
+        <div class="footer-col">
+          <h3>Insights</h3>
+          <div class="footer-links">
+            <a href="../CaseStudies/CaseStudies.html"><i class="fas fa-chevron-right"></i> Case Studies</a>
+            <a href="../Blogs/Blogs.html"><i class="fas fa-chevron-right"></i> Blogs</a>
+            <a href="../CEODesk/CEODesk.html"><i class="fas fa-chevron-right"></i> From CEO's Desk</a>
+            <a href="../FAQs/FAQs.html"><i class="fas fa-chevron-right"></i> FAQs</a>
+            <a href="../Guides/Guides.html"><i class="fas fa-chevron-right"></i> Guides</a>
+            <a href="../HowTos/HowTos.html"><i class="fas fa-chevron-right"></i> How-tos</a>
+          </div>
+        </div>
+
+        <!-- Company Section -->
+        <div class="footer-col">
+          <h3>Company</h3>
+          <div class="footer-links">
+            <a href="../About/aboutus.html"><i class="fas fa-chevron-right"></i> About Us</a>
+            <a href="../About/aboutus.html#story"><i class="fas fa-chevron-right"></i> Our Story</a>
+            <a href="../About/aboutus.html#mission"><i class="fas fa-chevron-right"></i> Mission &amp; Vision</a>
+            <a href="../About/aboutus.html#journey"><i class="fas fa-chevron-right"></i> Our Journey</a>
+            <a href="../About/aboutus.html#values"><i class="fas fa-chevron-right"></i> Core Values</a>
+            <a href="../Leadership/Leadership.html"><i class="fas fa-chevron-right"></i> Leadership</a>
+          </div>
+        </div>
+
+        <!-- Quick Links Section -->
+        <div class="footer-col">
+          <h3>Quick Links</h3>
+          <div class="footer-links">
+            <a href="../Home/home.html"><i class="fas fa-chevron-right"></i> Home</a>
+            <a href="../Testimonials/Testimonials.html"><i class="fas fa-chevron-right"></i> Testimonials</a>
+            <a href="../Career/Career.html"><i class="fas fa-chevron-right"></i> Careers</a>
+            <a href="../Contact/contact.html"><i class="fas fa-chevron-right"></i> Contact Us</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>
+          &copy; 2024-2026 Zonixtec IT Services Pvt Ltd. All Rights Reserved.
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Booking Modal -->
+  <div id="bookingModal" class="booking-modal">
+    <div class="booking-modal-content">
+      <!-- CLOSE BUTTON -->
+      <span class="booking-modal-close" onclick="closeBookingModal()">&times;</span>
+
+      <!-- STEP PROGRESS -->
+      <div class="booking-progress-indicator">
+        <div class="booking-progress-step booking-active" id="progress1" data-step="1"></div>
+        <div class="booking-progress-line" id="line1"></div>
+        <div class="booking-progress-step" id="progress2" data-step="2"></div>
+        <div class="booking-progress-line" id="line2"></div>
+        <div class="booking-progress-step" id="progress3" data-step="3"></div>
+        <div class="booking-progress-line" id="line3"></div>
+        <div class="booking-progress-step" id="progress4" data-step="4"></div>
+      </div>
+
+      <!-- STEP 1 -->
+      <div class="booking-modal-step booking-active" id="step1">
+        <div class="booking-step-header">
+          <div class="booking-step-number">1</div>
+          <h2 class="booking-step-title">
+            Zonixtec — 30-Minute Discovery Call
+          </h2>
+        </div>
+
+        <div class="booking-discovery-subtitle">
+          Duration: 30 Minutes | Mode: Web Conference
+        </div>
+
+        <div class="booking-session-overview">
+          <h4 class="booking-session-title">
+            In this quick session, we'll cover:
+          </h4>
+          <div class="booking-session-items-grid">
+            <div class="booking-session-item">
+              <i class="fas fa-check-circle"></i>
+              <span>Introduction &amp; Requirement Understanding</span>
+            </div>
+            <div class="booking-session-item">
+              <i class="fas fa-check-circle"></i>
+              <span>Relevant Use Case Demo</span>
+            </div>
+            <div class="booking-session-item">
+              <i class="fas fa-check-circle"></i>
+              <span>Technology Solutions &amp; Offerings</span>
+            </div>
+            <div class="booking-session-item">
+              <i class="fas fa-check-circle"></i>
+              <span>Project Roadmap &amp; Next Steps</span>
+            </div>
+          </div>
+
+          <div class="booking-discovery-goal">
+            <strong>Goal:</strong>
+            <p>
+              Understand your needs and explore how Zonixtec can deliver the
+              right tech solutions for your project.
+            </p>
+          </div>
+        </div>
+
+        <div class="booking-step-navigation">
+          <div></div>
+          <button class="booking-btn-primary" onclick="nextStep(1)">
+            Next: Select Date <i class="fas fa-arrow-right"></i>
+          </button>
+        </div>
+      </div>
+
+      <!-- STEP 2 -->
+      <div class="booking-modal-step" id="step2">
+        <div class="booking-step-header">
+          <div class="booking-step-number">2</div>
+          <h2 class="booking-step-title">Select Your Preferred Date</h2>
+        </div>
+
+        <input type="text" id="dateInput" class="booking-calendar-input" placeholder="Pick a date" readonly />
+
+        <div class="booking-step-navigation">
+          <button class="booking-btn-secondary" onclick="previousStep(2)">
+            <i class="fas fa-arrow-left"></i> Back
+          </button>
+          <button class="booking-btn-primary" id="dateNextBtn" onclick="nextStep(2)" disabled>
+            Next: Select Time <i class="fas fa-arrow-right"></i>
+          </button>
+        </div>
+      </div>
+
+      <!-- STEP 3 -->
+      <div class="booking-modal-step" id="step3">
+        <div class="booking-step-header">
+          <div class="booking-step-number">3</div>
+          <h2 class="booking-step-title">Choose Your Time Slot</h2>
+        </div>
+
+        <div class="booking-time-slots">
+          <div class="booking-time-slot" data-time="10:30">10:30 AM</div>
+          <div class="booking-time-slot" data-time="11:00">11:00 AM</div>
+          <div class="booking-time-slot" data-time="11:30">11:30 AM</div>
+          <div class="booking-time-slot" data-time="12:00">12:00 PM</div>
+          <div class="booking-time-slot" data-time="12:30">12:30 PM</div>
+          <div class="booking-time-slot" data-time="13:00">1:00 PM</div>
+          <div class="booking-time-slot" data-time="13:30">1:30 PM</div>
+          <div class="booking-time-slot" data-time="14:00">2:00 PM</div>
+          <div class="booking-time-slot" data-time="14:30">2:30 PM</div>
+          <div class="booking-time-slot" data-time="15:00">3:00 PM</div>
+          <div class="booking-time-slot" data-time="15:30">3:30 PM</div>
+          <div class="booking-time-slot" data-time="16:00">4:00 PM</div>
+          <div class="booking-time-slot" data-time="16:30">4:30 PM</div>
+          <div class="booking-time-slot" data-time="17:00">5:00 PM</div>
+        </div>
+
+        <div class="booking-step-navigation">
+          <button class="booking-btn-secondary" onclick="previousStep(3)">
+            <i class="fas fa-arrow-left"></i> Back
+          </button>
+          <button class="booking-btn-primary" id="timeNextBtn" onclick="nextStep(3)" disabled>
+            Next: Your Info <i class="fas fa-arrow-right"></i>
+          </button>
+        </div>
+      </div>
+
+      <!-- STEP 4 -->
+      <div class="booking-modal-step" id="step4">
+        <div class="booking-step-header">
+          <div class="booking-step-number">4</div>
+          <h2 class="booking-step-title">Your Information</h2>
+        </div>
+
+        <form class="booking-modal-form" id="bookingFormPage">
+          <div class="form-group-row">
+            <label for="bookingName">Full Name</label>
+            <input type="text" id="bookingName" placeholder="Enter your full name" required />
+          </div>
+          <span class="error-text" id="nameError"></span>
+
+          <div class="form-group-row">
+            <label for="bookingEmail">Email</label>
+            <input type="email" id="bookingEmail" placeholder="Enter your email" required />
+          </div>
+          <span class="error-text" id="emailError"></span>
+
+          <div class="form-group-row">
+            <label for="bookingPhone">Phone</label>
+            <input type="tel" id="bookingPhone" placeholder="Enter your phone number" required />
+          </div>
+          <span class="error-text" id="phoneError"></span>
+
+          <div class="form-group-row">
+            <label for="bookingCompany">Company</label>
+            <input type="text" id="bookingCompany" placeholder="Company (optional)" />
+          </div>
+
+          <div class="form-group-row">
+            <label for="bookingMessage">Message</label>
+            <textarea id="bookingMessage" placeholder="Describe what services you need..."></textarea>
+          </div>
+          <span class="error-text" id="messageError"></span>
+
+          <div class="booking-step-navigation">
+            <button type="button" class="booking-btn-secondary" onclick="previousStep(4)">
+              <i class="fas fa-arrow-left"></i> Back
+            </button>
+
+            <button type="submit" class="booking-btn-primary">
+              <i class="fas fa-calendar-check"></i> Book My Free Consultation
+            </button>
+          </div>
+        </form>
+      </div>
+
+      <!-- SUCCESS -->
+      <div id="bookingSuccessPage" class="booking-success-message">
+        <i class="fas fa-check-circle"></i>
+        <h3>Your Call is Booked!</h3>
+        <p>Our team will contact you shortly. Thank you!</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="../script/chatbot.js"></script>
+
+  <!-- Page Specific Scripts -->
+  <script src="Blogs.js"></script>
+
+  <!-- Booking Modal Script -->
+  <script src="../script/navbar.js"></script>
+  <script src="../script/footer.js"></script>
+  <script src="../script/allabout.js"></script>
+  <script src="../script/30min-booking.js"></script>
+</body>
+
+</html>
